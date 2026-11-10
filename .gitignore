@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+build/
+dist/
+data/
+models/*
+!models/MODEL_MANIFEST.txt
+Chat/report.md
+
+!.env.production.example
+.venv-*/

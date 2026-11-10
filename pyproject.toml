@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-deepsearch"
+version = "0.1.0"
+description = "Video OCR, ASR, and hybrid retrieval migrated from the group's existing projects"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6.0.1"]
+
+[project.optional-dependencies]
+local = [
+    "opencv-python>=4.8.0",
+    "numpy",
+    "python-Levenshtein>=0.23.0",
+    "requests>=2.31.0",
+    "huggingface-hub>=0.20.0",
+    "yt-dlp>=2023.12.30",
+    "imageio-ffmpeg",
+    "llama-cpp-python",
+]
+api = ["openai", "python-dotenv", "opencv-python>=4.8.0", "numpy"]
+asr = ["groq", "openai", "python-dotenv", "yt-dlp", "moviepy>=2", "pydub"]
+retrieval = ["chromadb", "sentence-transformers", "rank-bm25"]
+
+production = [
+    "streamlit", "python-dotenv", "groq", "openai", "yt-dlp", "moviepy>=2",
+    "pydub", "faiss-cpu", "numpy", "torch", "sentence-transformers",
+    "imageio-ffmpeg", "Pillow", "opencv-python", "chromadb",
+    "python-Levenshtein>=0.23.0", "transformers>=5,<6",
+]
+
+[project.scripts]
+video-search = "video_search.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
