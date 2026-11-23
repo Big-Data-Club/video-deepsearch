@@ -180,16 +180,17 @@ def build_visual_assets(video_id, job_folder, source_video, config=None, progres
         lock.unlink(missing_ok=True)
 
 
-def combined_search(query, video, mode, top_k, get_retrieval, hybrid_search, bm25_search, text_rrf):
+def combined_search(query, video, mode, top_k, get_retrieval, hybrid_search, bm25_search, text_rrf,
+                    *, trace=False):
     """Independent search branches: a model failure never discards other evidence."""
-    if mode not in {"combined", "text", "visual", "ocr"}:
+    if mode not in {"combined", "text", "speech", "visual", "ocr"}:
         raise ValueError("Unknown search mode.")
     if not query.strip():
         return [], {}
     started = time.perf_counter()
     text_hits, ocr_hits, visual_hits, warnings = [], [], [], []
     assets = video.get("visual_assets")
-    if mode in {"combined", "text"}:
+    if mode in {"combined", "text", "speech"}:
         try:
             speech, _ = hybrid_search(query, video, top_k=20)
         except Exception as error:
@@ -228,5 +229,8 @@ def combined_search(query, video, mode, top_k, get_retrieval, hybrid_search, bm2
     if not assets and mode in {"combined", "visual", "ocr"}:
         warnings.append("No completed visual/OCR index. Use Resume / rebuild selected job with visual indexing enabled.")
     moments = rank_fuse(text_hits, ocr_hits, visual_hits, top_k=top_k)
-    return moments, {"total": time.perf_counter() - started, "speech": len(text_hits),
-                     "ocr": len(ocr_hits), "visual": len(visual_hits), "warnings": warnings}
+    timings = {"total": time.perf_counter() - started, "speech": len(text_hits),
+               "ocr": len(ocr_hits), "visual": len(visual_hits), "warnings": warnings}
+    if trace:
+        timings["candidates"] = {"speech": text_hits, "ocr": ocr_hits, "visual": visual_hits}
+    return moments, timings

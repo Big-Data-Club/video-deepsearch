@@ -1,0 +1,4232 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.890 --> 00:00:04.039 align:start position:0%
+ 
+all<00:00:01.890><c> right</c><00:00:02.070><c> we</c><00:00:02.340><c> are</c><00:00:02.370><c> back</c><00:00:02.580><c> all</c><00:00:03.480><c> right</c><00:00:03.689><c> so</c><00:00:03.990><c> today</c>
+
+00:00:04.039 --> 00:00:04.049 align:start position:0%
+all right we are back all right so today
+ 
+
+00:00:04.049 --> 00:00:06.380 align:start position:0%
+all right we are back all right so today
+what<00:00:04.710><c> we're</c><00:00:04.859><c> going</c><00:00:05.040><c> to</c><00:00:05.190><c> do</c><00:00:05.490><c> is</c><00:00:05.730><c> we're</c><00:00:05.970><c> going</c><00:00:06.000><c> to</c>
+
+00:00:06.380 --> 00:00:06.390 align:start position:0%
+what we're going to do is we're going to
+ 
+
+00:00:06.390 --> 00:00:09.110 align:start position:0%
+what we're going to do is we're going to
+go<00:00:06.600><c> over</c><00:00:06.629><c> our</c><00:00:07.140><c> binary</c><00:00:07.919><c> tree</c><00:00:08.309><c> fundamentals</c><00:00:08.970><c> and</c>
+
+00:00:09.110 --> 00:00:09.120 align:start position:0%
+go over our binary tree fundamentals and
+ 
+
+00:00:09.120 --> 00:00:11.089 align:start position:0%
+go over our binary tree fundamentals and
+yes<00:00:09.570><c> I</c><00:00:09.750><c> know</c><00:00:09.900><c> maybe</c><00:00:10.469><c> you're</c><00:00:10.740><c> already</c><00:00:10.830><c> familiar</c>
+
+00:00:11.089 --> 00:00:11.099 align:start position:0%
+yes I know maybe you're already familiar
+ 
+
+00:00:11.099 --> 00:00:13.400 align:start position:0%
+yes I know maybe you're already familiar
+with<00:00:11.550><c> this</c><00:00:11.670><c> but</c><00:00:12.120><c> my</c><00:00:12.570><c> goal</c><00:00:12.750><c> is</c><00:00:12.870><c> to</c><00:00:13.080><c> make</c><00:00:13.230><c> this</c>
+
+00:00:13.400 --> 00:00:13.410 align:start position:0%
+with this but my goal is to make this
+ 
+
+00:00:13.410 --> 00:00:15.410 align:start position:0%
+with this but my goal is to make this
+channel<00:00:13.650><c> one</c><00:00:14.040><c> of</c><00:00:14.070><c> the</c><00:00:14.280><c> world's</c><00:00:15.120><c> largest</c>
+
+00:00:15.410 --> 00:00:15.420 align:start position:0%
+channel one of the world's largest
+ 
+
+00:00:15.420 --> 00:00:17.570 align:start position:0%
+channel one of the world's largest
+resources<00:00:16.350><c> for</c><00:00:16.590><c> software</c><00:00:17.160><c> engineering</c>
+
+00:00:17.570 --> 00:00:17.580 align:start position:0%
+resources for software engineering
+ 
+
+00:00:17.580 --> 00:00:19.250 align:start position:0%
+resources for software engineering
+interviews<00:00:18.029><c> and</c><00:00:18.180><c> this</c><00:00:18.600><c> kind</c><00:00:18.810><c> of</c><00:00:18.930><c> preparation</c>
+
+00:00:19.250 --> 00:00:19.260 align:start position:0%
+interviews and this kind of preparation
+ 
+
+00:00:19.260 --> 00:00:21.620 align:start position:0%
+interviews and this kind of preparation
+so<00:00:19.710><c> the</c><00:00:20.430><c> key</c><00:00:20.609><c> is</c><00:00:20.760><c> we</c><00:00:20.939><c> have</c><00:00:21.060><c> to</c><00:00:21.210><c> go</c><00:00:21.300><c> through</c><00:00:21.510><c> our</c>
+
+00:00:21.620 --> 00:00:21.630 align:start position:0%
+so the key is we have to go through our
+ 
+
+00:00:21.630 --> 00:00:23.570 align:start position:0%
+so the key is we have to go through our
+fundamentals<00:00:22.260><c> and</c><00:00:22.439><c> get</c><00:00:22.619><c> them</c><00:00:22.769><c> very</c><00:00:22.949><c> solid</c>
+
+00:00:23.570 --> 00:00:23.580 align:start position:0%
+fundamentals and get them very solid
+ 
+
+00:00:23.580 --> 00:00:25.880 align:start position:0%
+fundamentals and get them very solid
+before<00:00:24.000><c> we</c><00:00:24.330><c> can</c><00:00:24.480><c> build</c><00:00:24.689><c> on</c><00:00:24.990><c> top</c><00:00:25.289><c> of</c><00:00:25.529><c> them</c><00:00:25.680><c> and</c>
+
+00:00:25.880 --> 00:00:25.890 align:start position:0%
+before we can build on top of them and
+ 
+
+00:00:25.890 --> 00:00:28.160 align:start position:0%
+before we can build on top of them and
+do<00:00:26.550><c> other</c><00:00:26.820><c> topics</c><00:00:27.420><c> so</c><00:00:27.810><c> if</c><00:00:27.960><c> you</c><00:00:28.050><c> haven't</c>
+
+00:00:28.160 --> 00:00:28.170 align:start position:0%
+do other topics so if you haven't
+ 
+
+00:00:28.170 --> 00:00:29.630 align:start position:0%
+do other topics so if you haven't
+subscribed<00:00:28.380><c> to</c><00:00:28.740><c> the</c><00:00:28.890><c> channel</c><00:00:29.189><c> subscribe</c><00:00:29.609><c> to</c>
+
+00:00:29.630 --> 00:00:29.640 align:start position:0%
+subscribed to the channel subscribe to
+ 
+
+00:00:29.640 --> 00:00:31.700 align:start position:0%
+subscribed to the channel subscribe to
+the<00:00:29.910><c> channel</c><00:00:30.210><c> and</c><00:00:30.390><c> like</c><00:00:30.570><c> this</c><00:00:30.869><c> video</c><00:00:31.109><c> what</c>
+
+00:00:31.700 --> 00:00:31.710 align:start position:0%
+the channel and like this video what
+ 
+
+00:00:31.710 --> 00:00:32.990 align:start position:0%
+the channel and like this video what
+we're<00:00:31.859><c> going</c><00:00:32.040><c> to</c><00:00:32.130><c> do</c><00:00:32.309><c> today</c><00:00:32.579><c> is</c><00:00:32.730><c> we're</c><00:00:32.880><c> going</c>
+
+00:00:32.990 --> 00:00:33.000 align:start position:0%
+we're going to do today is we're going
+ 
+
+00:00:33.000 --> 00:00:35.060 align:start position:0%
+we're going to do today is we're going
+to<00:00:33.120><c> talk</c><00:00:33.390><c> about</c><00:00:33.420><c> our</c><00:00:33.660><c> fundamental</c><00:00:34.469><c> traversals</c>
+
+00:00:35.060 --> 00:00:35.070 align:start position:0%
+to talk about our fundamental traversals
+ 
+
+00:00:35.070 --> 00:00:37.370 align:start position:0%
+to talk about our fundamental traversals
+of<00:00:35.280><c> binary</c><00:00:36.120><c> structures</c><00:00:36.630><c> binary</c><00:00:37.050><c> tree</c>
+
+00:00:37.370 --> 00:00:37.380 align:start position:0%
+of binary structures binary tree
+ 
+
+00:00:37.380 --> 00:00:39.200 align:start position:0%
+of binary structures binary tree
+structures<00:00:37.860><c> and</c><00:00:38.100><c> we're</c><00:00:38.489><c> going</c><00:00:38.670><c> to</c><00:00:38.790><c> talk</c><00:00:39.000><c> about</c>
+
+00:00:39.200 --> 00:00:39.210 align:start position:0%
+structures and we're going to talk about
+ 
+
+00:00:39.210 --> 00:00:40.970 align:start position:0%
+structures and we're going to talk about
+the<00:00:39.510><c> types</c><00:00:39.780><c> of</c><00:00:39.960><c> trees</c><00:00:40.230><c> we're</c><00:00:40.590><c> just</c><00:00:40.770><c> going</c><00:00:40.950><c> to</c>
+
+00:00:40.970 --> 00:00:40.980 align:start position:0%
+the types of trees we're just going to
+ 
+
+00:00:40.980 --> 00:00:43.549 align:start position:0%
+the types of trees we're just going to
+go<00:00:41.129><c> over</c><00:00:41.160><c> our</c><00:00:41.610><c> very</c><00:00:41.969><c> basic</c><00:00:42.660><c> concepts</c><00:00:43.410><c> so</c><00:00:43.530><c> that</c>
+
+00:00:43.549 --> 00:00:43.559 align:start position:0%
+go over our very basic concepts so that
+ 
+
+00:00:43.559 --> 00:00:46.880 align:start position:0%
+go over our very basic concepts so that
+we<00:00:43.800><c> have</c><00:00:44.010><c> them</c><00:00:44.219><c> very</c><00:00:44.460><c> sound</c><00:00:45.149><c> so</c><00:00:45.870><c> let's</c><00:00:46.469><c> go</c><00:00:46.620><c> over</c>
+
+00:00:46.880 --> 00:00:46.890 align:start position:0%
+we have them very sound so let's go over
+ 
+
+00:00:46.890 --> 00:00:50.270 align:start position:0%
+we have them very sound so let's go over
+three<00:00:47.309><c> of</c><00:00:47.340><c> the</c><00:00:48.210><c> key</c><00:00:48.690><c> kinds</c><00:00:49.379><c> of</c><00:00:49.530><c> trees</c><00:00:49.829><c> or</c><00:00:50.070><c> three</c>
+
+00:00:50.270 --> 00:00:50.280 align:start position:0%
+three of the key kinds of trees or three
+ 
+
+00:00:50.280 --> 00:00:53.450 align:start position:0%
+three of the key kinds of trees or three
+terms<00:00:50.730><c> we</c><00:00:51.090><c> can</c><00:00:51.270><c> use</c><00:00:51.449><c> to</c><00:00:51.989><c> describe</c><00:00:52.680><c> a</c><00:00:52.980><c> tree</c><00:00:53.190><c> if</c>
+
+00:00:53.450 --> 00:00:53.460 align:start position:0%
+terms we can use to describe a tree if
+ 
+
+00:00:53.460 --> 00:00:56.689 align:start position:0%
+terms we can use to describe a tree if
+we<00:00:53.850><c> have</c><00:00:54.059><c> a</c><00:00:54.090><c> tree</c><00:00:54.480><c> where</c><00:00:54.989><c> leaf</c><00:00:55.350><c> nodes</c><00:00:55.680><c> have</c><00:00:56.370><c> no</c>
+
+00:00:56.689 --> 00:00:56.699 align:start position:0%
+we have a tree where leaf nodes have no
+ 
+
+00:00:56.699 --> 00:01:00.920 align:start position:0%
+we have a tree where leaf nodes have no
+children<00:00:57.000><c> or</c><00:00:57.590><c> a</c><00:00:58.590><c> node</c><00:00:59.280><c> has</c><00:00:59.579><c> two</c><00:01:00.239><c> children</c><00:01:00.510><c> it</c>
+
+00:01:00.920 --> 00:01:00.930 align:start position:0%
+children or a node has two children it
+ 
+
+00:01:00.930 --> 00:01:04.310 align:start position:0%
+children or a node has two children it
+is<00:01:01.530><c> a</c><00:01:01.800><c> full</c><00:01:02.100><c> tree</c><00:01:02.520><c> notice</c><00:01:03.090><c> this</c><00:01:03.600><c> is</c><00:01:03.809><c> a</c><00:01:03.840><c> leaf</c><00:01:04.080><c> it</c>
+
+00:01:04.310 --> 00:01:04.320 align:start position:0%
+is a full tree notice this is a leaf it
+ 
+
+00:01:04.320 --> 00:01:06.830 align:start position:0%
+is a full tree notice this is a leaf it
+has<00:01:04.439><c> no</c><00:01:04.680><c> children</c><00:01:04.979><c> this</c><00:01:05.850><c> is</c><00:01:05.880><c> a</c><00:01:06.060><c> leaf</c><00:01:06.299><c> it</c><00:01:06.479><c> has</c><00:01:06.659><c> no</c>
+
+00:01:06.830 --> 00:01:06.840 align:start position:0%
+has no children this is a leaf it has no
+ 
+
+00:01:06.840 --> 00:01:08.750 align:start position:0%
+has no children this is a leaf it has no
+children<00:01:07.110><c> this</c><00:01:07.799><c> is</c><00:01:07.830><c> a</c><00:01:08.010><c> leaf</c><00:01:08.250><c> it</c><00:01:08.430><c> has</c><00:01:08.549><c> no</c>
+
+00:01:08.750 --> 00:01:08.760 align:start position:0%
+children this is a leaf it has no
+ 
+
+00:01:08.760 --> 00:01:10.609 align:start position:0%
+children this is a leaf it has no
+children<00:01:09.030><c> and</c><00:01:09.299><c> that</c><00:01:09.689><c> is</c><00:01:09.720><c> the</c><00:01:09.960><c> leaf</c><00:01:10.110><c> it</c><00:01:10.260><c> has</c><00:01:10.409><c> no</c>
+
+00:01:10.609 --> 00:01:10.619 align:start position:0%
+children and that is the leaf it has no
+ 
+
+00:01:10.619 --> 00:01:12.980 align:start position:0%
+children and that is the leaf it has no
+children<00:01:10.920><c> but</c><00:01:11.610><c> the</c><00:01:11.820><c> nodes</c><00:01:12.060><c> that</c><00:01:12.210><c> do</c><00:01:12.630><c> have</c>
+
+00:01:12.980 --> 00:01:12.990 align:start position:0%
+children but the nodes that do have
+ 
+
+00:01:12.990 --> 00:01:16.520 align:start position:0%
+children but the nodes that do have
+children<00:01:13.619><c> have</c><00:01:14.010><c> two</c><00:01:14.659><c> children</c><00:01:15.659><c> they</c><00:01:16.170><c> cannot</c>
+
+00:01:16.520 --> 00:01:16.530 align:start position:0%
+children have two children they cannot
+ 
+
+00:01:16.530 --> 00:01:18.620 align:start position:0%
+children have two children they cannot
+have<00:01:16.740><c> one</c><00:01:16.920><c> chip</c><00:01:17.189><c> child</c><00:01:17.490><c> they</c><00:01:18.000><c> have</c><00:01:18.299><c> to</c><00:01:18.479><c> have</c>
+
+00:01:18.620 --> 00:01:18.630 align:start position:0%
+have one chip child they have to have
+ 
+
+00:01:18.630 --> 00:01:21.350 align:start position:0%
+have one chip child they have to have
+two<00:01:18.840><c> children</c><00:01:19.140><c> so</c><00:01:19.619><c> this</c><00:01:20.040><c> tree</c><00:01:20.340><c> is</c><00:01:20.520><c> full</c><00:01:20.850><c> every</c>
+
+00:01:21.350 --> 00:01:21.360 align:start position:0%
+two children so this tree is full every
+ 
+
+00:01:21.360 --> 00:01:24.710 align:start position:0%
+two children so this tree is full every
+time<00:01:21.780><c> we</c><00:01:21.960><c> decide</c><00:01:22.080><c> to</c><00:01:22.770><c> have</c><00:01:22.950><c> a</c><00:01:23.240><c> descendant</c><00:01:24.240><c> we</c>
+
+00:01:24.710 --> 00:01:24.720 align:start position:0%
+time we decide to have a descendant we
+ 
+
+00:01:24.720 --> 00:01:26.510 align:start position:0%
+time we decide to have a descendant we
+have<00:01:24.930><c> to</c><00:01:25.110><c> have</c><00:01:25.259><c> two</c><00:01:25.680><c> descendants</c><00:01:26.189><c> we</c><00:01:26.310><c> can't</c>
+
+00:01:26.510 --> 00:01:26.520 align:start position:0%
+have to have two descendants we can't
+ 
+
+00:01:26.520 --> 00:01:28.789 align:start position:0%
+have to have two descendants we can't
+just<00:01:26.670><c> have</c><00:01:26.790><c> one</c><00:01:26.820><c> so</c><00:01:27.390><c> this</c><00:01:27.780><c> node</c><00:01:28.049><c> decided</c><00:01:28.650><c> I'm</c>
+
+00:01:28.789 --> 00:01:28.799 align:start position:0%
+just have one so this node decided I'm
+ 
+
+00:01:28.799 --> 00:01:30.440 align:start position:0%
+just have one so this node decided I'm
+going<00:01:28.979><c> to</c><00:01:29.159><c> have</c><00:01:29.280><c> descendants</c><00:01:29.820><c> I</c><00:01:29.939><c> need</c><00:01:30.240><c> to</c><00:01:30.360><c> have</c>
+
+00:01:30.440 --> 00:01:30.450 align:start position:0%
+going to have descendants I need to have
+ 
+
+00:01:30.450 --> 00:01:32.330 align:start position:0%
+going to have descendants I need to have
+to<00:01:30.689><c> this</c><00:01:31.259><c> node</c><00:01:31.590><c> said</c><00:01:31.860><c> I'll</c><00:01:32.009><c> have</c><00:01:32.159><c> no</c>
+
+00:01:32.330 --> 00:01:32.340 align:start position:0%
+to this node said I'll have no
+ 
+
+00:01:32.340 --> 00:01:34.700 align:start position:0%
+to this node said I'll have no
+descendants<00:01:32.909><c> it</c><00:01:33.119><c> has</c><00:01:33.270><c> no</c><00:01:33.780><c> descendants</c><00:01:34.530><c> no</c>
+
+00:01:34.700 --> 00:01:34.710 align:start position:0%
+descendants it has no descendants no
+ 
+
+00:01:34.710 --> 00:01:36.980 align:start position:0%
+descendants it has no descendants no
+children<00:01:34.979><c> that</c><00:01:35.640><c> is</c><00:01:35.850><c> a</c><00:01:36.000><c> full</c><00:01:36.270><c> tree</c><00:01:36.570><c> and</c><00:01:36.750><c> you</c><00:01:36.840><c> can</c>
+
+00:01:36.980 --> 00:01:36.990 align:start position:0%
+children that is a full tree and you can
+ 
+
+00:01:36.990 --> 00:01:39.920 align:start position:0%
+children that is a full tree and you can
+tell<00:01:37.170><c> by</c><00:01:37.350><c> what</c><00:01:37.530><c> it</c><00:01:37.650><c> looks</c><00:01:37.829><c> like</c><00:01:37.979><c> so</c><00:01:38.880><c> this</c><00:01:39.360><c> is</c><00:01:39.600><c> a</c>
+
+00:01:39.920 --> 00:01:39.930 align:start position:0%
+tell by what it looks like so this is a
+ 
+
+00:01:39.930 --> 00:01:42.469 align:start position:0%
+tell by what it looks like so this is a
+complete<00:01:40.530><c> binary</c><00:01:40.950><c> tree</c><00:01:41.250><c> complete</c><00:01:42.119><c> binary</c>
+
+00:01:42.469 --> 00:01:42.479 align:start position:0%
+complete binary tree complete binary
+ 
+
+00:01:42.479 --> 00:01:45.050 align:start position:0%
+complete binary tree complete binary
+trees<00:01:42.840><c> are</c><00:01:43.079><c> our</c><00:01:43.439><c> binary</c><00:01:43.710><c> heaps</c><00:01:44.250><c> we</c><00:01:44.640><c> make</c>
+
+00:01:45.050 --> 00:01:45.060 align:start position:0%
+trees are our binary heaps we make
+ 
+
+00:01:45.060 --> 00:01:48.350 align:start position:0%
+trees are our binary heaps we make
+binary<00:01:45.600><c> heaps</c><00:01:45.810><c> complete</c><00:01:46.320><c> trees</c><00:01:46.799><c> so</c><00:01:47.430><c> what</c><00:01:48.210><c> does</c>
+
+00:01:48.350 --> 00:01:48.360 align:start position:0%
+binary heaps complete trees so what does
+ 
+
+00:01:48.360 --> 00:01:50.660 align:start position:0%
+binary heaps complete trees so what does
+complete<00:01:48.720><c> mean</c><00:01:48.930><c> all</c><00:01:49.350><c> it</c><00:01:49.619><c> means</c><00:01:49.770><c> simply</c><00:01:50.520><c> is</c>
+
+00:01:50.660 --> 00:01:50.670 align:start position:0%
+complete mean all it means simply is
+ 
+
+00:01:50.670 --> 00:01:53.450 align:start position:0%
+complete mean all it means simply is
+when<00:01:51.299><c> we</c><00:01:51.479><c> fill</c><00:01:51.810><c> out</c><00:01:52.049><c> the</c><00:01:52.229><c> nodes</c><00:01:52.470><c> we</c><00:01:52.920><c> go</c><00:01:53.070><c> top</c><00:01:53.430><c> to</c>
+
+00:01:53.450 --> 00:01:53.460 align:start position:0%
+when we fill out the nodes we go top to
+ 
+
+00:01:53.460 --> 00:01:56.840 align:start position:0%
+when we fill out the nodes we go top to
+bottom<00:01:53.909><c> we</c><00:01:54.509><c> go</c><00:01:54.689><c> left</c><00:01:55.229><c> to</c><00:01:55.740><c> right</c><00:01:55.770><c> do</c><00:01:56.549><c> you</c><00:01:56.640><c> see</c>
+
+00:01:56.840 --> 00:01:56.850 align:start position:0%
+bottom we go left to right do you see
+ 
+
+00:01:56.850 --> 00:01:59.270 align:start position:0%
+bottom we go left to right do you see
+how<00:01:57.000><c> we</c><00:01:57.060><c> go</c><00:01:57.299><c> and</c><00:01:57.509><c> fill</c><00:01:58.110><c> it</c><00:01:58.229><c> out</c><00:01:58.320><c> like</c><00:01:58.590><c> this</c><00:01:58.799><c> do</c>
+
+00:01:59.270 --> 00:01:59.280 align:start position:0%
+how we go and fill it out like this do
+ 
+
+00:01:59.280 --> 00:02:00.859 align:start position:0%
+how we go and fill it out like this do
+you<00:01:59.340><c> see</c><00:01:59.460><c> how</c><00:01:59.549><c> we</c><00:01:59.610><c> go</c><00:01:59.759><c> top</c><00:02:00.000><c> to</c><00:02:00.030><c> bottom</c><00:02:00.299><c> and</c><00:02:00.600><c> do</c>
+
+00:02:00.859 --> 00:02:00.869 align:start position:0%
+you see how we go top to bottom and do
+ 
+
+00:02:00.869 --> 00:02:02.719 align:start position:0%
+you see how we go top to bottom and do
+you<00:02:00.930><c> see</c><00:02:01.049><c> how</c><00:02:01.079><c> we</c><00:02:01.229><c> go</c><00:02:01.320><c> from</c><00:02:01.469><c> left</c><00:02:01.770><c> to</c><00:02:02.070><c> right</c><00:02:02.430><c> and</c>
+
+00:02:02.719 --> 00:02:02.729 align:start position:0%
+you see how we go from left to right and
+ 
+
+00:02:02.729 --> 00:02:05.389 align:start position:0%
+you see how we go from left to right and
+if<00:02:03.210><c> I</c><00:02:03.360><c> just</c><00:02:03.600><c> put</c><00:02:03.780><c> a</c><00:02:03.810><c> node</c><00:02:04.140><c> right</c><00:02:04.350><c> here</c><00:02:04.409><c> just</c><00:02:05.250><c> out</c>
+
+00:02:05.389 --> 00:02:05.399 align:start position:0%
+if I just put a node right here just out
+ 
+
+00:02:05.399 --> 00:02:07.219 align:start position:0%
+if I just put a node right here just out
+of<00:02:05.460><c> the</c><00:02:05.729><c> blue</c><00:02:05.850><c> I</c><00:02:06.060><c> stuck</c><00:02:06.360><c> a</c><00:02:06.390><c> note</c><00:02:06.659><c> in</c><00:02:06.810><c> there</c><00:02:06.930><c> this</c>
+
+00:02:07.219 --> 00:02:07.229 align:start position:0%
+of the blue I stuck a note in there this
+ 
+
+00:02:07.229 --> 00:02:09.020 align:start position:0%
+of the blue I stuck a note in there this
+tree<00:02:07.469><c> is</c><00:02:07.530><c> no</c><00:02:07.680><c> longer</c><00:02:07.950><c> complete</c><00:02:08.429><c> because</c>
+
+00:02:09.020 --> 00:02:09.030 align:start position:0%
+tree is no longer complete because
+ 
+
+00:02:09.030 --> 00:02:10.969 align:start position:0%
+tree is no longer complete because
+because<00:02:09.750><c> I</c><00:02:09.780><c> just</c><00:02:10.140><c> missed</c><00:02:10.379><c> putting</c><00:02:10.739><c> a</c><00:02:10.800><c> note</c>
+
+00:02:10.969 --> 00:02:10.979 align:start position:0%
+because I just missed putting a note
+ 
+
+00:02:10.979 --> 00:02:13.520 align:start position:0%
+because I just missed putting a note
+there<00:02:11.220><c> so</c><00:02:11.580><c> this</c><00:02:11.849><c> is</c><00:02:12.120><c> a</c><00:02:12.150><c> complete</c><00:02:12.750><c> by</c><00:02:12.989><c> an</c><00:02:13.140><c> area</c>
+
+00:02:13.520 --> 00:02:13.530 align:start position:0%
+there so this is a complete by an area
+ 
+
+00:02:13.530 --> 00:02:16.130 align:start position:0%
+there so this is a complete by an area
+and<00:02:13.710><c> then</c><00:02:14.070><c> finally</c><00:02:14.760><c> we</c><00:02:14.970><c> have</c><00:02:15.180><c> our</c><00:02:15.330><c> perfect</c>
+
+00:02:16.130 --> 00:02:16.140 align:start position:0%
+and then finally we have our perfect
+ 
+
+00:02:16.140 --> 00:02:18.800 align:start position:0%
+and then finally we have our perfect
+binary<00:02:16.410><c> tree</c><00:02:16.890><c> so</c><00:02:17.250><c> a</c><00:02:17.460><c> perfect</c><00:02:17.700><c> binary</c><00:02:18.120><c> tree</c><00:02:18.630><c> is</c>
+
+00:02:18.800 --> 00:02:18.810 align:start position:0%
+binary tree so a perfect binary tree is
+ 
+
+00:02:18.810 --> 00:02:20.480 align:start position:0%
+binary tree so a perfect binary tree is
+where<00:02:19.170><c> all</c><00:02:19.410><c> the</c><00:02:19.590><c> leaves</c><00:02:19.800><c> are</c><00:02:20.040><c> on</c><00:02:20.190><c> the</c><00:02:20.310><c> same</c>
+
+00:02:20.480 --> 00:02:20.490 align:start position:0%
+where all the leaves are on the same
+ 
+
+00:02:20.490 --> 00:02:23.390 align:start position:0%
+where all the leaves are on the same
+level<00:02:20.700><c> and</c><00:02:21.030><c> all</c><00:02:21.480><c> of</c><00:02:21.750><c> the</c><00:02:21.900><c> nodes</c><00:02:22.230><c> that</c><00:02:22.920><c> decide</c>
+
+00:02:23.390 --> 00:02:23.400 align:start position:0%
+level and all of the nodes that decide
+ 
+
+00:02:23.400 --> 00:02:25.220 align:start position:0%
+level and all of the nodes that decide
+to<00:02:23.430><c> have</c><00:02:23.670><c> descendants</c><00:02:24.240><c> have</c><00:02:24.510><c> exactly</c><00:02:25.020><c> two</c>
+
+00:02:25.220 --> 00:02:25.230 align:start position:0%
+to have descendants have exactly two
+ 
+
+00:02:25.230 --> 00:02:27.830 align:start position:0%
+to have descendants have exactly two
+children<00:02:25.260><c> a</c><00:02:25.800><c> perfect</c><00:02:26.400><c> binary</c><00:02:26.790><c> tree</c><00:02:27.150><c> is</c><00:02:27.330><c> both</c>
+
+00:02:27.830 --> 00:02:27.840 align:start position:0%
+children a perfect binary tree is both
+ 
+
+00:02:27.840 --> 00:02:30.830 align:start position:0%
+children a perfect binary tree is both
+complete<00:02:28.410><c> and</c><00:02:28.680><c> it</c><00:02:29.070><c> is</c><00:02:29.190><c> also</c><00:02:29.460><c> full</c><00:02:30.090><c> you</c><00:02:30.480><c> see</c><00:02:30.690><c> how</c>
+
+00:02:30.830 --> 00:02:30.840 align:start position:0%
+complete and it is also full you see how
+ 
+
+00:02:30.840 --> 00:02:32.990 align:start position:0%
+complete and it is also full you see how
+the<00:02:30.900><c> notes</c><00:02:31.140><c> that</c><00:02:31.440><c> decided</c><00:02:32.190><c> to</c><00:02:32.220><c> have</c><00:02:32.520><c> children</c>
+
+00:02:32.990 --> 00:02:33.000 align:start position:0%
+the notes that decided to have children
+ 
+
+00:02:33.000 --> 00:02:35.180 align:start position:0%
+the notes that decided to have children
+decided<00:02:33.390><c> to</c><00:02:33.570><c> have</c><00:02:33.660><c> descendants</c><00:02:34.170><c> they</c><00:02:34.620><c> only</c>
+
+00:02:35.180 --> 00:02:35.190 align:start position:0%
+decided to have descendants they only
+ 
+
+00:02:35.190 --> 00:02:36.949 align:start position:0%
+decided to have descendants they only
+can<00:02:35.400><c> have</c><00:02:35.580><c> two</c><00:02:35.850><c> children</c><00:02:36.150><c> they</c><00:02:36.450><c> can't</c><00:02:36.690><c> just</c>
+
+00:02:36.949 --> 00:02:36.959 align:start position:0%
+can have two children they can't just
+ 
+
+00:02:36.959 --> 00:02:38.960 align:start position:0%
+can have two children they can't just
+have<00:02:37.080><c> one</c><00:02:37.110><c> child</c><00:02:37.530><c> but</c><00:02:38.100><c> the</c><00:02:38.220><c> ones</c><00:02:38.400><c> that</c><00:02:38.490><c> did</c><00:02:38.700><c> not</c>
+
+00:02:38.960 --> 00:02:38.970 align:start position:0%
+have one child but the ones that did not
+ 
+
+00:02:38.970 --> 00:02:41.630 align:start position:0%
+have one child but the ones that did not
+decide<00:02:39.420><c> have</c><00:02:39.900><c> no</c><00:02:40.350><c> children</c><00:02:40.620><c> and</c><00:02:40.920><c> notice</c><00:02:41.280><c> how</c>
+
+00:02:41.630 --> 00:02:41.640 align:start position:0%
+decide have no children and notice how
+ 
+
+00:02:41.640 --> 00:02:43.730 align:start position:0%
+decide have no children and notice how
+all<00:02:41.970><c> of</c><00:02:42.090><c> the</c><00:02:42.180><c> ones</c><00:02:42.360><c> that</c><00:02:42.450><c> did</c><00:02:42.690><c> not</c><00:02:42.840><c> decide</c><00:02:43.260><c> what</c>
+
+00:02:43.730 --> 00:02:43.740 align:start position:0%
+all of the ones that did not decide what
+ 
+
+00:02:43.740 --> 00:02:46.820 align:start position:0%
+all of the ones that did not decide what
+we<00:02:43.860><c> call</c><00:02:44.100><c> leaves</c><00:02:44.670><c> are</c><00:02:45.300><c> all</c><00:02:45.870><c> on</c><00:02:46.320><c> the</c><00:02:46.470><c> same</c><00:02:46.620><c> level</c>
+
+00:02:46.820 --> 00:02:46.830 align:start position:0%
+we call leaves are all on the same level
+ 
+
+00:02:46.830 --> 00:02:49.610 align:start position:0%
+we call leaves are all on the same level
+this<00:02:47.489><c> is</c><00:02:47.550><c> a</c><00:02:47.730><c> perfect</c><00:02:48.150><c> binary</c><00:02:48.540><c> tree</c><00:02:48.780><c> so</c><00:02:49.230><c> now</c>
+
+00:02:49.610 --> 00:02:49.620 align:start position:0%
+this is a perfect binary tree so now
+ 
+
+00:02:49.620 --> 00:02:51.620 align:start position:0%
+this is a perfect binary tree so now
+that<00:02:49.680><c> we</c><00:02:49.890><c> understand</c><00:02:50.489><c> our</c><00:02:50.640><c> terminology</c><00:02:51.060><c> very</c>
+
+00:02:51.620 --> 00:02:51.630 align:start position:0%
+that we understand our terminology very
+ 
+
+00:02:51.630 --> 00:02:54.530 align:start position:0%
+that we understand our terminology very
+soundly<00:02:52.350><c> what</c><00:02:52.860><c> we</c><00:02:52.980><c> need</c><00:02:53.190><c> to</c><00:02:53.310><c> do</c><00:02:53.520><c> is</c><00:02:53.730><c> let's</c><00:02:54.239><c> look</c>
+
+00:02:54.530 --> 00:02:54.540 align:start position:0%
+soundly what we need to do is let's look
+ 
+
+00:02:54.540 --> 00:02:57.020 align:start position:0%
+soundly what we need to do is let's look
+at<00:02:54.690><c> the</c><00:02:54.840><c> traversals</c><00:02:55.560><c> and</c><00:02:55.770><c> yes</c><00:02:56.489><c> these</c><00:02:56.760><c> are</c>
+
+00:02:57.020 --> 00:02:57.030 align:start position:0%
+at the traversals and yes these are
+ 
+
+00:02:57.030 --> 00:02:59.000 align:start position:0%
+at the traversals and yes these are
+going<00:02:57.239><c> to</c><00:02:57.360><c> be</c><00:02:57.630><c> the</c><00:02:57.989><c> rock</c><00:02:58.260><c> reversals</c><00:02:58.800><c> you</c><00:02:58.890><c> can</c>
+
+00:02:59.000 --> 00:02:59.010 align:start position:0%
+going to be the rock reversals you can
+ 
+
+00:02:59.010 --> 00:03:00.710 align:start position:0%
+going to be the rock reversals you can
+do<00:02:59.130><c> on</c><00:02:59.250><c> a</c><00:02:59.280><c> tree</c><00:02:59.520><c> but</c><00:02:59.880><c> it's</c><00:03:00.090><c> very</c><00:03:00.300><c> key</c><00:03:00.570><c> to</c>
+
+00:03:00.710 --> 00:03:00.720 align:start position:0%
+do on a tree but it's very key to
+ 
+
+00:03:00.720 --> 00:03:02.690 align:start position:0%
+do on a tree but it's very key to
+understand<00:03:01.320><c> these</c><00:03:01.470><c> traversals</c><00:03:02.070><c> so</c><00:03:02.400><c> we</c><00:03:02.550><c> can</c>
+
+00:03:02.690 --> 00:03:02.700 align:start position:0%
+understand these traversals so we can
+ 
+
+00:03:02.700 --> 00:03:05.270 align:start position:0%
+understand these traversals so we can
+adapt<00:03:03.180><c> them</c><00:03:03.480><c> to</c><00:03:03.959><c> other</c><00:03:04.230><c> problems</c><00:03:04.980><c> if</c><00:03:05.100><c> we</c><00:03:05.130><c> were</c>
+
+00:03:05.270 --> 00:03:05.280 align:start position:0%
+adapt them to other problems if we were
+ 
+
+00:03:05.280 --> 00:03:08.180 align:start position:0%
+adapt them to other problems if we were
+very<00:03:05.610><c> flexible</c><00:03:05.940><c> with</c><00:03:06.690><c> traversing</c><00:03:07.680><c> a</c><00:03:07.830><c> binary</c>
+
+00:03:08.180 --> 00:03:08.190 align:start position:0%
+very flexible with traversing a binary
+ 
+
+00:03:08.190 --> 00:03:10.670 align:start position:0%
+very flexible with traversing a binary
+structure<00:03:08.880><c> it</c><00:03:09.330><c> becomes</c><00:03:09.600><c> much</c><00:03:09.989><c> easier</c><00:03:10.500><c> to</c>
+
+00:03:10.670 --> 00:03:10.680 align:start position:0%
+structure it becomes much easier to
+ 
+
+00:03:10.680 --> 00:03:12.890 align:start position:0%
+structure it becomes much easier to
+solve<00:03:10.950><c> problems</c><00:03:11.760><c> recursively</c><00:03:12.630><c> or</c>
+
+00:03:12.890 --> 00:03:12.900 align:start position:0%
+solve problems recursively or
+ 
+
+00:03:12.900 --> 00:03:15.680 align:start position:0%
+solve problems recursively or
+iteratively<00:03:13.410><c> with</c><00:03:13.739><c> a</c><00:03:13.950><c> stack</c><00:03:14.370><c> so</c><00:03:14.670><c> let's</c><00:03:15.360><c> look</c>
+
+00:03:15.680 --> 00:03:15.690 align:start position:0%
+iteratively with a stack so let's look
+ 
+
+00:03:15.690 --> 00:03:18.620 align:start position:0%
+iteratively with a stack so let's look
+at<00:03:15.900><c> our</c><00:03:16.280><c> traversal</c><00:03:17.280><c> now</c><00:03:17.430><c> okay</c><00:03:17.940><c> so</c><00:03:18.330><c> what</c><00:03:18.510><c> we're</c>
+
+00:03:18.620 --> 00:03:18.630 align:start position:0%
+at our traversal now okay so what we're
+ 
+
+00:03:18.630 --> 00:03:20.300 align:start position:0%
+at our traversal now okay so what we're
+going<00:03:18.840><c> to</c><00:03:18.900><c> do</c><00:03:19.140><c> is</c><00:03:19.380><c> we're</c><00:03:19.799><c> going</c><00:03:19.830><c> to</c><00:03:20.070><c> do</c><00:03:20.280><c> a</c>
+
+00:03:20.300 --> 00:03:20.310 align:start position:0%
+going to do is we're going to do a
+ 
+
+00:03:20.310 --> 00:03:22.490 align:start position:0%
+going to do is we're going to do a
+traversal<00:03:21.060><c> of</c><00:03:21.090><c> this</c><00:03:21.269><c> tree</c><00:03:21.330><c> and</c><00:03:21.780><c> there</c><00:03:22.320><c> are</c>
+
+00:03:22.490 --> 00:03:22.500 align:start position:0%
+traversal of this tree and there are
+ 
+
+00:03:22.500 --> 00:03:25.130 align:start position:0%
+traversal of this tree and there are
+three<00:03:23.040><c> fundamental</c><00:03:23.400><c> ways</c><00:03:24.060><c> to</c><00:03:24.450><c> traverse</c><00:03:24.900><c> a</c>
+
+00:03:25.130 --> 00:03:25.140 align:start position:0%
+three fundamental ways to traverse a
+ 
+
+00:03:25.140 --> 00:03:27.920 align:start position:0%
+three fundamental ways to traverse a
+binary<00:03:25.680><c> tree</c><00:03:26.040><c> you</c><00:03:26.640><c> can</c><00:03:26.880><c> do</c><00:03:27.060><c> it</c><00:03:27.180><c> other</c><00:03:27.390><c> ways</c><00:03:27.660><c> but</c>
+
+00:03:27.920 --> 00:03:27.930 align:start position:0%
+binary tree you can do it other ways but
+ 
+
+00:03:27.930 --> 00:03:29.750 align:start position:0%
+binary tree you can do it other ways but
+these<00:03:28.080><c> are</c><00:03:28.230><c> the</c><00:03:28.350><c> three</c><00:03:28.530><c> key</c><00:03:28.890><c> ways</c><00:03:29.130><c> there's</c>
+
+00:03:29.750 --> 00:03:29.760 align:start position:0%
+these are the three key ways there's
+ 
+
+00:03:29.760 --> 00:03:33.440 align:start position:0%
+these are the three key ways there's
+your<00:03:30.239><c> pre-order</c><00:03:30.930><c> traversal</c><00:03:31.640><c> your</c><00:03:32.640><c> inorder</c>
+
+00:03:33.440 --> 00:03:33.450 align:start position:0%
+your pre-order traversal your inorder
+ 
+
+00:03:33.450 --> 00:03:36.590 align:start position:0%
+your pre-order traversal your inorder
+traversal<00:03:33.600><c> and</c><00:03:34.170><c> your</c><00:03:35.040><c> post</c><00:03:35.610><c> order</c><00:03:36.090><c> traversal</c>
+
+00:03:36.590 --> 00:03:36.600 align:start position:0%
+traversal and your post order traversal
+ 
+
+00:03:36.600 --> 00:03:39.050 align:start position:0%
+traversal and your post order traversal
+and<00:03:37.350><c> I</c><00:03:37.739><c> don't</c><00:03:37.920><c> want</c><00:03:38.220><c> you</c><00:03:38.280><c> to</c><00:03:38.430><c> worry</c><00:03:38.640><c> about</c><00:03:38.910><c> the</c>
+
+00:03:39.050 --> 00:03:39.060 align:start position:0%
+and I don't want you to worry about the
+ 
+
+00:03:39.060 --> 00:03:40.580 align:start position:0%
+and I don't want you to worry about the
+part<00:03:39.299><c> in</c><00:03:39.420><c> the</c><00:03:39.510><c> word</c><00:03:39.660><c> where</c><00:03:39.840><c> it</c><00:03:39.930><c> says</c><00:03:40.110><c> order</c><00:03:40.560><c> I</c>
+
+00:03:40.580 --> 00:03:40.590 align:start position:0%
+part in the word where it says order I
+ 
+
+00:03:40.590 --> 00:03:42.350 align:start position:0%
+part in the word where it says order I
+only<00:03:40.860><c> want</c><00:03:41.130><c> you</c><00:03:41.190><c> to</c><00:03:41.310><c> notice</c><00:03:41.519><c> the</c><00:03:41.820><c> first</c><00:03:42.120><c> part</c>
+
+00:03:42.350 --> 00:03:42.360 align:start position:0%
+only want you to notice the first part
+ 
+
+00:03:42.360 --> 00:03:44.420 align:start position:0%
+only want you to notice the first part
+of<00:03:42.450><c> the</c><00:03:42.600><c> word</c><00:03:42.750><c> notice</c><00:03:43.500><c> how</c><00:03:43.620><c> it</c><00:03:43.680><c> says</c><00:03:43.769><c> pre</c>
+
+00:03:44.420 --> 00:03:44.430 align:start position:0%
+of the word notice how it says pre
+ 
+
+00:03:44.430 --> 00:03:46.910 align:start position:0%
+of the word notice how it says pre
+notice<00:03:45.090><c> how</c><00:03:45.209><c> it</c><00:03:45.269><c> says</c><00:03:45.329><c> in</c><00:03:45.750><c> notice</c><00:03:46.680><c> how</c><00:03:46.769><c> it</c><00:03:46.890><c> says</c>
+
+00:03:46.910 --> 00:03:46.920 align:start position:0%
+notice how it says in notice how it says
+ 
+
+00:03:46.920 --> 00:03:51.110 align:start position:0%
+notice how it says in notice how it says
+post<00:03:47.640><c> that</c><00:03:48.299><c> prefix</c><00:03:49.200><c> the</c><00:03:49.560><c> prefix</c><00:03:50.130><c> to</c><00:03:50.610><c> the</c><00:03:50.640><c> name</c>
+
+00:03:51.110 --> 00:03:51.120 align:start position:0%
+post that prefix the prefix to the name
+ 
+
+00:03:51.120 --> 00:03:55.130 align:start position:0%
+post that prefix the prefix to the name
+of<00:03:51.329><c> the</c><00:03:51.480><c> traversal</c><00:03:51.870><c> tells</c><00:03:52.650><c> us</c><00:03:53.070><c> when</c><00:03:54.000><c> we</c><00:03:54.570><c> visit</c>
+
+00:03:55.130 --> 00:03:55.140 align:start position:0%
+of the traversal tells us when we visit
+ 
+
+00:03:55.140 --> 00:03:58.220 align:start position:0%
+of the traversal tells us when we visit
+the<00:03:55.650><c> node</c><00:03:56.040><c> we're</c><00:03:56.340><c> sitting</c><00:03:56.790><c> at</c><00:03:56.940><c> so</c><00:03:57.540><c> what</c><00:03:57.989><c> I</c><00:03:58.019><c> want</c>
+
+00:03:58.220 --> 00:03:58.230 align:start position:0%
+the node we're sitting at so what I want
+ 
+
+00:03:58.230 --> 00:03:59.900 align:start position:0%
+the node we're sitting at so what I want
+you<00:03:58.320><c> to</c><00:03:58.380><c> see</c><00:03:58.620><c> is</c><00:03:58.799><c> in</c><00:03:59.250><c> a</c><00:03:59.400><c> pre</c><00:03:59.610><c> order</c><00:03:59.880><c> traversal</c>
+
+00:03:59.900 --> 00:03:59.910 align:start position:0%
+you to see is in a pre order traversal
+ 
+
+00:03:59.910 --> 00:04:03.170 align:start position:0%
+you to see is in a pre order traversal
+in<00:04:00.540><c> a</c><00:04:00.840><c> pre</c><00:04:01.019><c> order</c><00:04:01.260><c> traversal</c><00:04:01.290><c> we</c><00:04:02.220><c> visit</c><00:04:02.730><c> the</c>
+
+00:04:03.170 --> 00:04:03.180 align:start position:0%
+in a pre order traversal we visit the
+ 
+
+00:04:03.180 --> 00:04:06.470 align:start position:0%
+in a pre order traversal we visit the
+node<00:04:03.780><c> we</c><00:04:04.320><c> visit</c><00:04:04.739><c> the</c><00:04:05.070><c> left</c><00:04:05.400><c> subtree</c><00:04:05.760><c> we</c><00:04:06.120><c> visit</c>
+
+00:04:06.470 --> 00:04:06.480 align:start position:0%
+node we visit the left subtree we visit
+ 
+
+00:04:06.480 --> 00:04:08.330 align:start position:0%
+node we visit the left subtree we visit
+the<00:04:06.750><c> right</c><00:04:06.989><c> subtree</c><00:04:07.290><c> do</c><00:04:07.829><c> you</c><00:04:07.920><c> see</c><00:04:08.070><c> how</c><00:04:08.190><c> it's</c>
+
+00:04:08.330 --> 00:04:08.340 align:start position:0%
+the right subtree do you see how it's
+ 
+
+00:04:08.340 --> 00:04:10.699 align:start position:0%
+the right subtree do you see how it's
+called<00:04:08.489><c> pre</c><00:04:08.910><c> order</c><00:04:09.209><c> do</c><00:04:09.360><c> you</c><00:04:09.420><c> see</c><00:04:09.570><c> how</c><00:04:09.690><c> the</c><00:04:10.110><c> N</c><00:04:10.320><c> is</c>
+
+00:04:10.699 --> 00:04:10.709 align:start position:0%
+called pre order do you see how the N is
+ 
+
+00:04:10.709 --> 00:04:13.550 align:start position:0%
+called pre order do you see how the N is
+the<00:04:11.519><c> first</c><00:04:11.940><c> visited</c><00:04:12.690><c> you</c><00:04:12.840><c> see</c><00:04:12.959><c> how</c><00:04:13.019><c> it's</c><00:04:13.140><c> pre</c>
+
+00:04:13.550 --> 00:04:13.560 align:start position:0%
+the first visited you see how it's pre
+ 
+
+00:04:13.560 --> 00:04:16.190 align:start position:0%
+the first visited you see how it's pre
+before<00:04:14.220><c> the</c><00:04:14.400><c> left</c><00:04:14.549><c> and</c><00:04:14.790><c> right</c><00:04:14.970><c> so</c><00:04:15.269><c> for</c><00:04:15.600><c> inorder</c>
+
+00:04:16.190 --> 00:04:16.200 align:start position:0%
+before the left and right so for inorder
+ 
+
+00:04:16.200 --> 00:04:20.390 align:start position:0%
+before the left and right so for inorder
+think<00:04:16.560><c> of</c><00:04:16.680><c> it</c><00:04:16.799><c> as</c><00:04:16.919><c> in</c><00:04:17.400><c> so</c><00:04:18.150><c> left</c><00:04:18.690><c> subtree</c><00:04:19.400><c> visit</c>
+
+00:04:20.390 --> 00:04:20.400 align:start position:0%
+think of it as in so left subtree visit
+ 
+
+00:04:20.400 --> 00:04:21.860 align:start position:0%
+think of it as in so left subtree visit
+the<00:04:20.519><c> node</c><00:04:20.729><c> and</c><00:04:21.000><c> then</c><00:04:21.180><c> visit</c><00:04:21.359><c> the</c><00:04:21.630><c> right</c>
+
+00:04:21.860 --> 00:04:21.870 align:start position:0%
+the node and then visit the right
+ 
+
+00:04:21.870 --> 00:04:24.110 align:start position:0%
+the node and then visit the right
+subtree<00:04:22.229><c> so</c><00:04:22.740><c> it's</c><00:04:23.130><c> you</c><00:04:23.250><c> see</c><00:04:23.370><c> how</c><00:04:23.460><c> it's</c><00:04:23.610><c> in</c><00:04:23.789><c> do</c>
+
+00:04:24.110 --> 00:04:24.120 align:start position:0%
+subtree so it's you see how it's in do
+ 
+
+00:04:24.120 --> 00:04:25.480 align:start position:0%
+subtree so it's you see how it's in do
+you<00:04:24.180><c> see</c><00:04:24.330><c> how</c><00:04:24.419><c> it's</c><00:04:24.599><c> in</c><00:04:24.750><c> the</c>
+
+00:04:25.480 --> 00:04:25.490 align:start position:0%
+you see how it's in the
+ 
+
+00:04:25.490 --> 00:04:27.010 align:start position:0%
+you see how it's in the
+that's<00:04:25.880><c> how</c><00:04:25.970><c> you</c><00:04:26.030><c> remember</c><00:04:26.300><c> in</c><00:04:26.630><c> order</c>
+
+00:04:27.010 --> 00:04:27.020 align:start position:0%
+that's how you remember in order
+ 
+
+00:04:27.020 --> 00:04:29.559 align:start position:0%
+that's how you remember in order
+traversal<00:04:27.139><c> and</c><00:04:27.650><c> then</c><00:04:28.039><c> we</c><00:04:28.460><c> have</c><00:04:28.610><c> our</c><00:04:28.970><c> post</c>
+
+00:04:29.559 --> 00:04:29.569 align:start position:0%
+traversal and then we have our post
+ 
+
+00:04:29.569 --> 00:04:32.080 align:start position:0%
+traversal and then we have our post
+order<00:04:29.990><c> traversal</c><00:04:30.110><c> we</c><00:04:30.650><c> go</c><00:04:30.800><c> left</c><00:04:31.280><c> sub-tree</c><00:04:31.550><c> we</c>
+
+00:04:32.080 --> 00:04:32.090 align:start position:0%
+order traversal we go left sub-tree we
+ 
+
+00:04:32.090 --> 00:04:35.290 align:start position:0%
+order traversal we go left sub-tree we
+go<00:04:32.210><c> right</c><00:04:32.660><c> subtree</c><00:04:33.080><c> we</c><00:04:33.380><c> visit</c><00:04:33.919><c> the</c><00:04:34.190><c> node</c><00:04:34.520><c> so</c><00:04:35.030><c> do</c>
+
+00:04:35.290 --> 00:04:35.300 align:start position:0%
+go right subtree we visit the node so do
+ 
+
+00:04:35.300 --> 00:04:37.659 align:start position:0%
+go right subtree we visit the node so do
+you<00:04:35.389><c> see</c><00:04:35.509><c> how</c><00:04:35.660><c> it's</c><00:04:35.900><c> post</c><00:04:36.470><c> it's</c><00:04:36.860><c> after</c><00:04:37.520><c> the</c>
+
+00:04:37.659 --> 00:04:37.669 align:start position:0%
+you see how it's post it's after the
+ 
+
+00:04:37.669 --> 00:04:39.790 align:start position:0%
+you see how it's post it's after the
+left<00:04:37.880><c> and</c><00:04:38.060><c> right</c><00:04:38.210><c> so</c><00:04:38.569><c> the</c><00:04:38.990><c> left</c><00:04:39.319><c> and</c><00:04:39.560><c> right</c>
+
+00:04:39.790 --> 00:04:39.800 align:start position:0%
+left and right so the left and right
+ 
+
+00:04:39.800 --> 00:04:41.710 align:start position:0%
+left and right so the left and right
+stay<00:04:40.220><c> in</c><00:04:40.430><c> sequence</c><00:04:40.880><c> left</c><00:04:41.150><c> and</c><00:04:41.300><c> rights</c><00:04:41.479><c> and</c>
+
+00:04:41.710 --> 00:04:41.720 align:start position:0%
+stay in sequence left and rights and
+ 
+
+00:04:41.720 --> 00:04:45.909 align:start position:0%
+stay in sequence left and rights and
+sequence<00:04:42.229><c> but</c><00:04:42.860><c> the</c><00:04:43.490><c> the</c><00:04:44.300><c> prefix</c><00:04:44.900><c> tells</c><00:04:45.530><c> us</c>
+
+00:04:45.909 --> 00:04:45.919 align:start position:0%
+sequence but the the prefix tells us
+ 
+
+00:04:45.919 --> 00:04:49.210 align:start position:0%
+sequence but the the prefix tells us
+when<00:04:46.699><c> we</c><00:04:47.150><c> visit</c><00:04:47.539><c> the</c><00:04:47.690><c> node</c><00:04:47.930><c> before</c><00:04:48.440><c> the</c><00:04:48.979><c> sub</c>
+
+00:04:49.210 --> 00:04:49.220 align:start position:0%
+when we visit the node before the sub
+ 
+
+00:04:49.220 --> 00:04:50.589 align:start position:0%
+when we visit the node before the sub
+trees<00:04:49.460><c> the</c><00:04:49.639><c> sub</c><00:04:49.819><c> trees</c><00:04:50.000><c> will</c><00:04:50.150><c> be</c><00:04:50.180><c> left</c><00:04:50.449><c> to</c>
+
+00:04:50.589 --> 00:04:50.599 align:start position:0%
+trees the sub trees will be left to
+ 
+
+00:04:50.599 --> 00:04:52.390 align:start position:0%
+trees the sub trees will be left to
+right<00:04:50.750><c> but</c><00:04:51.169><c> when</c><00:04:51.590><c> do</c><00:04:51.710><c> we</c><00:04:51.800><c> visit</c><00:04:52.099><c> the</c><00:04:52.190><c> node</c>
+
+00:04:52.390 --> 00:04:52.400 align:start position:0%
+right but when do we visit the node
+ 
+
+00:04:52.400 --> 00:04:54.490 align:start position:0%
+right but when do we visit the node
+that's<00:04:52.639><c> what</c><00:04:52.940><c> the</c><00:04:53.060><c> prefix</c><00:04:53.479><c> tells</c><00:04:53.720><c> us</c><00:04:53.900><c> so</c><00:04:54.349><c> what</c>
+
+00:04:54.490 --> 00:04:54.500 align:start position:0%
+that's what the prefix tells us so what
+ 
+
+00:04:54.500 --> 00:04:55.839 align:start position:0%
+that's what the prefix tells us so what
+we're<00:04:54.650><c> gonna</c><00:04:54.710><c> do</c><00:04:54.979><c> is</c><00:04:55.099><c> we'll</c><00:04:55.370><c> do</c><00:04:55.520><c> a</c><00:04:55.550><c> pre-order</c>
+
+00:04:55.839 --> 00:04:55.849 align:start position:0%
+we're gonna do is we'll do a pre-order
+ 
+
+00:04:55.849 --> 00:04:57.760 align:start position:0%
+we're gonna do is we'll do a pre-order
+we'll<00:04:56.360><c> do</c><00:04:56.479><c> an</c><00:04:56.599><c> inorder</c><00:04:56.930><c> and</c><00:04:57.169><c> then</c><00:04:57.440><c> we'll</c><00:04:57.620><c> do</c><00:04:57.740><c> a</c>
+
+00:04:57.760 --> 00:04:57.770 align:start position:0%
+we'll do an inorder and then we'll do a
+ 
+
+00:04:57.770 --> 00:05:00.550 align:start position:0%
+we'll do an inorder and then we'll do a
+post<00:04:58.220><c> order</c><00:04:58.370><c> traversal</c><00:04:58.699><c> here</c><00:04:59.419><c> so</c><00:04:59.810><c> this</c><00:05:00.259><c> is</c>
+
+00:05:00.550 --> 00:05:00.560 align:start position:0%
+post order traversal here so this is
+ 
+
+00:05:00.560 --> 00:05:02.320 align:start position:0%
+post order traversal here so this is
+what<00:05:00.800><c> I</c><00:05:00.830><c> want</c><00:05:01.130><c> you</c><00:05:01.190><c> to</c><00:05:01.250><c> think</c><00:05:01.580><c> about</c><00:05:01.759><c> when</c>
+
+00:05:02.320 --> 00:05:02.330 align:start position:0%
+what I want you to think about when
+ 
+
+00:05:02.330 --> 00:05:03.850 align:start position:0%
+what I want you to think about when
+we're<00:05:02.509><c> traversing</c><00:05:02.690><c> a</c><00:05:03.050><c> tree</c><00:05:03.259><c> I'm</c><00:05:03.470><c> going</c><00:05:03.770><c> to</c>
+
+00:05:03.850 --> 00:05:03.860 align:start position:0%
+we're traversing a tree I'm going to
+ 
+
+00:05:03.860 --> 00:05:05.350 align:start position:0%
+we're traversing a tree I'm going to
+write<00:05:04.039><c> something</c><00:05:04.430><c> that's</c><00:05:04.460><c> going</c><00:05:04.789><c> to</c><00:05:04.970><c> help</c><00:05:05.150><c> you</c>
+
+00:05:05.350 --> 00:05:05.360 align:start position:0%
+write something that's going to help you
+ 
+
+00:05:05.360 --> 00:05:07.930 align:start position:0%
+write something that's going to help you
+so<00:05:05.750><c> I</c><00:05:06.020><c> want</c><00:05:06.410><c> you</c><00:05:06.530><c> to</c><00:05:06.740><c> think</c><00:05:07.220><c> of</c><00:05:07.520><c> recursion</c>
+
+00:05:07.930 --> 00:05:07.940 align:start position:0%
+so I want you to think of recursion
+ 
+
+00:05:07.940 --> 00:05:11.710 align:start position:0%
+so I want you to think of recursion
+think<00:05:08.539><c> of</c><00:05:08.660><c> recursion</c><00:05:09.080><c> as</c><00:05:09.410><c> a</c><00:05:09.979><c> certain</c><00:05:10.849><c> policy</c>
+
+00:05:11.710 --> 00:05:11.720 align:start position:0%
+think of recursion as a certain policy
+ 
+
+00:05:11.720 --> 00:05:14.200 align:start position:0%
+think of recursion as a certain policy
+we<00:05:11.900><c> have</c><00:05:12.050><c> to</c><00:05:12.199><c> execute</c><00:05:12.889><c> at</c><00:05:13.070><c> each</c><00:05:13.220><c> node</c><00:05:13.550><c> think</c><00:05:14.090><c> of</c>
+
+00:05:14.200 --> 00:05:14.210 align:start position:0%
+we have to execute at each node think of
+ 
+
+00:05:14.210 --> 00:05:17.050 align:start position:0%
+we have to execute at each node think of
+the<00:05:14.360><c> recursion</c><00:05:14.720><c> as</c><00:05:14.990><c> the</c><00:05:15.710><c> tasks</c><00:05:16.520><c> we</c><00:05:16.699><c> need</c><00:05:16.880><c> to</c><00:05:16.970><c> do</c>
+
+00:05:17.050 --> 00:05:17.060 align:start position:0%
+the recursion as the tasks we need to do
+ 
+
+00:05:17.060 --> 00:05:20.140 align:start position:0%
+the recursion as the tasks we need to do
+at<00:05:17.180><c> a</c><00:05:17.210><c> node</c><00:05:17.479><c> and</c><00:05:17.720><c> the</c><00:05:18.259><c> state</c><00:05:18.710><c> this</c><00:05:19.250><c> state</c><00:05:19.310><c> stays</c>
+
+00:05:20.140 --> 00:05:20.150 align:start position:0%
+at a node and the state this state stays
+ 
+
+00:05:20.150 --> 00:05:22.839 align:start position:0%
+at a node and the state this state stays
+on<00:05:20.479><c> the</c><00:05:20.630><c> call</c><00:05:20.840><c> stack</c><00:05:21.169><c> this</c><00:05:21.590><c> is</c><00:05:21.650><c> the</c><00:05:21.860><c> key</c><00:05:22.310><c> with</c>
+
+00:05:22.839 --> 00:05:22.849 align:start position:0%
+on the call stack this is the key with
+ 
+
+00:05:22.849 --> 00:05:25.300 align:start position:0%
+on the call stack this is the key with
+recursion<00:05:23.330><c> so</c><00:05:23.870><c> do</c><00:05:24.050><c> you</c><00:05:24.169><c> see</c><00:05:24.349><c> how</c><00:05:24.500><c> I</c><00:05:24.530><c> just</c><00:05:24.889><c> put</c>
+
+00:05:25.300 --> 00:05:25.310 align:start position:0%
+recursion so do you see how I just put
+ 
+
+00:05:25.310 --> 00:05:27.939 align:start position:0%
+recursion so do you see how I just put
+node<00:05:25.639><c> left</c><00:05:26.090><c> to</c><00:05:26.300><c> right</c><00:05:26.539><c> this</c><00:05:27.050><c> is</c><00:05:27.110><c> our</c><00:05:27.380><c> pre-order</c>
+
+00:05:27.939 --> 00:05:27.949 align:start position:0%
+node left to right this is our pre-order
+ 
+
+00:05:27.949 --> 00:05:29.890 align:start position:0%
+node left to right this is our pre-order
+we're<00:05:28.130><c> doing</c><00:05:28.340><c> pre-order</c><00:05:28.759><c> right</c><00:05:28.789><c> now</c><00:05:29.090><c> and</c><00:05:29.330><c> what</c>
+
+00:05:29.890 --> 00:05:29.900 align:start position:0%
+we're doing pre-order right now and what
+ 
+
+00:05:29.900 --> 00:05:32.320 align:start position:0%
+we're doing pre-order right now and what
+we<00:05:29.930><c> want</c><00:05:30.199><c> to</c><00:05:30.320><c> do</c><00:05:30.500><c> is</c><00:05:30.680><c> we</c><00:05:30.979><c> want</c><00:05:31.190><c> to</c><00:05:31.310><c> execute</c><00:05:31.880><c> the</c>
+
+00:05:32.320 --> 00:05:32.330 align:start position:0%
+we want to do is we want to execute the
+ 
+
+00:05:32.330 --> 00:05:34.990 align:start position:0%
+we want to do is we want to execute the
+policy<00:05:33.050><c> at</c><00:05:33.259><c> each</c><00:05:33.440><c> node</c><00:05:33.680><c> so</c><00:05:34.070><c> what</c><00:05:34.250><c> we</c><00:05:34.340><c> do</c><00:05:34.520><c> is</c><00:05:34.669><c> we</c>
+
+00:05:34.990 --> 00:05:35.000 align:start position:0%
+policy at each node so what we do is we
+ 
+
+00:05:35.000 --> 00:05:37.930 align:start position:0%
+policy at each node so what we do is we
+start<00:05:35.360><c> at</c><00:05:35.630><c> the</c><00:05:35.960><c> 10</c><00:05:36.199><c> I</c><00:05:36.440><c> see</c><00:05:36.889><c> I</c><00:05:37.130><c> have</c><00:05:37.370><c> to</c><00:05:37.430><c> do</c><00:05:37.729><c> a</c>
+
+00:05:37.930 --> 00:05:37.940 align:start position:0%
+start at the 10 I see I have to do a
+ 
+
+00:05:37.940 --> 00:05:40.120 align:start position:0%
+start at the 10 I see I have to do a
+node<00:05:38.389><c> visit</c><00:05:38.810><c> I</c><00:05:38.930><c> have</c><00:05:39.199><c> to</c><00:05:39.380><c> do</c><00:05:39.500><c> a</c><00:05:39.530><c> left</c><00:05:39.919><c> subtree</c>
+
+00:05:40.120 --> 00:05:40.130 align:start position:0%
+node visit I have to do a left subtree
+ 
+
+00:05:40.130 --> 00:05:42.010 align:start position:0%
+node visit I have to do a left subtree
+visit<00:05:40.550><c> I</c><00:05:40.639><c> have</c><00:05:40.759><c> to</c><00:05:40.909><c> do</c><00:05:41.000><c> a</c><00:05:41.030><c> right</c><00:05:41.330><c> subtree</c><00:05:41.750><c> visit</c>
+
+00:05:42.010 --> 00:05:42.020 align:start position:0%
+visit I have to do a right subtree visit
+ 
+
+00:05:42.020 --> 00:05:43.990 align:start position:0%
+visit I have to do a right subtree visit
+so<00:05:42.320><c> what</c><00:05:42.500><c> I'm</c><00:05:42.590><c> gonna</c><00:05:42.740><c> do</c><00:05:42.949><c> is</c><00:05:43.099><c> I'm</c><00:05:43.280><c> gonna</c><00:05:43.550><c> do</c><00:05:43.849><c> the</c>
+
+00:05:43.990 --> 00:05:44.000 align:start position:0%
+so what I'm gonna do is I'm gonna do the
+ 
+
+00:05:44.000 --> 00:05:45.879 align:start position:0%
+so what I'm gonna do is I'm gonna do the
+node<00:05:44.210><c> visit</c><00:05:44.570><c> I'm</c><00:05:44.690><c> gonna</c><00:05:44.870><c> just</c><00:05:45.050><c> output</c><00:05:45.440><c> 10</c><00:05:45.650><c> and</c>
+
+00:05:45.879 --> 00:05:45.889 align:start position:0%
+node visit I'm gonna just output 10 and
+ 
+
+00:05:45.889 --> 00:05:48.010 align:start position:0%
+node visit I'm gonna just output 10 and
+what<00:05:46.099><c> I'm</c><00:05:46.190><c> gonna</c><00:05:46.340><c> do</c><00:05:46.550><c> is</c><00:05:46.699><c> I'm</c><00:05:46.880><c> gonna</c><00:05:47.000><c> erase</c><00:05:47.539><c> the</c>
+
+00:05:48.010 --> 00:05:48.020 align:start position:0%
+what I'm gonna do is I'm gonna erase the
+ 
+
+00:05:48.020 --> 00:05:50.560 align:start position:0%
+what I'm gonna do is I'm gonna erase the
+end<00:05:48.289><c> so</c><00:05:48.889><c> I'm</c><00:05:49.130><c> just</c><00:05:49.340><c> familiarizing</c><00:05:50.210><c> you</c><00:05:50.539><c> with</c>
+
+00:05:50.560 --> 00:05:50.570 align:start position:0%
+end so I'm just familiarizing you with
+ 
+
+00:05:50.570 --> 00:05:51.999 align:start position:0%
+end so I'm just familiarizing you with
+the<00:05:50.719><c> example</c><00:05:51.380><c> that</c><00:05:51.409><c> we're</c><00:05:51.620><c> walking</c><00:05:51.979><c> through</c>
+
+00:05:51.999 --> 00:05:52.009 align:start position:0%
+the example that we're walking through
+ 
+
+00:05:52.009 --> 00:05:54.580 align:start position:0%
+the example that we're walking through
+and<00:05:52.340><c> notice</c><00:05:52.820><c> we</c><00:05:53.240><c> don't</c><00:05:53.690><c> just</c><00:05:53.960><c> have</c><00:05:54.139><c> to</c><00:05:54.259><c> print</c><00:05:54.500><c> a</c>
+
+00:05:54.580 --> 00:05:54.590 align:start position:0%
+and notice we don't just have to print a
+ 
+
+00:05:54.590 --> 00:05:57.580 align:start position:0%
+and notice we don't just have to print a
+node<00:05:54.800><c> we</c><00:05:55.009><c> can</c><00:05:55.159><c> do</c><00:05:55.310><c> any</c><00:05:55.550><c> form</c><00:05:56.330><c> of</c><00:05:56.509><c> work</c><00:05:57.020><c> the</c>
+
+00:05:57.580 --> 00:05:57.590 align:start position:0%
+node we can do any form of work the
+ 
+
+00:05:57.590 --> 00:06:00.399 align:start position:0%
+node we can do any form of work the
+whole<00:05:57.889><c> point</c><00:05:58.130><c> is</c><00:05:58.570><c> visitation</c><00:05:59.570><c> we</c><00:05:59.690><c> want</c><00:05:59.900><c> to</c><00:06:00.020><c> get</c>
+
+00:06:00.399 --> 00:06:00.409 align:start position:0%
+whole point is visitation we want to get
+ 
+
+00:06:00.409 --> 00:06:02.860 align:start position:0%
+whole point is visitation we want to get
+our<00:06:00.590><c> fundamentals</c><00:06:01.460><c> down</c><00:06:01.550><c> for</c><00:06:02.180><c> visiting</c><00:06:02.750><c> a</c>
+
+00:06:02.860 --> 00:06:02.870 align:start position:0%
+our fundamentals down for visiting a
+ 
+
+00:06:02.870 --> 00:06:04.899 align:start position:0%
+our fundamentals down for visiting a
+node<00:06:03.020><c> right</c><00:06:03.080><c> now</c><00:06:03.440><c> so</c><00:06:04.039><c> what</c><00:06:04.340><c> we're</c><00:06:04.460><c> going</c><00:06:04.610><c> to</c><00:06:04.669><c> do</c>
+
+00:06:04.899 --> 00:06:04.909 align:start position:0%
+node right now so what we're going to do
+ 
+
+00:06:04.909 --> 00:06:07.420 align:start position:0%
+node right now so what we're going to do
+is<00:06:05.060><c> we're</c><00:06:05.449><c> going</c><00:06:05.630><c> to</c><00:06:05.780><c> execute</c><00:06:06.320><c> our</c><00:06:06.590><c> policy</c><00:06:07.250><c> at</c>
+
+00:06:07.420 --> 00:06:07.430 align:start position:0%
+is we're going to execute our policy at
+ 
+
+00:06:07.430 --> 00:06:09.640 align:start position:0%
+is we're going to execute our policy at
+this<00:06:07.729><c> stack</c><00:06:08.030><c> frame</c><00:06:08.060><c> we're</c><00:06:08.719><c> going</c><00:06:08.990><c> to</c><00:06:09.169><c> say</c><00:06:09.440><c> I</c>
+
+00:06:09.640 --> 00:06:09.650 align:start position:0%
+this stack frame we're going to say I
+ 
+
+00:06:09.650 --> 00:06:12.070 align:start position:0%
+this stack frame we're going to say I
+need<00:06:09.860><c> to</c><00:06:10.130><c> visit</c><00:06:10.370><c> my</c><00:06:10.639><c> left</c><00:06:10.909><c> so</c><00:06:11.330><c> this</c><00:06:11.810><c> stack</c>
+
+00:06:12.070 --> 00:06:12.080 align:start position:0%
+need to visit my left so this stack
+ 
+
+00:06:12.080 --> 00:06:14.170 align:start position:0%
+need to visit my left so this stack
+frame<00:06:12.110><c> says</c><00:06:12.620><c> I</c><00:06:12.800><c> need</c><00:06:13.250><c> to</c><00:06:13.490><c> visit</c><00:06:13.639><c> the</c><00:06:13.969><c> left</c>
+
+00:06:14.170 --> 00:06:14.180 align:start position:0%
+frame says I need to visit the left
+ 
+
+00:06:14.180 --> 00:06:15.999 align:start position:0%
+frame says I need to visit the left
+subtree<00:06:14.419><c> so</c><00:06:14.990><c> we're</c><00:06:15.169><c> going</c><00:06:15.349><c> to</c><00:06:15.500><c> circle</c><00:06:15.860><c> the</c>
+
+00:06:15.999 --> 00:06:16.009 align:start position:0%
+subtree so we're going to circle the
+ 
+
+00:06:16.009 --> 00:06:18.700 align:start position:0%
+subtree so we're going to circle the
+left<00:06:16.219><c> okay</c><00:06:16.759><c> so</c><00:06:17.090><c> now</c><00:06:17.330><c> we</c><00:06:17.389><c> recurse</c><00:06:18.020><c> and</c><00:06:18.289><c> now</c><00:06:18.650><c> we</c>
+
+00:06:18.700 --> 00:06:18.710 align:start position:0%
+left okay so now we recurse and now we
+ 
+
+00:06:18.710 --> 00:06:20.350 align:start position:0%
+left okay so now we recurse and now we
+just<00:06:18.919><c> circled</c><00:06:19.340><c> the</c><00:06:19.460><c> left</c><00:06:19.699><c> and</c><00:06:19.909><c> now</c><00:06:20.210><c> we're</c>
+
+00:06:20.350 --> 00:06:20.360 align:start position:0%
+just circled the left and now we're
+ 
+
+00:06:20.360 --> 00:06:22.420 align:start position:0%
+just circled the left and now we're
+gonna<00:06:20.479><c> come</c><00:06:20.719><c> down</c><00:06:20.750><c> and</c><00:06:21.320><c> we'll</c><00:06:21.650><c> come</c><00:06:21.860><c> to</c><00:06:21.889><c> the</c><00:06:22.070><c> 7</c>
+
+00:06:22.420 --> 00:06:22.430 align:start position:0%
+gonna come down and we'll come to the 7
+ 
+
+00:06:22.430 --> 00:06:25.629 align:start position:0%
+gonna come down and we'll come to the 7
+what<00:06:22.909><c> is</c><00:06:22.940><c> the</c><00:06:23.060><c> policy</c><00:06:23.419><c> at</c><00:06:23.780><c> 7</c><00:06:24.169><c> 7</c><00:06:24.590><c> says</c><00:06:24.949><c> ok</c><00:06:25.370><c> what</c>
+
+00:06:25.629 --> 00:06:25.639 align:start position:0%
+what is the policy at 7 7 says ok what
+ 
+
+00:06:25.639 --> 00:06:27.310 align:start position:0%
+what is the policy at 7 7 says ok what
+do<00:06:25.759><c> I</c><00:06:25.849><c> need</c><00:06:25.909><c> to</c><00:06:26.120><c> do</c><00:06:26.270><c> here</c><00:06:26.479><c> in</c><00:06:26.599><c> my</c><00:06:26.630><c> stack</c><00:06:27.020><c> frame</c>
+
+00:06:27.310 --> 00:06:27.320 align:start position:0%
+do I need to do here in my stack frame
+ 
+
+00:06:27.320 --> 00:06:32.320 align:start position:0%
+do I need to do here in my stack frame
+so<00:06:27.800><c> what</c><00:06:28.070><c> we</c><00:06:28.190><c> see</c><00:06:28.460><c> is</c><00:06:28.610><c> we</c><00:06:29.030><c> see</c><00:06:29.060><c> that</c><00:06:29.509><c> 7</c><00:06:29.990><c> has</c><00:06:30.320><c> 2</c><00:06:31.330><c> we</c>
+
+00:06:32.320 --> 00:06:32.330 align:start position:0%
+so what we see is we see that 7 has 2 we
+ 
+
+00:06:32.330 --> 00:06:37.390 align:start position:0%
+so what we see is we see that 7 has 2 we
+see<00:06:32.599><c> that</c><00:06:32.630><c> 7</c><00:06:33.500><c> has</c><00:06:33.770><c> to</c><00:06:33.800><c> do</c><00:06:34.810><c> we</c><00:06:35.810><c> see</c><00:06:36.110><c> that</c><00:06:36.500><c> 7</c><00:06:37.159><c> has</c>
+
+00:06:37.390 --> 00:06:37.400 align:start position:0%
+see that 7 has to do we see that 7 has
+ 
+
+00:06:37.400 --> 00:06:38.860 align:start position:0%
+see that 7 has to do we see that 7 has
+to<00:06:37.430><c> do</c><00:06:37.760><c> a</c><00:06:37.789><c> node</c><00:06:38.060><c> visitation</c>
+
+00:06:38.860 --> 00:06:38.870 align:start position:0%
+to do a node visitation
+ 
+
+00:06:38.870 --> 00:06:40.420 align:start position:0%
+to do a node visitation
+so<00:06:39.110><c> what</c><00:06:39.260><c> we're</c><00:06:39.380><c> going</c><00:06:39.530><c> to</c><00:06:39.620><c> do</c><00:06:39.889><c> is</c><00:06:40.070><c> we're</c><00:06:40.310><c> going</c>
+
+00:06:40.420 --> 00:06:40.430 align:start position:0%
+so what we're going to do is we're going
+ 
+
+00:06:40.430 --> 00:06:42.909 align:start position:0%
+so what we're going to do is we're going
+to<00:06:40.639><c> visit</c><00:06:40.850><c> seven</c><00:06:41.449><c> and</c><00:06:41.630><c> notice</c><00:06:42.080><c> the</c><00:06:42.260><c> next</c><00:06:42.530><c> step</c>
+
+00:06:42.909 --> 00:06:42.919 align:start position:0%
+to visit seven and notice the next step
+ 
+
+00:06:42.919 --> 00:06:45.400 align:start position:0%
+to visit seven and notice the next step
+in<00:06:43.130><c> sevens</c><00:06:43.550><c> policy</c><00:06:44.180><c> in</c><00:06:44.360><c> this</c><00:06:44.600><c> stack</c><00:06:44.870><c> frame</c><00:06:44.900><c> is</c>
+
+00:06:45.400 --> 00:06:45.410 align:start position:0%
+in sevens policy in this stack frame is
+ 
+
+00:06:45.410 --> 00:06:47.710 align:start position:0%
+in sevens policy in this stack frame is
+to<00:06:45.860><c> visit</c><00:06:46.040><c> the</c><00:06:46.190><c> left</c><00:06:46.430><c> subtree</c><00:06:46.669><c> so</c><00:06:47.000><c> let's</c><00:06:47.240><c> do</c><00:06:47.419><c> it</c>
+
+00:06:47.710 --> 00:06:47.720 align:start position:0%
+to visit the left subtree so let's do it
+ 
+
+00:06:47.720 --> 00:06:49.930 align:start position:0%
+to visit the left subtree so let's do it
+so<00:06:47.870><c> we</c><00:06:48.199><c> visit</c><00:06:48.560><c> the</c><00:06:48.650><c> left</c><00:06:48.860><c> subtree</c><00:06:49.100><c> and</c><00:06:49.460><c> now</c>
+
+00:06:49.930 --> 00:06:49.940 align:start position:0%
+so we visit the left subtree and now
+ 
+
+00:06:49.940 --> 00:06:53.140 align:start position:0%
+so we visit the left subtree and now
+what<00:06:50.120><c> we</c><00:06:50.240><c> need</c><00:06:50.419><c> to</c><00:06:50.479><c> do</c><00:06:50.810><c> is</c><00:06:51.050><c> we</c><00:06:51.740><c> need</c><00:06:51.949><c> to</c><00:06:52.190><c> do</c><00:06:52.669><c> this</c>
+
+00:06:53.140 --> 00:06:53.150 align:start position:0%
+what we need to do is we need to do this
+ 
+
+00:06:53.150 --> 00:06:55.450 align:start position:0%
+what we need to do is we need to do this
+policy<00:06:53.870><c> at</c><00:06:53.990><c> this</c><00:06:54.169><c> stack</c><00:06:54.440><c> frame</c><00:06:54.470><c> so</c><00:06:55.040><c> do</c><00:06:55.160><c> you</c><00:06:55.250><c> see</c>
+
+00:06:55.450 --> 00:06:55.460 align:start position:0%
+policy at this stack frame so do you see
+ 
+
+00:06:55.460 --> 00:06:57.520 align:start position:0%
+policy at this stack frame so do you see
+how<00:06:55.610><c> recursion</c><00:06:56.210><c> is</c><00:06:56.330><c> we're</c><00:06:56.900><c> executing</c><00:06:57.199><c> the</c>
+
+00:06:57.520 --> 00:06:57.530 align:start position:0%
+how recursion is we're executing the
+ 
+
+00:06:57.530 --> 00:06:59.950 align:start position:0%
+how recursion is we're executing the
+same<00:06:57.710><c> policy</c><00:06:58.220><c> at</c><00:06:58.400><c> each</c><00:06:58.580><c> node</c><00:06:58.850><c> but</c><00:06:59.510><c> it's</c><00:06:59.720><c> going</c>
+
+00:06:59.950 --> 00:06:59.960 align:start position:0%
+same policy at each node but it's going
+ 
+
+00:06:59.960 --> 00:07:01.689 align:start position:0%
+same policy at each node but it's going
+to<00:07:00.050><c> give</c><00:07:00.260><c> us</c><00:07:00.440><c> the</c><00:07:00.770><c> behavior</c><00:07:00.919><c> we</c><00:07:01.310><c> desire</c>
+
+00:07:01.689 --> 00:07:01.699 align:start position:0%
+to give us the behavior we desire
+ 
+
+00:07:01.699 --> 00:07:03.580 align:start position:0%
+to give us the behavior we desire
+because<00:07:02.419><c> of</c><00:07:02.600><c> the</c><00:07:02.690><c> way</c><00:07:02.840><c> we're</c><00:07:03.020><c> ordering</c><00:07:03.350><c> the</c>
+
+00:07:03.580 --> 00:07:03.590 align:start position:0%
+because of the way we're ordering the
+ 
+
+00:07:03.590 --> 00:07:05.890 align:start position:0%
+because of the way we're ordering the
+visitations<00:07:04.280><c> right</c><00:07:04.580><c> so</c><00:07:05.240><c> what</c><00:07:05.600><c> we're</c><00:07:05.720><c> going</c><00:07:05.870><c> to</c>
+
+00:07:05.890 --> 00:07:05.900 align:start position:0%
+visitations right so what we're going to
+ 
+
+00:07:05.900 --> 00:07:07.960 align:start position:0%
+visitations right so what we're going to
+do<00:07:06.080><c> is</c><00:07:06.199><c> we'll</c><00:07:06.380><c> visit</c><00:07:06.530><c> the</c><00:07:06.770><c> six</c><00:07:07.010><c> and</c><00:07:07.250><c> then</c><00:07:07.729><c> we're</c>
+
+00:07:07.960 --> 00:07:07.970 align:start position:0%
+do is we'll visit the six and then we're
+ 
+
+00:07:07.970 --> 00:07:10.000 align:start position:0%
+do is we'll visit the six and then we're
+going<00:07:08.120><c> to</c><00:07:08.330><c> recurse</c><00:07:08.690><c> and</c><00:07:08.990><c> then</c><00:07:09.530><c> we're</c><00:07:09.680><c> going</c><00:07:09.889><c> to</c>
+
+00:07:10.000 --> 00:07:10.010 align:start position:0%
+going to recurse and then we're going to
+ 
+
+00:07:10.010 --> 00:07:11.530 align:start position:0%
+going to recurse and then we're going to
+come<00:07:10.190><c> to</c><00:07:10.340><c> the</c><00:07:10.430><c> one</c><00:07:10.610><c> we're</c><00:07:10.850><c> going</c><00:07:11.000><c> to</c><00:07:11.090><c> visit</c><00:07:11.270><c> the</c>
+
+00:07:11.530 --> 00:07:11.540 align:start position:0%
+come to the one we're going to visit the
+ 
+
+00:07:11.540 --> 00:07:13.420 align:start position:0%
+come to the one we're going to visit the
+one<00:07:11.720><c> and</c><00:07:11.960><c> then</c><00:07:12.169><c> one</c><00:07:12.440><c> says</c><00:07:12.710><c> I</c><00:07:12.860><c> need</c><00:07:12.919><c> a</c><00:07:13.040><c> visit</c><00:07:13.340><c> my</c>
+
+00:07:13.420 --> 00:07:13.430 align:start position:0%
+one and then one says I need a visit my
+ 
+
+00:07:13.430 --> 00:07:15.670 align:start position:0%
+one and then one says I need a visit my
+left<00:07:13.669><c> subtree</c><00:07:13.910><c> we</c><00:07:14.419><c> hit</c><00:07:14.600><c> a</c><00:07:14.630><c> base</c><00:07:14.840><c> case</c><00:07:15.080><c> nothing</c>
+
+00:07:15.670 --> 00:07:15.680 align:start position:0%
+left subtree we hit a base case nothing
+ 
+
+00:07:15.680 --> 00:07:18.310 align:start position:0%
+left subtree we hit a base case nothing
+we<00:07:15.830><c> come</c><00:07:16.010><c> back</c><00:07:16.190><c> one</c><00:07:16.820><c> says</c><00:07:17.180><c> okay</c><00:07:17.690><c> I</c><00:07:17.720><c> finished</c><00:07:18.169><c> my</c>
+
+00:07:18.310 --> 00:07:18.320 align:start position:0%
+we come back one says okay I finished my
+ 
+
+00:07:18.320 --> 00:07:20.170 align:start position:0%
+we come back one says okay I finished my
+left<00:07:18.560><c> so</c><00:07:18.800><c> I</c><00:07:18.830><c> can</c><00:07:18.950><c> erase</c><00:07:19.280><c> that</c><00:07:19.490><c> I'm</c><00:07:19.700><c> done</c><00:07:19.880><c> and</c>
+
+00:07:20.170 --> 00:07:20.180 align:start position:0%
+left so I can erase that I'm done and
+ 
+
+00:07:20.180 --> 00:07:22.570 align:start position:0%
+left so I can erase that I'm done and
+then<00:07:20.270><c> what</c><00:07:20.960><c> is</c><00:07:21.080><c> one's</c><00:07:21.320><c> policy</c><00:07:21.950><c> what</c><00:07:22.340><c> is</c><00:07:22.460><c> the</c>
+
+00:07:22.570 --> 00:07:22.580 align:start position:0%
+then what is one's policy what is the
+ 
+
+00:07:22.580 --> 00:07:24.490 align:start position:0%
+then what is one's policy what is the
+policy<00:07:22.820><c> at</c><00:07:23.210><c> this</c><00:07:23.389><c> stack</c><00:07:23.570><c> frame</c><00:07:23.600><c> what</c><00:07:24.050><c> is</c><00:07:24.169><c> left</c>
+
+00:07:24.490 --> 00:07:24.500 align:start position:0%
+policy at this stack frame what is left
+ 
+
+00:07:24.500 --> 00:07:27.159 align:start position:0%
+policy at this stack frame what is left
+for<00:07:25.190><c> this</c><00:07:25.610><c> recursion</c><00:07:26.300><c> in</c><00:07:26.630><c> this</c><00:07:26.840><c> stack</c><00:07:27.139><c> frame</c>
+
+00:07:27.159 --> 00:07:27.169 align:start position:0%
+for this recursion in this stack frame
+ 
+
+00:07:27.169 --> 00:07:29.710 align:start position:0%
+for this recursion in this stack frame
+to<00:07:27.650><c> finish</c><00:07:27.919><c> and</c><00:07:28.130><c> we</c><00:07:28.550><c> see</c><00:07:28.760><c> all</c><00:07:29.030><c> that's</c><00:07:29.389><c> left</c><00:07:29.600><c> is</c>
+
+00:07:29.710 --> 00:07:29.720 align:start position:0%
+to finish and we see all that's left is
+ 
+
+00:07:29.720 --> 00:07:31.300 align:start position:0%
+to finish and we see all that's left is
+visit<00:07:30.050><c> the</c><00:07:30.080><c> right</c><00:07:30.289><c> subtree</c><00:07:30.560><c> let's</c><00:07:30.919><c> visit</c><00:07:31.220><c> the</c>
+
+00:07:31.300 --> 00:07:31.310 align:start position:0%
+visit the right subtree let's visit the
+ 
+
+00:07:31.310 --> 00:07:32.950 align:start position:0%
+visit the right subtree let's visit the
+right<00:07:31.460><c> subtree</c><00:07:31.729><c> and</c><00:07:32.030><c> then</c><00:07:32.330><c> we</c><00:07:32.479><c> see</c><00:07:32.750><c> that</c>
+
+00:07:32.950 --> 00:07:32.960 align:start position:0%
+right subtree and then we see that
+ 
+
+00:07:32.960 --> 00:07:34.810 align:start position:0%
+right subtree and then we see that
+there's<00:07:33.169><c> nothing</c><00:07:33.350><c> so</c><00:07:33.710><c> we</c><00:07:33.830><c> come</c><00:07:34.039><c> back</c><00:07:34.190><c> and</c><00:07:34.490><c> now</c>
+
+00:07:34.810 --> 00:07:34.820 align:start position:0%
+there's nothing so we come back and now
+ 
+
+00:07:34.820 --> 00:07:36.939 align:start position:0%
+there's nothing so we come back and now
+one<00:07:35.150><c> has</c><00:07:35.180><c> nothing</c><00:07:35.690><c> to</c><00:07:35.720><c> do</c><00:07:35.990><c> so</c><00:07:36.380><c> now</c><00:07:36.620><c> we</c><00:07:36.680><c> return</c>
+
+00:07:36.939 --> 00:07:36.949 align:start position:0%
+one has nothing to do so now we return
+ 
+
+00:07:36.949 --> 00:07:39.580 align:start position:0%
+one has nothing to do so now we return
+to<00:07:37.250><c> our</c><00:07:37.340><c> call</c><00:07:37.610><c> and</c><00:07:37.880><c> now</c><00:07:38.360><c> 6</c><00:07:38.750><c> says</c><00:07:38.960><c> okay</c><00:07:39.320><c> thank</c>
+
+00:07:39.580 --> 00:07:39.590 align:start position:0%
+to our call and now 6 says okay thank
+ 
+
+00:07:39.590 --> 00:07:41.320 align:start position:0%
+to our call and now 6 says okay thank
+you<00:07:39.650><c> left</c><00:07:39.949><c> subtree</c><00:07:40.190><c> you're</c><00:07:40.729><c> finished</c><00:07:41.120><c> now</c>
+
+00:07:41.320 --> 00:07:41.330 align:start position:0%
+you left subtree you're finished now
+ 
+
+00:07:41.330 --> 00:07:43.510 align:start position:0%
+you left subtree you're finished now
+what<00:07:41.750><c> is</c><00:07:41.870><c> next</c><00:07:42.139><c> in</c><00:07:42.380><c> sixes</c><00:07:42.800><c> stack</c><00:07:43.039><c> frame</c><00:07:43.310><c> and</c>
+
+00:07:43.510 --> 00:07:43.520 align:start position:0%
+what is next in sixes stack frame and
+ 
+
+00:07:43.520 --> 00:07:46.390 align:start position:0%
+what is next in sixes stack frame and
+like<00:07:43.729><c> again</c><00:07:44.240><c> I</c><00:07:44.419><c> say</c><00:07:44.630><c> stack</c><00:07:45.289><c> frames</c><00:07:45.650><c> but</c><00:07:46.190><c> the</c>
+
+00:07:46.390 --> 00:07:46.400 align:start position:0%
+like again I say stack frames but the
+ 
+
+00:07:46.400 --> 00:07:48.820 align:start position:0%
+like again I say stack frames but the
+thing<00:07:46.610><c> is</c><00:07:46.639><c> we</c><00:07:47.330><c> don't</c><00:07:47.570><c> have</c><00:07:47.840><c> to</c><00:07:48.110><c> use</c><00:07:48.380><c> the</c><00:07:48.650><c> call</c>
+
+00:07:48.820 --> 00:07:48.830 align:start position:0%
+thing is we don't have to use the call
+ 
+
+00:07:48.830 --> 00:07:51.670 align:start position:0%
+thing is we don't have to use the call
+stack<00:07:49.130><c> we</c><00:07:49.340><c> could</c><00:07:49.520><c> make</c><00:07:49.820><c> our</c><00:07:50.060><c> own</c><00:07:50.090><c> stack</c><00:07:50.930><c> we</c><00:07:51.530><c> can</c>
+
+00:07:51.670 --> 00:07:51.680 align:start position:0%
+stack we could make our own stack we can
+ 
+
+00:07:51.680 --> 00:07:53.409 align:start position:0%
+stack we could make our own stack we can
+make<00:07:51.830><c> our</c><00:07:52.010><c> own</c><00:07:52.039><c> stack</c><00:07:52.460><c> and</c><00:07:52.760><c> then</c><00:07:53.060><c> we</c><00:07:53.240><c> could</c>
+
+00:07:53.409 --> 00:07:53.419 align:start position:0%
+make our own stack and then we could
+ 
+
+00:07:53.419 --> 00:07:56.110 align:start position:0%
+make our own stack and then we could
+execute<00:07:53.990><c> the</c><00:07:54.590><c> traversal</c><00:07:54.979><c> that</c><00:07:55.310><c> way</c><00:07:55.490><c> so</c><00:07:55.849><c> it</c>
+
+00:07:56.110 --> 00:07:56.120 align:start position:0%
+execute the traversal that way so it
+ 
+
+00:07:56.120 --> 00:07:58.029 align:start position:0%
+execute the traversal that way so it
+just<00:07:56.570><c> depends</c><00:07:56.930><c> on</c><00:07:57.080><c> the</c><00:07:57.229><c> traversal</c><00:07:57.680><c> and</c><00:07:57.830><c> what</c>
+
+00:07:58.029 --> 00:07:58.039 align:start position:0%
+just depends on the traversal and what
+ 
+
+00:07:58.039 --> 00:08:00.670 align:start position:0%
+just depends on the traversal and what
+implementation<00:07:58.729><c> you</c><00:07:58.820><c> want</c><00:07:58.970><c> to</c><00:07:59.090><c> do</c><00:07:59.210><c> so</c><00:07:59.960><c> this</c>
+
+00:08:00.670 --> 00:08:00.680 align:start position:0%
+implementation you want to do so this
+ 
+
+00:08:00.680 --> 00:08:03.219 align:start position:0%
+implementation you want to do so this
+says<00:08:01.190><c> I</c><00:08:01.400><c> need</c><00:08:01.550><c> to</c><00:08:01.789><c> visit</c><00:08:01.910><c> my</c><00:08:02.120><c> right</c><00:08:02.300><c> so</c><00:08:02.660><c> the</c><00:08:02.960><c> six</c>
+
+00:08:03.219 --> 00:08:03.229 align:start position:0%
+says I need to visit my right so the six
+ 
+
+00:08:03.229 --> 00:08:05.140 align:start position:0%
+says I need to visit my right so the six
+visits<00:08:03.590><c> is</c><00:08:03.710><c> right</c><00:08:03.919><c> there's</c><00:08:04.190><c> nothing</c><00:08:04.430><c> there</c><00:08:04.760><c> so</c>
+
+00:08:05.140 --> 00:08:05.150 align:start position:0%
+visits is right there's nothing there so
+ 
+
+00:08:05.150 --> 00:08:07.390 align:start position:0%
+visits is right there's nothing there so
+six<00:08:05.389><c> comes</c><00:08:05.599><c> back</c><00:08:05.840><c> so</c><00:08:06.229><c> now</c><00:08:06.440><c> six</c><00:08:06.830><c> has</c><00:08:06.950><c> nothing</c><00:08:07.280><c> to</c>
+
+00:08:07.390 --> 00:08:07.400 align:start position:0%
+six comes back so now six has nothing to
+ 
+
+00:08:07.400 --> 00:08:09.400 align:start position:0%
+six comes back so now six has nothing to
+do<00:08:07.580><c> it</c><00:08:07.940><c> returns</c><00:08:08.270><c> to</c><00:08:08.450><c> its</c><00:08:08.479><c> caller</c><00:08:08.780><c> seven</c><00:08:09.260><c> in</c>
+
+00:08:09.400 --> 00:08:09.410 align:start position:0%
+do it returns to its caller seven in
+ 
+
+00:08:09.410 --> 00:08:12.550 align:start position:0%
+do it returns to its caller seven in
+sevens<00:08:10.400><c> stack</c><00:08:11.000><c> frame</c><00:08:11.330><c> in</c><00:08:11.510><c> its</c><00:08:11.720><c> policy</c><00:08:12.320><c> its</c>
+
+00:08:12.550 --> 00:08:12.560 align:start position:0%
+sevens stack frame in its policy its
+ 
+
+00:08:12.560 --> 00:08:15.159 align:start position:0%
+sevens stack frame in its policy its
+stack<00:08:12.860><c> frame</c><00:08:12.889><c> it</c><00:08:13.400><c> says</c><00:08:13.940><c> I</c><00:08:14.150><c> visited</c><00:08:14.750><c> my</c><00:08:14.930><c> left</c>
+
+00:08:15.159 --> 00:08:15.169 align:start position:0%
+stack frame it says I visited my left
+ 
+
+00:08:15.169 --> 00:08:17.230 align:start position:0%
+stack frame it says I visited my left
+and<00:08:15.440><c> now</c><00:08:15.770><c> all</c><00:08:15.950><c> seven</c><00:08:16.280><c> has</c><00:08:16.370><c> to</c><00:08:16.520><c> do</c><00:08:16.639><c> is</c><00:08:16.760><c> visit</c><00:08:16.940><c> its</c>
+
+00:08:17.230 --> 00:08:17.240 align:start position:0%
+and now all seven has to do is visit its
+ 
+
+00:08:17.240 --> 00:08:18.940 align:start position:0%
+and now all seven has to do is visit its
+right<00:08:17.479><c> subtree</c><00:08:17.720><c> there's</c><00:08:18.200><c> stuff</c><00:08:18.440><c> to</c><00:08:18.560><c> do</c><00:08:18.710><c> over</c>
+
+00:08:18.940 --> 00:08:18.950 align:start position:0%
+right subtree there's stuff to do over
+ 
+
+00:08:18.950 --> 00:08:21.279 align:start position:0%
+right subtree there's stuff to do over
+here<00:08:18.979><c> so</c><00:08:19.340><c> let's</c><00:08:19.669><c> do</c><00:08:19.849><c> that</c><00:08:19.910><c> so</c><00:08:20.330><c> now</c><00:08:20.510><c> eight</c><00:08:20.780><c> says</c>
+
+00:08:21.279 --> 00:08:21.289 align:start position:0%
+here so let's do that so now eight says
+ 
+
+00:08:21.289 --> 00:08:22.480 align:start position:0%
+here so let's do that so now eight says
+what<00:08:21.680><c> do</c><00:08:21.740><c> I</c><00:08:21.830><c> need</c><00:08:21.889><c> to</c><00:08:22.130><c> do</c>
+
+00:08:22.480 --> 00:08:22.490 align:start position:0%
+what do I need to do
+ 
+
+00:08:22.490 --> 00:08:24.129 align:start position:0%
+what do I need to do
+what<00:08:22.669><c> does</c><00:08:22.820><c> eight</c><00:08:23.000><c> need</c><00:08:23.210><c> to</c><00:08:23.330><c> do</c><00:08:23.479><c> it</c><00:08:23.720><c> needs</c><00:08:23.990><c> to</c>
+
+00:08:24.129 --> 00:08:24.139 align:start position:0%
+what does eight need to do it needs to
+ 
+
+00:08:24.139 --> 00:08:26.110 align:start position:0%
+what does eight need to do it needs to
+visit<00:08:24.410><c> itself</c><00:08:24.710><c> it</c><00:08:25.010><c> needs</c><00:08:25.099><c> to</c><00:08:25.310><c> visit</c><00:08:25.430><c> its</c><00:08:25.820><c> its</c>
+
+00:08:26.110 --> 00:08:26.120 align:start position:0%
+visit itself it needs to visit its its
+ 
+
+00:08:26.120 --> 00:08:28.270 align:start position:0%
+visit itself it needs to visit its its
+own<00:08:26.360><c> node</c><00:08:26.599><c> and</c><00:08:26.840><c> then</c><00:08:27.050><c> it</c><00:08:27.200><c> needs</c><00:08:27.289><c> to</c><00:08:27.410><c> go</c><00:08:27.590><c> left</c><00:08:27.860><c> we</c>
+
+00:08:28.270 --> 00:08:28.280 align:start position:0%
+own node and then it needs to go left we
+ 
+
+00:08:28.280 --> 00:08:30.129 align:start position:0%
+own node and then it needs to go left we
+see<00:08:28.460><c> there's</c><00:08:28.669><c> no</c><00:08:28.820><c> left</c><00:08:29.030><c> and</c><00:08:29.360><c> then</c><00:08:29.630><c> eight</c><00:08:29.870><c> says</c>
+
+00:08:30.129 --> 00:08:30.139 align:start position:0%
+see there's no left and then eight says
+ 
+
+00:08:30.139 --> 00:08:31.930 align:start position:0%
+see there's no left and then eight says
+okay<00:08:30.710><c> I</c><00:08:30.860><c> need</c><00:08:30.979><c> to</c><00:08:31.130><c> go</c><00:08:31.310><c> right</c><00:08:31.340><c> now</c>
+
+00:08:31.930 --> 00:08:31.940 align:start position:0%
+okay I need to go right now
+ 
+
+00:08:31.940 --> 00:08:34.149 align:start position:0%
+okay I need to go right now
+so<00:08:32.120><c> we</c><00:08:32.630><c> recurse</c><00:08:33.050><c> on</c><00:08:33.200><c> the</c><00:08:33.349><c> right</c><00:08:33.500><c> subtree</c><00:08:33.800><c> and</c>
+
+00:08:34.149 --> 00:08:34.159 align:start position:0%
+so we recurse on the right subtree and
+ 
+
+00:08:34.159 --> 00:08:35.290 align:start position:0%
+so we recurse on the right subtree and
+now<00:08:34.580><c> we're</c><00:08:34.729><c> at</c><00:08:34.849><c> nine</c>
+
+00:08:35.290 --> 00:08:35.300 align:start position:0%
+now we're at nine
+ 
+
+00:08:35.300 --> 00:08:37.810 align:start position:0%
+now we're at nine
+what<00:08:35.570><c> is</c><00:08:35.690><c> nines</c><00:08:35.990><c> policy</c><00:08:36.830><c> what</c><00:08:37.070><c> is</c><00:08:37.190><c> nines</c><00:08:37.430><c> job</c>
+
+00:08:37.810 --> 00:08:37.820 align:start position:0%
+what is nines policy what is nines job
+ 
+
+00:08:37.820 --> 00:08:39.519 align:start position:0%
+what is nines policy what is nines job
+and<00:08:38.089><c> I</c><00:08:38.419><c> want</c><00:08:38.659><c> you</c><00:08:38.750><c> to</c><00:08:38.810><c> drill</c><00:08:39.140><c> this</c><00:08:39.289><c> in</c><00:08:39.409><c> your</c>
+
+00:08:39.519 --> 00:08:39.529 align:start position:0%
+and I want you to drill this in your
+ 
+
+00:08:39.529 --> 00:08:40.870 align:start position:0%
+and I want you to drill this in your
+brain<00:08:39.709><c> because</c><00:08:40.070><c> this</c><00:08:40.250><c> is</c><00:08:40.370><c> how</c><00:08:40.459><c> we</c><00:08:40.490><c> really</c>
+
+00:08:40.870 --> 00:08:40.880 align:start position:0%
+brain because this is how we really
+ 
+
+00:08:40.880 --> 00:08:42.579 align:start position:0%
+brain because this is how we really
+understand<00:08:41.390><c> recursion</c><00:08:41.690><c> this</c><00:08:42.289><c> is</c><00:08:42.440><c> how</c><00:08:42.529><c> we</c>
+
+00:08:42.579 --> 00:08:42.589 align:start position:0%
+understand recursion this is how we
+ 
+
+00:08:42.589 --> 00:08:45.030 align:start position:0%
+understand recursion this is how we
+really<00:08:42.919><c> see</c><00:08:43.279><c> that</c><00:08:43.310><c> recursion</c><00:08:44.060><c> expresses</c><00:08:44.870><c> our</c>
+
+00:08:45.030 --> 00:08:45.040 align:start position:0%
+really see that recursion expresses our
+ 
+
+00:08:45.040 --> 00:08:47.410 align:start position:0%
+really see that recursion expresses our
+decisions<00:08:46.040><c> at</c><00:08:46.190><c> each</c><00:08:46.339><c> node</c><00:08:46.610><c> it's</c><00:08:46.880><c> different</c>
+
+00:08:47.410 --> 00:08:47.420 align:start position:0%
+decisions at each node it's different
+ 
+
+00:08:47.420 --> 00:08:49.150 align:start position:0%
+decisions at each node it's different
+for<00:08:47.660><c> each</c><00:08:47.690><c> node</c><00:08:48.020><c> each</c><00:08:48.230><c> node</c><00:08:48.440><c> has</c><00:08:48.500><c> a</c><00:08:48.589><c> different</c>
+
+00:08:49.150 --> 00:08:49.160 align:start position:0%
+for each node each node has a different
+ 
+
+00:08:49.160 --> 00:08:51.730 align:start position:0%
+for each node each node has a different
+state<00:08:49.790><c> do</c><00:08:50.120><c> you</c><00:08:50.180><c> see</c><00:08:50.360><c> how</c><00:08:50.420><c> states</c><00:08:50.839><c> differs</c><00:08:51.320><c> this</c>
+
+00:08:51.730 --> 00:08:51.740 align:start position:0%
+state do you see how states differs this
+ 
+
+00:08:51.740 --> 00:08:52.080 align:start position:0%
+state do you see how states differs this
+is
+
+00:08:52.080 --> 00:08:52.090 align:start position:0%
+is
+ 
+
+00:08:52.090 --> 00:08:54.150 align:start position:0%
+is
+recursion<00:08:52.620><c> fundamental</c><00:08:53.620><c> I</c><00:08:53.710><c> want</c><00:08:53.920><c> you</c><00:08:54.010><c> to</c>
+
+00:08:54.150 --> 00:08:54.160 align:start position:0%
+recursion fundamental I want you to
+ 
+
+00:08:54.160 --> 00:08:56.910 align:start position:0%
+recursion fundamental I want you to
+internalize<00:08:54.640><c> so</c><00:08:55.360><c> we</c><00:08:55.810><c> see</c><00:08:56.020><c> nine</c><00:08:56.260><c> so</c><00:08:56.590><c> what</c><00:08:56.830><c> we</c>
+
+00:08:56.910 --> 00:08:56.920 align:start position:0%
+internalize so we see nine so what we
+ 
+
+00:08:56.920 --> 00:08:58.860 align:start position:0%
+internalize so we see nine so what we
+need<00:08:57.070><c> to</c><00:08:57.100><c> do</c><00:08:57.400><c> is</c><00:08:57.670><c> we</c><00:08:57.880><c> need</c><00:08:57.970><c> to</c><00:08:58.029><c> print</c><00:08:58.270><c> nine</c><00:08:58.510><c> we</c>
+
+00:08:58.860 --> 00:08:58.870 align:start position:0%
+need to do is we need to print nine we
+ 
+
+00:08:58.870 --> 00:09:00.480 align:start position:0%
+need to do is we need to print nine we
+see<00:08:59.050><c> it</c><00:08:59.140><c> has</c><00:08:59.290><c> to</c><00:08:59.410><c> print</c><00:08:59.620><c> itself</c><00:08:59.860><c> and</c><00:09:00.100><c> so</c><00:09:00.250><c> nine</c>
+
+00:09:00.480 --> 00:09:00.490 align:start position:0%
+see it has to print itself and so nine
+ 
+
+00:09:00.490 --> 00:09:02.640 align:start position:0%
+see it has to print itself and so nine
+needs<00:09:00.730><c> to</c><00:09:00.820><c> visit</c><00:09:01.090><c> its</c><00:09:01.300><c> left</c><00:09:01.540><c> nothing</c><00:09:01.960><c> nine</c>
+
+00:09:02.640 --> 00:09:02.650 align:start position:0%
+needs to visit its left nothing nine
+ 
+
+00:09:02.650 --> 00:09:05.070 align:start position:0%
+needs to visit its left nothing nine
+needs<00:09:02.920><c> to</c><00:09:03.010><c> visit</c><00:09:03.279><c> its</c><00:09:03.490><c> right</c><00:09:03.760><c> nothing</c><00:09:04.390><c> so</c><00:09:04.810><c> it</c>
+
+00:09:05.070 --> 00:09:05.080 align:start position:0%
+needs to visit its right nothing so it
+ 
+
+00:09:05.080 --> 00:09:06.690 align:start position:0%
+needs to visit its right nothing so it
+has<00:09:05.230><c> nothing</c><00:09:05.470><c> left</c><00:09:05.830><c> if</c><00:09:06.010><c> we</c><00:09:06.040><c> return</c><00:09:06.460><c> to</c><00:09:06.610><c> the</c>
+
+00:09:06.690 --> 00:09:06.700 align:start position:0%
+has nothing left if we return to the
+ 
+
+00:09:06.700 --> 00:09:08.610 align:start position:0%
+has nothing left if we return to the
+eighth<00:09:06.850><c> the</c><00:09:07.390><c> eighth</c><00:09:07.600><c> finished</c><00:09:08.080><c> its</c><00:09:08.380><c> right</c>
+
+00:09:08.610 --> 00:09:08.620 align:start position:0%
+eighth the eighth finished its right
+ 
+
+00:09:08.620 --> 00:09:10.890 align:start position:0%
+eighth the eighth finished its right
+subtree<00:09:08.860><c> nothing</c><00:09:09.670><c> left</c><00:09:09.850><c> it</c><00:09:10.240><c> has</c><00:09:10.510><c> nothing</c><00:09:10.870><c> to</c>
+
+00:09:10.890 --> 00:09:10.900 align:start position:0%
+subtree nothing left it has nothing to
+ 
+
+00:09:10.900 --> 00:09:13.019 align:start position:0%
+subtree nothing left it has nothing to
+do<00:09:11.200><c> left</c><00:09:11.410><c> and</c><00:09:11.710><c> now</c><00:09:12.040><c> we</c><00:09:12.100><c> come</c><00:09:12.370><c> back</c><00:09:12.490><c> to</c><00:09:12.670><c> seven</c>
+
+00:09:13.019 --> 00:09:13.029 align:start position:0%
+do left and now we come back to seven
+ 
+
+00:09:13.029 --> 00:09:15.030 align:start position:0%
+do left and now we come back to seven
+seven<00:09:13.510><c> was</c><00:09:14.110><c> just</c><00:09:14.380><c> visiting</c><00:09:14.500><c> its</c><00:09:14.890><c> right</c>
+
+00:09:15.030 --> 00:09:15.040 align:start position:0%
+seven was just visiting its right
+ 
+
+00:09:15.040 --> 00:09:17.670 align:start position:0%
+seven was just visiting its right
+subtree<00:09:15.220><c> seven</c><00:09:16.000><c> says</c><00:09:16.210><c> okay</c><00:09:16.600><c> unfinished</c><00:09:17.110><c> seven</c>
+
+00:09:17.670 --> 00:09:17.680 align:start position:0%
+subtree seven says okay unfinished seven
+ 
+
+00:09:17.680 --> 00:09:19.680 align:start position:0%
+subtree seven says okay unfinished seven
+is<00:09:17.770><c> finished</c><00:09:18.130><c> and</c><00:09:18.310><c> now</c><00:09:18.640><c> we</c><00:09:18.700><c> return</c><00:09:18.880><c> to</c><00:09:19.089><c> ten</c><00:09:19.450><c> and</c>
+
+00:09:19.680 --> 00:09:19.690 align:start position:0%
+is finished and now we return to ten and
+ 
+
+00:09:19.690 --> 00:09:22.320 align:start position:0%
+is finished and now we return to ten and
+do<00:09:19.990><c> you</c><00:09:20.140><c> see</c><00:09:20.500><c> how</c><00:09:20.890><c> this</c><00:09:21.100><c> all</c><00:09:21.400><c> was</c><00:09:21.940><c> the</c><00:09:22.120><c> left</c>
+
+00:09:22.320 --> 00:09:22.330 align:start position:0%
+do you see how this all was the left
+ 
+
+00:09:22.330 --> 00:09:24.720 align:start position:0%
+do you see how this all was the left
+subtree<00:09:22.600><c> of</c><00:09:22.779><c> ten</c><00:09:23.050><c> do</c><00:09:23.320><c> you</c><00:09:23.440><c> see</c><00:09:23.680><c> how</c><00:09:24.130><c> our</c><00:09:24.339><c> next</c>
+
+00:09:24.720 --> 00:09:24.730 align:start position:0%
+subtree of ten do you see how our next
+ 
+
+00:09:24.730 --> 00:09:27.150 align:start position:0%
+subtree of ten do you see how our next
+task<00:09:25.120><c> is</c><00:09:25.480><c> to</c><00:09:25.510><c> explore</c><00:09:26.140><c> the</c><00:09:26.350><c> right</c><00:09:26.620><c> subtree</c><00:09:26.950><c> of</c>
+
+00:09:27.150 --> 00:09:27.160 align:start position:0%
+task is to explore the right subtree of
+ 
+
+00:09:27.160 --> 00:09:29.820 align:start position:0%
+task is to explore the right subtree of
+ten<00:09:27.520><c> so</c><00:09:28.060><c> all</c><00:09:28.360><c> the</c><00:09:28.600><c> traversals</c><00:09:29.140><c> do</c><00:09:29.290><c> is</c><00:09:29.500><c> they</c>
+
+00:09:29.820 --> 00:09:29.830 align:start position:0%
+ten so all the traversals do is they
+ 
+
+00:09:29.830 --> 00:09:31.620 align:start position:0%
+ten so all the traversals do is they
+change<00:09:29.860><c> how</c><00:09:30.610><c> we</c><00:09:30.670><c> traverse</c><00:09:31.089><c> this</c><00:09:31.270><c> tree</c><00:09:31.330><c> they</c>
+
+00:09:31.620 --> 00:09:31.630 align:start position:0%
+change how we traverse this tree they
+ 
+
+00:09:31.630 --> 00:09:33.630 align:start position:0%
+change how we traverse this tree they
+change<00:09:31.960><c> when</c><00:09:32.170><c> we</c><00:09:32.320><c> visit</c><00:09:32.620><c> nose</c><00:09:32.830><c> what</c><00:09:33.279><c> we</c><00:09:33.370><c> do</c><00:09:33.520><c> is</c>
+
+00:09:33.630 --> 00:09:33.640 align:start position:0%
+change when we visit nose what we do is
+ 
+
+00:09:33.640 --> 00:09:36.060 align:start position:0%
+change when we visit nose what we do is
+we<00:09:33.820><c> check</c><00:09:34.060><c> the</c><00:09:34.360><c> right</c><00:09:34.570><c> subtree</c><00:09:34.870><c> and</c><00:09:35.260><c> then</c><00:09:35.710><c> what</c>
+
+00:09:36.060 --> 00:09:36.070 align:start position:0%
+we check the right subtree and then what
+ 
+
+00:09:36.070 --> 00:09:37.829 align:start position:0%
+we check the right subtree and then what
+we<00:09:36.160><c> need</c><00:09:36.310><c> to</c><00:09:36.430><c> do</c><00:09:36.580><c> is</c><00:09:36.730><c> we</c><00:09:36.880><c> need</c><00:09:37.000><c> to</c><00:09:37.150><c> print</c><00:09:37.270><c> 11</c>
+
+00:09:37.829 --> 00:09:37.839 align:start position:0%
+we need to do is we need to print 11
+ 
+
+00:09:37.839 --> 00:09:40.410 align:start position:0%
+we need to do is we need to print 11
+because<00:09:38.080><c> 11</c><00:09:38.410><c> has</c><00:09:38.650><c> that</c><00:09:38.860><c> task</c><00:09:39.100><c> to</c><00:09:39.370><c> do</c><00:09:39.490><c> and</c><00:09:39.700><c> so</c><00:09:39.910><c> 11</c>
+
+00:09:40.410 --> 00:09:40.420 align:start position:0%
+because 11 has that task to do and so 11
+ 
+
+00:09:40.420 --> 00:09:42.480 align:start position:0%
+because 11 has that task to do and so 11
+has<00:09:40.600><c> to</c><00:09:40.779><c> visit</c><00:09:40.870><c> its</c><00:09:41.200><c> left</c><00:09:41.440><c> there's</c><00:09:41.860><c> nothing</c>
+
+00:09:42.480 --> 00:09:42.490 align:start position:0%
+has to visit its left there's nothing
+ 
+
+00:09:42.490 --> 00:09:45.450 align:start position:0%
+has to visit its left there's nothing
+here<00:09:42.790><c> so</c><00:09:43.089><c> we</c><00:09:43.390><c> come</c><00:09:43.570><c> back</c><00:09:43.600><c> to</c><00:09:43.750><c> 11</c><00:09:44.260><c> and</c><00:09:44.380><c> so</c><00:09:44.770><c> 11</c><00:09:45.250><c> has</c>
+
+00:09:45.450 --> 00:09:45.460 align:start position:0%
+here so we come back to 11 and so 11 has
+ 
+
+00:09:45.460 --> 00:09:47.910 align:start position:0%
+here so we come back to 11 and so 11 has
+to<00:09:45.670><c> visit</c><00:09:45.790><c> its</c><00:09:46.180><c> right</c><00:09:46.450><c> and</c><00:09:46.810><c> so</c><00:09:46.960><c> 11</c><00:09:47.380><c> visits</c><00:09:47.680><c> its</c>
+
+00:09:47.910 --> 00:09:47.920 align:start position:0%
+to visit its right and so 11 visits its
+ 
+
+00:09:47.920 --> 00:09:50.700 align:start position:0%
+to visit its right and so 11 visits its
+right<00:09:48.220><c> and</c><00:09:48.400><c> now</c><00:09:48.760><c> 20</c><00:09:49.240><c> comes</c><00:09:49.480><c> to</c><00:09:49.660><c> itself</c><00:09:49.960><c> and</c><00:09:50.200><c> 20</c>
+
+00:09:50.700 --> 00:09:50.710 align:start position:0%
+right and now 20 comes to itself and 20
+ 
+
+00:09:50.710 --> 00:09:52.440 align:start position:0%
+right and now 20 comes to itself and 20
+says<00:09:50.920><c> what</c><00:09:51.339><c> do</c><00:09:51.400><c> I</c><00:09:51.490><c> need</c><00:09:51.550><c> to</c><00:09:51.760><c> do</c><00:09:51.880><c> here</c><00:09:52.089><c> I</c><00:09:52.240><c> need</c><00:09:52.360><c> to</c>
+
+00:09:52.440 --> 00:09:52.450 align:start position:0%
+says what do I need to do here I need to
+ 
+
+00:09:52.450 --> 00:09:54.510 align:start position:0%
+says what do I need to do here I need to
+print<00:09:52.600><c> myself</c><00:09:52.960><c> go</c><00:09:53.170><c> left</c><00:09:53.410><c> and</c><00:09:53.589><c> right</c><00:09:53.740><c> so</c><00:09:54.130><c> 20</c>
+
+00:09:54.510 --> 00:09:54.520 align:start position:0%
+print myself go left and right so 20
+ 
+
+00:09:54.520 --> 00:09:56.820 align:start position:0%
+print myself go left and right so 20
+will<00:09:54.640><c> print</c><00:09:54.910><c> itself</c><00:09:55.180><c> so</c><00:09:55.570><c> 20</c><00:09:56.230><c> now</c><00:09:56.380><c> needs</c><00:09:56.620><c> to</c><00:09:56.740><c> go</c>
+
+00:09:56.820 --> 00:09:56.830 align:start position:0%
+will print itself so 20 now needs to go
+ 
+
+00:09:56.830 --> 00:09:59.790 align:start position:0%
+will print itself so 20 now needs to go
+left<00:09:57.130><c> so</c><00:09:57.670><c> it</c><00:09:57.940><c> comes</c><00:09:58.120><c> to</c><00:09:58.230><c> 1440</c><00:09:59.230><c> needs</c><00:09:59.470><c> to</c><00:09:59.560><c> print</c>
+
+00:09:59.790 --> 00:09:59.800 align:start position:0%
+left so it comes to 1440 needs to print
+ 
+
+00:09:59.800 --> 00:10:02.370 align:start position:0%
+left so it comes to 1440 needs to print
+itself<00:10:00.100><c> and</c><00:10:00.310><c> now</c><00:10:00.580><c> 14</c><00:10:01.120><c> will</c><00:10:01.300><c> go</c><00:10:01.480><c> to</c><00:10:01.540><c> the</c><00:10:01.900><c> left</c>
+
+00:10:02.370 --> 00:10:02.380 align:start position:0%
+itself and now 14 will go to the left
+ 
+
+00:10:02.380 --> 00:10:04.440 align:start position:0%
+itself and now 14 will go to the left
+so<00:10:02.740><c> 14</c><00:10:03.160><c> finds</c><00:10:03.400><c> nothing</c><00:10:03.880><c> it'll</c><00:10:04.060><c> go</c><00:10:04.210><c> to</c><00:10:04.270><c> the</c>
+
+00:10:04.440 --> 00:10:04.450 align:start position:0%
+so 14 finds nothing it'll go to the
+ 
+
+00:10:04.450 --> 00:10:06.540 align:start position:0%
+so 14 finds nothing it'll go to the
+right<00:10:04.570><c> as</c><00:10:04.870><c> well</c><00:10:04.900><c> it'll</c><00:10:05.380><c> find</c><00:10:05.710><c> nothing</c><00:10:06.040><c> and</c><00:10:06.190><c> now</c>
+
+00:10:06.540 --> 00:10:06.550 align:start position:0%
+right as well it'll find nothing and now
+ 
+
+00:10:06.550 --> 00:10:09.300 align:start position:0%
+right as well it'll find nothing and now
+back<00:10:07.089><c> to</c><00:10:07.120><c> 20</c><00:10:07.630><c> what</c><00:10:07.900><c> was</c><00:10:08.020><c> 20</c><00:10:08.380><c> just</c><00:10:08.530><c> doing</c><00:10:08.860><c> it</c><00:10:09.070><c> was</c>
+
+00:10:09.300 --> 00:10:09.310 align:start position:0%
+back to 20 what was 20 just doing it was
+ 
+
+00:10:09.310 --> 00:10:10.920 align:start position:0%
+back to 20 what was 20 just doing it was
+looking<00:10:09.670><c> to</c><00:10:09.820><c> its</c><00:10:09.970><c> left</c><00:10:10.180><c> so</c><00:10:10.510><c> what</c><00:10:10.660><c> we're</c><00:10:10.780><c> going</c>
+
+00:10:10.920 --> 00:10:10.930 align:start position:0%
+looking to its left so what we're going
+ 
+
+00:10:10.930 --> 00:10:12.900 align:start position:0%
+looking to its left so what we're going
+to<00:10:11.020><c> do</c><00:10:11.260><c> is</c><00:10:11.440><c> we're</c><00:10:11.650><c> going</c><00:10:11.680><c> to</c><00:10:11.980><c> finish</c><00:10:12.190><c> that</c><00:10:12.310><c> what</c>
+
+00:10:12.900 --> 00:10:12.910 align:start position:0%
+to do is we're going to finish that what
+ 
+
+00:10:12.910 --> 00:10:16.170 align:start position:0%
+to do is we're going to finish that what
+is<00:10:13.120><c> the</c><00:10:13.330><c> next</c><00:10:13.630><c> state</c><00:10:14.320><c> in</c><00:10:14.620><c> 20</c><00:10:15.040><c> stack</c><00:10:15.370><c> frame</c><00:10:15.670><c> well</c>
+
+00:10:16.170 --> 00:10:16.180 align:start position:0%
+is the next state in 20 stack frame well
+ 
+
+00:10:16.180 --> 00:10:18.060 align:start position:0%
+is the next state in 20 stack frame well
+we<00:10:16.420><c> need</c><00:10:16.600><c> to</c><00:10:16.720><c> go</c><00:10:16.839><c> to</c><00:10:16.900><c> the</c><00:10:17.110><c> right</c><00:10:17.290><c> we</c><00:10:17.620><c> come</c><00:10:17.890><c> to</c>
+
+00:10:18.060 --> 00:10:18.070 align:start position:0%
+we need to go to the right we come to
+ 
+
+00:10:18.070 --> 00:10:21.329 align:start position:0%
+we need to go to the right we come to
+the<00:10:18.160><c> right</c><00:10:18.370><c> and</c><00:10:18.610><c> we</c><00:10:18.820><c> see</c><00:10:19.030><c> 22</c><00:10:19.690><c> so</c><00:10:20.230><c> we</c><00:10:20.440><c> see</c><00:10:20.589><c> 22</c><00:10:21.100><c> and</c>
+
+00:10:21.329 --> 00:10:21.339 align:start position:0%
+the right and we see 22 so we see 22 and
+ 
+
+00:10:21.339 --> 00:10:23.790 align:start position:0%
+the right and we see 22 so we see 22 and
+22<00:10:21.850><c> s</c><00:10:21.910><c> job</c><00:10:22.240><c> and</c><00:10:22.690><c> well</c><00:10:22.960><c> it</c><00:10:23.110><c> hasn't</c><00:10:23.290><c> printed</c>
+
+00:10:23.790 --> 00:10:23.800 align:start position:0%
+22 s job and well it hasn't printed
+ 
+
+00:10:23.800 --> 00:10:25.230 align:start position:0%
+22 s job and well it hasn't printed
+itself<00:10:24.100><c> it</c><00:10:24.250><c> hasn't</c><00:10:24.550><c> gone</c><00:10:24.640><c> left</c><00:10:24.850><c> hasn't</c><00:10:25.150><c> gone</c>
+
+00:10:25.230 --> 00:10:25.240 align:start position:0%
+itself it hasn't gone left hasn't gone
+ 
+
+00:10:25.240 --> 00:10:27.450 align:start position:0%
+itself it hasn't gone left hasn't gone
+right<00:10:25.480><c> it</c><00:10:25.660><c> needs</c><00:10:25.810><c> to</c><00:10:25.930><c> do</c><00:10:26.080><c> its</c><00:10:26.230><c> job</c><00:10:26.440><c> so</c><00:10:26.980><c> we're</c>
+
+00:10:27.450 --> 00:10:27.460 align:start position:0%
+right it needs to do its job so we're
+ 
+
+00:10:27.460 --> 00:10:29.220 align:start position:0%
+right it needs to do its job so we're
+going<00:10:27.580><c> to</c><00:10:27.730><c> print</c><00:10:27.910><c> 22</c><00:10:28.360><c> and</c><00:10:28.570><c> then</c><00:10:28.780><c> it</c><00:10:28.930><c> will</c><00:10:29.080><c> go</c>
+
+00:10:29.220 --> 00:10:29.230 align:start position:0%
+going to print 22 and then it will go
+ 
+
+00:10:29.230 --> 00:10:30.810 align:start position:0%
+going to print 22 and then it will go
+left<00:10:29.530><c> there's</c><00:10:29.830><c> nothing</c><00:10:30.250><c> and</c><00:10:30.430><c> then</c><00:10:30.520><c> we'll</c><00:10:30.670><c> go</c>
+
+00:10:30.810 --> 00:10:30.820 align:start position:0%
+left there's nothing and then we'll go
+ 
+
+00:10:30.820 --> 00:10:32.880 align:start position:0%
+left there's nothing and then we'll go
+right<00:10:31.060><c> there's</c><00:10:31.330><c> nothing</c><00:10:31.720><c> 22</c><00:10:32.320><c> is</c><00:10:32.380><c> finished</c><00:10:32.770><c> it</c>
+
+00:10:32.880 --> 00:10:32.890 align:start position:0%
+right there's nothing 22 is finished it
+ 
+
+00:10:32.890 --> 00:10:35.430 align:start position:0%
+right there's nothing 22 is finished it
+returns<00:10:33.310><c> to</c><00:10:33.520><c> 20</c><00:10:33.820><c> and</c><00:10:34.060><c> then</c><00:10:34.240><c> 20</c><00:10:34.660><c> has</c><00:10:34.900><c> explored</c>
+
+00:10:35.430 --> 00:10:35.440 align:start position:0%
+returns to 20 and then 20 has explored
+ 
+
+00:10:35.440 --> 00:10:37.350 align:start position:0%
+returns to 20 and then 20 has explored
+it's<00:10:35.589><c> right</c><00:10:35.770><c> LLL</c><00:10:36.040><c> finish</c><00:10:36.310><c> 20</c><00:10:36.940><c> has</c><00:10:37.030><c> nothing</c>
+
+00:10:37.350 --> 00:10:37.360 align:start position:0%
+it's right LLL finish 20 has nothing
+ 
+
+00:10:37.360 --> 00:10:40.230 align:start position:0%
+it's right LLL finish 20 has nothing
+left<00:10:37.510><c> to</c><00:10:37.660><c> do</c><00:10:37.839><c> LLL</c><00:10:38.080><c> return</c><00:10:38.290><c> to</c><00:10:38.830><c> 11</c><00:10:39.400><c> 11</c><00:10:39.610><c> has</c>
+
+00:10:40.230 --> 00:10:40.240 align:start position:0%
+left to do LLL return to 11 11 has
+ 
+
+00:10:40.240 --> 00:10:42.420 align:start position:0%
+left to do LLL return to 11 11 has
+finished<00:10:40.540><c> this</c><00:10:40.780><c> right</c><00:10:40.990><c> so</c><00:10:41.470><c> 11</c><00:10:41.920><c> has</c><00:10:42.040><c> nothing</c><00:10:42.400><c> to</c>
+
+00:10:42.420 --> 00:10:42.430 align:start position:0%
+finished this right so 11 has nothing to
+ 
+
+00:10:42.430 --> 00:10:45.300 align:start position:0%
+finished this right so 11 has nothing to
+do<00:10:42.760><c> it's</c><00:10:43.180><c> going</c><00:10:43.420><c> to</c><00:10:43.510><c> return</c><00:10:43.780><c> to</c><00:10:44.080><c> 10</c><00:10:44.320><c> 10</c><00:10:45.070><c> has</c>
+
+00:10:45.300 --> 00:10:45.310 align:start position:0%
+do it's going to return to 10 10 has
+ 
+
+00:10:45.310 --> 00:10:47.460 align:start position:0%
+do it's going to return to 10 10 has
+finished<00:10:45.520><c> it's</c><00:10:45.820><c> right</c><00:10:46.030><c> and</c><00:10:46.209><c> 10</c><00:10:46.780><c> stack</c><00:10:47.200><c> frame</c>
+
+00:10:47.460 --> 00:10:47.470 align:start position:0%
+finished it's right and 10 stack frame
+ 
+
+00:10:47.470 --> 00:10:49.199 align:start position:0%
+finished it's right and 10 stack frame
+the<00:10:47.620><c> top</c><00:10:47.830><c> level</c><00:10:48.130><c> stack</c><00:10:48.339><c> frame</c><00:10:48.580><c> that</c><00:10:48.790><c> drove</c><00:10:49.089><c> us</c>
+
+00:10:49.199 --> 00:10:49.209 align:start position:0%
+the top level stack frame that drove us
+ 
+
+00:10:49.209 --> 00:10:51.030 align:start position:0%
+the top level stack frame that drove us
+into<00:10:49.420><c> the</c><00:10:49.600><c> recursion</c><00:10:49.870><c> is</c><00:10:50.230><c> finished</c><00:10:50.560><c> we're</c>
+
+00:10:51.030 --> 00:10:51.040 align:start position:0%
+into the recursion is finished we're
+ 
+
+00:10:51.040 --> 00:10:52.740 align:start position:0%
+into the recursion is finished we're
+going<00:10:51.160><c> to</c><00:10:51.339><c> return</c><00:10:51.610><c> to</c><00:10:51.820><c> our</c><00:10:51.850><c> caller</c><00:10:52.180><c> whatever</c>
+
+00:10:52.740 --> 00:10:52.750 align:start position:0%
+going to return to our caller whatever
+ 
+
+00:10:52.750 --> 00:10:54.300 align:start position:0%
+going to return to our caller whatever
+we<00:10:52.930><c> returned</c><00:10:53.260><c> whether</c><00:10:53.650><c> it's</c><00:10:53.890><c> the</c><00:10:54.010><c> count</c><00:10:54.220><c> of</c>
+
+00:10:54.300 --> 00:10:54.310 align:start position:0%
+we returned whether it's the count of
+ 
+
+00:10:54.310 --> 00:10:56.220 align:start position:0%
+we returned whether it's the count of
+the<00:10:54.400><c> nodes</c><00:10:54.580><c> or</c><00:10:54.760><c> something</c><00:10:55.089><c> and</c><00:10:55.270><c> that</c><00:10:56.050><c> is</c>
+
+00:10:56.220 --> 00:10:56.230 align:start position:0%
+the nodes or something and that is
+ 
+
+00:10:56.230 --> 00:10:56.790 align:start position:0%
+the nodes or something and that is
+finished
+
+00:10:56.790 --> 00:10:56.800 align:start position:0%
+finished
+ 
+
+00:10:56.800 --> 00:10:59.160 align:start position:0%
+finished
+that<00:10:57.130><c> is</c><00:10:57.370><c> the</c><00:10:57.760><c> traversal</c><00:10:58.270><c> of</c><00:10:58.300><c> the</c><00:10:58.450><c> tree</c><00:10:58.480><c> this</c>
+
+00:10:59.160 --> 00:10:59.170 align:start position:0%
+that is the traversal of the tree this
+ 
+
+00:10:59.170 --> 00:11:00.900 align:start position:0%
+that is the traversal of the tree this
+is<00:10:59.230><c> what</c><00:10:59.589><c> the</c><00:10:59.740><c> pre-order</c><00:11:00.220><c> traversal</c><00:11:00.370><c> looks</c>
+
+00:11:00.900 --> 00:11:00.910 align:start position:0%
+is what the pre-order traversal looks
+ 
+
+00:11:00.910 --> 00:11:02.850 align:start position:0%
+is what the pre-order traversal looks
+like<00:11:01.089><c> the</c><00:11:01.450><c> key</c><00:11:01.660><c> is</c><00:11:01.870><c> you</c><00:11:02.290><c> don't</c><00:11:02.470><c> really</c><00:11:02.589><c> need</c><00:11:02.800><c> to</c>
+
+00:11:02.850 --> 00:11:02.860 align:start position:0%
+like the key is you don't really need to
+ 
+
+00:11:02.860 --> 00:11:05.010 align:start position:0%
+like the key is you don't really need to
+memorize<00:11:03.430><c> these</c><00:11:03.640><c> traversals</c><00:11:04.270><c> you</c><00:11:04.480><c> literally</c>
+
+00:11:05.010 --> 00:11:05.020 align:start position:0%
+memorize these traversals you literally
+ 
+
+00:11:05.020 --> 00:11:07.710 align:start position:0%
+memorize these traversals you literally
+get<00:11:05.320><c> the</c><00:11:05.590><c> hint</c><00:11:05.860><c> of</c><00:11:06.100><c> what</c><00:11:06.760><c> they</c><00:11:06.910><c> are</c><00:11:06.940><c> from</c><00:11:07.540><c> the</c>
+
+00:11:07.710 --> 00:11:07.720 align:start position:0%
+get the hint of what they are from the
+ 
+
+00:11:07.720 --> 00:11:09.930 align:start position:0%
+get the hint of what they are from the
+name<00:11:07.960><c> anyway</c><00:11:08.740><c> I</c><00:11:08.770><c> think</c><00:11:09.040><c> you</c><00:11:09.250><c> get</c><00:11:09.460><c> the</c><00:11:09.490><c> idea</c><00:11:09.880><c> now</c>
+
+00:11:09.930 --> 00:11:09.940 align:start position:0%
+name anyway I think you get the idea now
+ 
+
+00:11:09.940 --> 00:11:12.210 align:start position:0%
+name anyway I think you get the idea now
+let's<00:11:10.480><c> go</c><00:11:10.630><c> through</c><00:11:10.960><c> the</c><00:11:11.410><c> in</c><00:11:11.680><c> order</c><00:11:12.070><c> and</c>
+
+00:11:12.210 --> 00:11:12.220 align:start position:0%
+let's go through the in order and
+ 
+
+00:11:12.220 --> 00:11:12.990 align:start position:0%
+let's go through the in order and
+post-order
+
+00:11:12.990 --> 00:11:13.000 align:start position:0%
+post-order
+ 
+
+00:11:13.000 --> 00:11:14.760 align:start position:0%
+post-order
+and<00:11:13.150><c> see</c><00:11:13.750><c> how</c><00:11:13.900><c> those</c><00:11:14.110><c> work</c><00:11:14.350><c> out</c><00:11:14.500><c> they're</c>
+
+00:11:14.760 --> 00:11:14.770 align:start position:0%
+and see how those work out they're
+ 
+
+00:11:14.770 --> 00:11:16.890 align:start position:0%
+and see how those work out they're
+basically<00:11:15.220><c> the</c><00:11:15.430><c> same</c><00:11:15.460><c> thing</c><00:11:15.640><c> so</c><00:11:16.210><c> now</c><00:11:16.690><c> what</c>
+
+00:11:16.890 --> 00:11:16.900 align:start position:0%
+basically the same thing so now what
+ 
+
+00:11:16.900 --> 00:11:18.780 align:start position:0%
+basically the same thing so now what
+we're<00:11:17.050><c> going</c><00:11:17.290><c> to</c><00:11:17.320><c> do</c><00:11:17.560><c> is</c><00:11:17.740><c> we're</c><00:11:17.890><c> going</c><00:11:17.920><c> to</c><00:11:18.580><c> do</c>
+
+00:11:18.780 --> 00:11:18.790 align:start position:0%
+we're going to do is we're going to do
+ 
+
+00:11:18.790 --> 00:11:21.000 align:start position:0%
+we're going to do is we're going to do
+an<00:11:18.970><c> inorder</c><00:11:19.630><c> traversal</c><00:11:19.840><c> and</c><00:11:20.350><c> all</c><00:11:20.800><c> that</c>
+
+00:11:21.000 --> 00:11:21.010 align:start position:0%
+an inorder traversal and all that
+ 
+
+00:11:21.010 --> 00:11:23.520 align:start position:0%
+an inorder traversal and all that
+changes<00:11:21.460><c> is</c><00:11:21.700><c> we're</c><00:11:22.180><c> going</c><00:11:22.360><c> to</c><00:11:22.480><c> do</c><00:11:22.780><c> a</c><00:11:22.990><c> different</c>
+
+00:11:23.520 --> 00:11:23.530 align:start position:0%
+changes is we're going to do a different
+ 
+
+00:11:23.530 --> 00:11:26.370 align:start position:0%
+changes is we're going to do a different
+policy<00:11:23.950><c> at</c><00:11:24.280><c> each</c><00:11:24.460><c> node</c><00:11:24.730><c> so</c><00:11:25.210><c> let's</c><00:11:25.690><c> define</c><00:11:25.930><c> that</c>
+
+00:11:26.370 --> 00:11:26.380 align:start position:0%
+policy at each node so let's define that
+ 
+
+00:11:26.380 --> 00:11:30.210 align:start position:0%
+policy at each node so let's define that
+policy<00:11:27.070><c> okay</c><00:11:27.370><c> so</c><00:11:27.940><c> now</c><00:11:28.420><c> all</c><00:11:28.450><c> we</c><00:11:29.020><c> did</c><00:11:29.290><c> was</c><00:11:29.590><c> define</c>
+
+00:11:30.210 --> 00:11:30.220 align:start position:0%
+policy okay so now all we did was define
+ 
+
+00:11:30.220 --> 00:11:33.000 align:start position:0%
+policy okay so now all we did was define
+a<00:11:30.520><c> different</c><00:11:31.090><c> policy</c><00:11:31.510><c> so</c><00:11:32.320><c> we're</c><00:11:32.560><c> going</c><00:11:32.680><c> to</c><00:11:32.830><c> go</c>
+
+00:11:33.000 --> 00:11:33.010 align:start position:0%
+a different policy so we're going to go
+ 
+
+00:11:33.010 --> 00:11:34.890 align:start position:0%
+a different policy so we're going to go
+left<00:11:33.250><c> we're</c><00:11:33.760><c> going</c><00:11:33.940><c> to</c><00:11:34.090><c> visit</c><00:11:34.270><c> the</c><00:11:34.450><c> node</c><00:11:34.720><c> we're</c>
+
+00:11:34.890 --> 00:11:34.900 align:start position:0%
+left we're going to visit the node we're
+ 
+
+00:11:34.900 --> 00:11:36.450 align:start position:0%
+left we're going to visit the node we're
+sitting<00:11:35.170><c> at</c><00:11:35.290><c> and</c><00:11:35.530><c> then</c><00:11:35.710><c> we're</c><00:11:35.920><c> going</c><00:11:36.160><c> to</c><00:11:36.190><c> go</c>
+
+00:11:36.450 --> 00:11:36.460 align:start position:0%
+sitting at and then we're going to go
+ 
+
+00:11:36.460 --> 00:11:39.210 align:start position:0%
+sitting at and then we're going to go
+right<00:11:36.970><c> that</c><00:11:37.480><c> is</c><00:11:37.660><c> all</c><00:11:37.840><c> that</c><00:11:38.260><c> we're</c><00:11:38.410><c> going</c><00:11:38.590><c> to</c><00:11:39.010><c> do</c>
+
+00:11:39.210 --> 00:11:39.220 align:start position:0%
+right that is all that we're going to do
+ 
+
+00:11:39.220 --> 00:11:41.370 align:start position:0%
+right that is all that we're going to do
+different<00:11:40.000><c> so</c><00:11:40.390><c> what</c><00:11:40.570><c> we're</c><00:11:40.720><c> going</c><00:11:40.840><c> to</c><00:11:40.960><c> do</c><00:11:41.170><c> is</c>
+
+00:11:41.370 --> 00:11:41.380 align:start position:0%
+different so what we're going to do is
+ 
+
+00:11:41.380 --> 00:11:43.590 align:start position:0%
+different so what we're going to do is
+we're<00:11:41.770><c> going</c><00:11:41.950><c> to</c><00:11:42.250><c> start</c><00:11:42.730><c> at</c><00:11:42.850><c> the</c><00:11:42.940><c> 10</c><00:11:43.150><c> the</c><00:11:43.390><c> 10</c>
+
+00:11:43.590 --> 00:11:43.600 align:start position:0%
+we're going to start at the 10 the 10
+ 
+
+00:11:43.600 --> 00:11:45.900 align:start position:0%
+we're going to start at the 10 the 10
+will<00:11:44.020><c> be</c><00:11:44.140><c> called</c><00:11:44.440><c> by</c><00:11:44.710><c> an</c><00:11:44.860><c> external</c><00:11:45.220><c> caller</c><00:11:45.640><c> and</c>
+
+00:11:45.900 --> 00:11:45.910 align:start position:0%
+will be called by an external caller and
+ 
+
+00:11:45.910 --> 00:11:47.580 align:start position:0%
+will be called by an external caller and
+we're<00:11:46.270><c> going</c><00:11:46.480><c> to</c><00:11:46.540><c> kick</c><00:11:46.810><c> off</c><00:11:46.930><c> our</c><00:11:47.140><c> recursion</c>
+
+00:11:47.580 --> 00:11:47.590 align:start position:0%
+we're going to kick off our recursion
+ 
+
+00:11:47.590 --> 00:11:49.560 align:start position:0%
+we're going to kick off our recursion
+what<00:11:48.100><c> we're</c><00:11:48.250><c> going</c><00:11:48.430><c> to</c><00:11:48.490><c> do</c><00:11:48.670><c> is</c><00:11:48.880><c> we're</c><00:11:49.330><c> going</c><00:11:49.360><c> to</c>
+
+00:11:49.560 --> 00:11:49.570 align:start position:0%
+what we're going to do is we're going to
+ 
+
+00:11:49.570 --> 00:11:51.810 align:start position:0%
+what we're going to do is we're going to
+execute<00:11:50.140><c> the</c><00:11:50.260><c> policy</c><00:11:50.770><c> at</c><00:11:50.920><c> 10</c><00:11:51.220><c> and</c><00:11:51.520><c> when</c><00:11:51.730><c> you</c>
+
+00:11:51.810 --> 00:11:51.820 align:start position:0%
+execute the policy at 10 and when you
+ 
+
+00:11:51.820 --> 00:11:53.370 align:start position:0%
+execute the policy at 10 and when you
+really<00:11:52.150><c> do</c><00:11:52.270><c> internalize</c><00:11:52.780><c> this</c><00:11:52.990><c> that</c>
+
+00:11:53.370 --> 00:11:53.380 align:start position:0%
+really do internalize this that
+ 
+
+00:11:53.380 --> 00:11:55.650 align:start position:0%
+really do internalize this that
+recursion<00:11:53.920><c> at</c><00:11:54.040><c> each</c><00:11:54.190><c> frame</c><00:11:54.520><c> every</c><00:11:55.210><c> frame</c><00:11:55.450><c> has</c>
+
+00:11:55.650 --> 00:11:55.660 align:start position:0%
+recursion at each frame every frame has
+ 
+
+00:11:55.660 --> 00:11:57.600 align:start position:0%
+recursion at each frame every frame has
+a<00:11:55.690><c> different</c><00:11:56.050><c> state</c><00:11:56.320><c> although</c><00:11:56.800><c> every</c><00:11:57.310><c> frame</c>
+
+00:11:57.600 --> 00:11:57.610 align:start position:0%
+a different state although every frame
+ 
+
+00:11:57.610 --> 00:11:59.730 align:start position:0%
+a different state although every frame
+has<00:11:57.850><c> the</c><00:11:58.030><c> same</c><00:11:58.240><c> policy</c><00:11:58.810><c> every</c><00:11:59.380><c> frame</c><00:11:59.620><c> will</c>
+
+00:11:59.730 --> 00:11:59.740 align:start position:0%
+has the same policy every frame will
+ 
+
+00:11:59.740 --> 00:12:01.320 align:start position:0%
+has the same policy every frame will
+have<00:11:59.830><c> a</c><00:11:59.950><c> different</c><00:12:00.370><c> state</c><00:12:00.610><c> at</c><00:12:00.790><c> different</c>
+
+00:12:01.320 --> 00:12:01.330 align:start position:0%
+have a different state at different
+ 
+
+00:12:01.330 --> 00:12:03.060 align:start position:0%
+have a different state at different
+points<00:12:01.570><c> in</c><00:12:01.630><c> the</c><00:12:01.750><c> recursion</c><00:12:02.020><c> so</c><00:12:02.530><c> we're</c><00:12:02.950><c> going</c>
+
+00:12:03.060 --> 00:12:03.070 align:start position:0%
+points in the recursion so we're going
+ 
+
+00:12:03.070 --> 00:12:05.100 align:start position:0%
+points in the recursion so we're going
+to<00:12:03.130><c> go</c><00:12:03.250><c> left</c><00:12:03.460><c> in</c><00:12:03.700><c> 10</c><00:12:03.880><c> and</c><00:12:04.150><c> then</c><00:12:04.300><c> we</c><00:12:04.330><c> come</c><00:12:04.540><c> to</c><00:12:04.570><c> 7</c>
+
+00:12:05.100 --> 00:12:05.110 align:start position:0%
+to go left in 10 and then we come to 7
+ 
+
+00:12:05.110 --> 00:12:07.290 align:start position:0%
+to go left in 10 and then we come to 7
+what<00:12:05.320><c> does</c><00:12:05.440><c> 7</c><00:12:05.710><c> need</c><00:12:05.830><c> to</c><00:12:05.950><c> do</c><00:12:06.100><c> 7</c><00:12:06.700><c> needs</c><00:12:06.940><c> to</c><00:12:07.150><c> go</c>
+
+00:12:07.290 --> 00:12:07.300 align:start position:0%
+what does 7 need to do 7 needs to go
+ 
+
+00:12:07.300 --> 00:12:08.160 align:start position:0%
+what does 7 need to do 7 needs to go
+left
+
+00:12:08.160 --> 00:12:08.170 align:start position:0%
+left
+ 
+
+00:12:08.170 --> 00:12:11.130 align:start position:0%
+left
+what<00:12:08.350><c> will</c><00:12:08.500><c> 6</c><00:12:08.770><c> do</c><00:12:08.950><c> 6</c><00:12:09.520><c> needs</c><00:12:09.760><c> to</c><00:12:09.970><c> go</c><00:12:10.120><c> left</c><00:12:10.600><c> what</c>
+
+00:12:11.130 --> 00:12:11.140 align:start position:0%
+what will 6 do 6 needs to go left what
+ 
+
+00:12:11.140 --> 00:12:14.250 align:start position:0%
+what will 6 do 6 needs to go left what
+will<00:12:11.290><c> one</c><00:12:11.530><c> do</c><00:12:11.740><c> one</c><00:12:12.160><c> needs</c><00:12:12.430><c> to</c><00:12:12.610><c> go</c><00:12:12.760><c> left</c><00:12:13.270><c> and</c><00:12:13.660><c> one</c>
+
+00:12:14.250 --> 00:12:14.260 align:start position:0%
+will one do one needs to go left and one
+ 
+
+00:12:14.260 --> 00:12:15.930 align:start position:0%
+will one do one needs to go left and one
+is<00:12:14.440><c> going</c><00:12:14.620><c> to</c><00:12:14.740><c> go</c><00:12:14.890><c> left</c><00:12:15.160><c> there's</c><00:12:15.580><c> nothing</c>
+
+00:12:15.930 --> 00:12:15.940 align:start position:0%
+is going to go left there's nothing
+ 
+
+00:12:15.940 --> 00:12:18.270 align:start position:0%
+is going to go left there's nothing
+there<00:12:16.150><c> it</c><00:12:16.360><c> comes</c><00:12:16.540><c> back</c><00:12:16.840><c> and</c><00:12:17.200><c> so</c><00:12:17.710><c> what</c><00:12:17.920><c> does</c><00:12:18.040><c> one</c>
+
+00:12:18.270 --> 00:12:18.280 align:start position:0%
+there it comes back and so what does one
+ 
+
+00:12:18.280 --> 00:12:20.670 align:start position:0%
+there it comes back and so what does one
+need<00:12:18.460><c> to</c><00:12:18.520><c> do</c><00:12:18.760><c> one</c><00:12:19.210><c> needs</c><00:12:19.510><c> to</c><00:12:19.720><c> print</c><00:12:19.960><c> itself</c><00:12:20.290><c> so</c>
+
+00:12:20.670 --> 00:12:20.680 align:start position:0%
+need to do one needs to print itself so
+ 
+
+00:12:20.680 --> 00:12:23.010 align:start position:0%
+need to do one needs to print itself so
+one<00:12:21.220><c> printed</c><00:12:21.640><c> itself</c><00:12:22.000><c> and</c><00:12:22.210><c> after</c><00:12:22.510><c> a</c><00:12:22.720><c> prints</c>
+
+00:12:23.010 --> 00:12:23.020 align:start position:0%
+one printed itself and after a prints
+ 
+
+00:12:23.020 --> 00:12:24.720 align:start position:0%
+one printed itself and after a prints
+itself<00:12:23.320><c> it</c><00:12:23.470><c> needs</c><00:12:23.620><c> to</c><00:12:23.770><c> go</c><00:12:23.920><c> right</c><00:12:23.950><c> there's</c>
+
+00:12:24.720 --> 00:12:24.730 align:start position:0%
+itself it needs to go right there's
+ 
+
+00:12:24.730 --> 00:12:27.210 align:start position:0%
+itself it needs to go right there's
+nothing<00:12:25.210><c> there</c><00:12:25.420><c> and</c><00:12:25.660><c> now</c><00:12:26.470><c> what</c><00:12:26.650><c> we</c><00:12:26.800><c> need</c><00:12:26.830><c> to</c><00:12:27.010><c> do</c>
+
+00:12:27.210 --> 00:12:27.220 align:start position:0%
+nothing there and now what we need to do
+ 
+
+00:12:27.220 --> 00:12:29.790 align:start position:0%
+nothing there and now what we need to do
+is<00:12:27.460><c> come</c><00:12:27.760><c> back</c><00:12:27.940><c> we</c><00:12:28.270><c> come</c><00:12:28.480><c> back</c><00:12:28.630><c> to</c><00:12:28.870><c> 6</c><00:12:29.170><c> because</c><00:12:29.380><c> 1</c>
+
+00:12:29.790 --> 00:12:29.800 align:start position:0%
+is come back we come back to 6 because 1
+ 
+
+00:12:29.800 --> 00:12:32.340 align:start position:0%
+is come back we come back to 6 because 1
+is<00:12:29.950><c> finished</c><00:12:30.250><c> we</c><00:12:30.460><c> come</c><00:12:30.610><c> back</c><00:12:30.760><c> to</c><00:12:31.000><c> 6</c><00:12:31.270><c> so</c><00:12:31.780><c> 6</c><00:12:31.810><c> just</c>
+
+00:12:32.340 --> 00:12:32.350 align:start position:0%
+is finished we come back to 6 so 6 just
+ 
+
+00:12:32.350 --> 00:12:33.450 align:start position:0%
+is finished we come back to 6 so 6 just
+finished<00:12:32.650><c> up</c><00:12:32.830><c> going</c><00:12:33.100><c> left</c>
+
+00:12:33.450 --> 00:12:33.460 align:start position:0%
+finished up going left
+ 
+
+00:12:33.460 --> 00:12:36.360 align:start position:0%
+finished up going left
+so<00:12:33.790><c> now</c><00:12:34.030><c> 6</c><00:12:34.360><c> needs</c><00:12:34.600><c> to</c><00:12:34.720><c> print</c><00:12:34.930><c> itself</c><00:12:35.200><c> so</c><00:12:35.620><c> now</c><00:12:36.010><c> 6</c>
+
+00:12:36.360 --> 00:12:36.370 align:start position:0%
+so now 6 needs to print itself so now 6
+ 
+
+00:12:36.370 --> 00:12:38.370 align:start position:0%
+so now 6 needs to print itself so now 6
+needs<00:12:36.700><c> to</c><00:12:36.820><c> go</c><00:12:36.970><c> right</c><00:12:37.210><c> we</c><00:12:37.750><c> see</c><00:12:37.990><c> that</c><00:12:38.170><c> there</c><00:12:38.350><c> is</c>
+
+00:12:38.370 --> 00:12:38.380 align:start position:0%
+needs to go right we see that there is
+ 
+
+00:12:38.380 --> 00:12:40.350 align:start position:0%
+needs to go right we see that there is
+nothing<00:12:38.620><c> -</c><00:12:38.950><c> 6</c><00:12:39.160><c> is</c><00:12:39.310><c> right</c><00:12:39.490><c> so</c><00:12:39.940><c> what</c><00:12:40.090><c> we're</c><00:12:40.240><c> going</c>
+
+00:12:40.350 --> 00:12:40.360 align:start position:0%
+nothing - 6 is right so what we're going
+ 
+
+00:12:40.360 --> 00:12:43.650 align:start position:0%
+nothing - 6 is right so what we're going
+to<00:12:40.480><c> do</c><00:12:40.840><c> is</c><00:12:41.110><c> we're</c><00:12:41.770><c> going</c><00:12:41.800><c> to</c><00:12:42.370><c> just</c><00:12:42.520><c> return</c><00:12:42.940><c> to</c><00:12:43.330><c> 7</c>
+
+00:12:43.650 --> 00:12:43.660 align:start position:0%
+to do is we're going to just return to 7
+ 
+
+00:12:43.660 --> 00:12:46.140 align:start position:0%
+to do is we're going to just return to 7
+we<00:12:43.780><c> have</c><00:12:43.870><c> nothing</c><00:12:44.080><c> else</c><00:12:44.320><c> to</c><00:12:44.440><c> do</c><00:12:44.620><c> at</c><00:12:44.740><c> 6</c><00:12:44.980><c> so</c><00:12:45.400><c> 7</c>
+
+00:12:46.140 --> 00:12:46.150 align:start position:0%
+we have nothing else to do at 6 so 7
+ 
+
+00:12:46.150 --> 00:12:50.010 align:start position:0%
+we have nothing else to do at 6 so 7
+just<00:12:46.540><c> finished</c><00:12:46.960><c> going</c><00:12:47.260><c> left</c><00:12:47.650><c> so</c><00:12:48.190><c> 7</c><00:12:48.850><c> its</c><00:12:49.570><c> next</c>
+
+00:12:50.010 --> 00:12:50.020 align:start position:0%
+just finished going left so 7 its next
+ 
+
+00:12:50.020 --> 00:12:51.660 align:start position:0%
+just finished going left so 7 its next
+job<00:12:50.230><c> in</c><00:12:50.470><c> its</c><00:12:50.620><c> stack</c><00:12:50.860><c> frame</c><00:12:50.890><c> is</c><00:12:51.160><c> to</c><00:12:51.430><c> print</c>
+
+00:12:51.660 --> 00:12:51.670 align:start position:0%
+job in its stack frame is to print
+ 
+
+00:12:51.670 --> 00:12:54.270 align:start position:0%
+job in its stack frame is to print
+itself<00:12:51.910><c> so</c><00:12:52.390><c> now</c><00:12:52.600><c> 7</c><00:12:53.050><c> needs</c><00:12:53.440><c> to</c><00:12:53.620><c> go</c><00:12:53.800><c> right</c><00:12:54.040><c> and</c>
+
+00:12:54.270 --> 00:12:54.280 align:start position:0%
+itself so now 7 needs to go right and
+ 
+
+00:12:54.280 --> 00:12:57.060 align:start position:0%
+itself so now 7 needs to go right and
+now<00:12:54.640><c> 8</c><00:12:54.910><c> needs</c><00:12:55.330><c> to</c><00:12:55.510><c> go</c><00:12:55.660><c> left</c><00:12:56.260><c> we</c><00:12:56.590><c> see</c><00:12:56.800><c> in</c><00:12:56.920><c> its</c>
+
+00:12:57.060 --> 00:12:57.070 align:start position:0%
+now 8 needs to go left we see in its
+ 
+
+00:12:57.070 --> 00:12:58.620 align:start position:0%
+now 8 needs to go left we see in its
+stack<00:12:57.250><c> frame</c><00:12:57.280><c> that's</c><00:12:57.790><c> his</c><00:12:57.940><c> first</c><00:12:58.180><c> job</c><00:12:58.420><c> and</c>
+
+00:12:58.620 --> 00:12:58.630 align:start position:0%
+stack frame that's his first job and
+ 
+
+00:12:58.630 --> 00:13:01.020 align:start position:0%
+stack frame that's his first job and
+then<00:12:59.110><c> it</c><00:12:59.320><c> goes</c><00:12:59.560><c> left</c><00:12:59.860><c> it</c><00:13:00.100><c> finds</c><00:13:00.310><c> nothing</c><00:13:00.640><c> and</c>
+
+00:13:01.020 --> 00:13:01.030 align:start position:0%
+then it goes left it finds nothing and
+ 
+
+00:13:01.030 --> 00:13:04.080 align:start position:0%
+then it goes left it finds nothing and
+then<00:13:01.780><c> 8</c><00:13:02.020><c> needs</c><00:13:02.260><c> to</c><00:13:02.440><c> print</c><00:13:02.680><c> itself</c><00:13:03.070><c> and</c><00:13:03.250><c> then</c><00:13:03.580><c> 18</c>
+
+00:13:04.080 --> 00:13:04.090 align:start position:0%
+then 8 needs to print itself and then 18
+ 
+
+00:13:04.090 --> 00:13:06.270 align:start position:0%
+then 8 needs to print itself and then 18
+needs<00:13:04.240><c> to</c><00:13:04.450><c> go</c><00:13:04.570><c> right</c><00:13:04.900><c> and</c><00:13:05.230><c> then</c><00:13:05.290><c> it</c><00:13:05.770><c> goes</c><00:13:05.980><c> right</c>
+
+00:13:06.270 --> 00:13:06.280 align:start position:0%
+needs to go right and then it goes right
+ 
+
+00:13:06.280 --> 00:13:08.040 align:start position:0%
+needs to go right and then it goes right
+and<00:13:06.550><c> then</c><00:13:06.730><c> we</c><00:13:06.850><c> see</c><00:13:07.000><c> 9</c><00:13:07.270><c> needs</c><00:13:07.510><c> to</c><00:13:07.630><c> go</c><00:13:07.750><c> left</c>
+
+00:13:08.040 --> 00:13:08.050 align:start position:0%
+and then we see 9 needs to go left
+ 
+
+00:13:08.050 --> 00:13:10.320 align:start position:0%
+and then we see 9 needs to go left
+there's<00:13:08.440><c> nothing</c><00:13:08.830><c> there</c><00:13:09.010><c> 9</c><00:13:09.550><c> needs</c><00:13:09.850><c> to</c><00:13:10.060><c> print</c>
+
+00:13:10.320 --> 00:13:10.330 align:start position:0%
+there's nothing there 9 needs to print
+ 
+
+00:13:10.330 --> 00:13:11.910 align:start position:0%
+there's nothing there 9 needs to print
+itself<00:13:10.630><c> and</c><00:13:10.900><c> then</c><00:13:11.200><c> 9</c><00:13:11.410><c> needs</c><00:13:11.620><c> to</c><00:13:11.740><c> go</c><00:13:11.890><c> right</c>
+
+00:13:11.910 --> 00:13:11.920 align:start position:0%
+itself and then 9 needs to go right
+ 
+
+00:13:11.920 --> 00:13:14.310 align:start position:0%
+itself and then 9 needs to go right
+there's<00:13:12.490><c> nothing</c><00:13:12.730><c> there</c><00:13:13.060><c> 9</c><00:13:13.660><c> has</c><00:13:13.900><c> nothing</c><00:13:14.290><c> to</c>
+
+00:13:14.310 --> 00:13:14.320 align:start position:0%
+there's nothing there 9 has nothing to
+ 
+
+00:13:14.320 --> 00:13:17.340 align:start position:0%
+there's nothing there 9 has nothing to
+do<00:13:14.560><c> it</c><00:13:14.770><c> returns</c><00:13:15.160><c> to</c><00:13:15.370><c> 8</c><00:13:15.550><c> and</c><00:13:15.880><c> 8</c><00:13:16.600><c> has</c><00:13:17.020><c> finished</c>
+
+00:13:17.340 --> 00:13:17.350 align:start position:0%
+do it returns to 8 and 8 has finished
+ 
+
+00:13:17.350 --> 00:13:18.730 align:start position:0%
+do it returns to 8 and 8 has finished
+its<00:13:17.650><c> right</c><00:13:17.830><c> subtree</c><00:13:18.040><c> a</c>
+
+00:13:18.730 --> 00:13:18.740 align:start position:0%
+its right subtree a
+ 
+
+00:13:18.740 --> 00:13:21.250 align:start position:0%
+its right subtree a
+has<00:13:18.860><c> nothing</c><00:13:19.070><c> to</c><00:13:19.250><c> do</c><00:13:19.490><c> left</c><00:13:19.760><c> so</c><00:13:20.300><c> eight</c><00:13:20.690><c> returns</c>
+
+00:13:21.250 --> 00:13:21.260 align:start position:0%
+has nothing to do left so eight returns
+ 
+
+00:13:21.260 --> 00:13:23.199 align:start position:0%
+has nothing to do left so eight returns
+to<00:13:21.500><c> seven</c><00:13:21.860><c> seven</c><00:13:22.250><c> is</c><00:13:22.490><c> finished</c><00:13:22.790><c> is</c><00:13:22.970><c> right</c>
+
+00:13:23.199 --> 00:13:23.209 align:start position:0%
+to seven seven is finished is right
+ 
+
+00:13:23.209 --> 00:13:26.260 align:start position:0%
+to seven seven is finished is right
+sub-tree<00:13:23.510><c> so</c><00:13:23.930><c> seven</c><00:13:24.470><c> returns</c><00:13:24.860><c> to</c><00:13:25.160><c> ten</c><00:13:25.430><c> ten</c><00:13:26.060><c> has</c>
+
+00:13:26.260 --> 00:13:26.270 align:start position:0%
+sub-tree so seven returns to ten ten has
+ 
+
+00:13:26.270 --> 00:13:28.240 align:start position:0%
+sub-tree so seven returns to ten ten has
+finished<00:13:26.510><c> its</c><00:13:26.810><c> left</c><00:13:27.080><c> subtree</c><00:13:27.410><c> all</c><00:13:27.830><c> that</c><00:13:28.100><c> work</c>
+
+00:13:28.240 --> 00:13:28.250 align:start position:0%
+finished its left subtree all that work
+ 
+
+00:13:28.250 --> 00:13:30.850 align:start position:0%
+finished its left subtree all that work
+we<00:13:28.459><c> were</c><00:13:28.640><c> doing</c><00:13:28.670><c> was</c><00:13:29.209><c> on</c><00:13:29.420><c> the</c><00:13:29.660><c> left</c><00:13:29.899><c> subtree</c><00:13:30.320><c> so</c>
+
+00:13:30.850 --> 00:13:30.860 align:start position:0%
+we were doing was on the left subtree so
+ 
+
+00:13:30.860 --> 00:13:33.040 align:start position:0%
+we were doing was on the left subtree so
+now<00:13:31.040><c> ten</c><00:13:31.430><c> needs</c><00:13:31.700><c> to</c><00:13:31.910><c> print</c><00:13:32.149><c> itself</c><00:13:32.450><c> and</c><00:13:32.690><c> now</c>
+
+00:13:33.040 --> 00:13:33.050 align:start position:0%
+now ten needs to print itself and now
+ 
+
+00:13:33.050 --> 00:13:35.139 align:start position:0%
+now ten needs to print itself and now
+ten<00:13:33.410><c> needs</c><00:13:33.649><c> to</c><00:13:33.830><c> go</c><00:13:33.950><c> to</c><00:13:34.010><c> its</c><00:13:34.339><c> right</c><00:13:34.580><c> and</c><00:13:34.880><c> now</c>
+
+00:13:35.139 --> 00:13:35.149 align:start position:0%
+ten needs to go to its right and now
+ 
+
+00:13:35.149 --> 00:13:37.329 align:start position:0%
+ten needs to go to its right and now
+eleven<00:13:35.690><c> needs</c><00:13:35.870><c> to</c><00:13:35.990><c> go</c><00:13:36.140><c> to</c><00:13:36.200><c> its</c><00:13:36.589><c> left</c><00:13:36.860><c> there's</c>
+
+00:13:37.329 --> 00:13:37.339 align:start position:0%
+eleven needs to go to its left there's
+ 
+
+00:13:37.339 --> 00:13:39.160 align:start position:0%
+eleven needs to go to its left there's
+nothing<00:13:37.790><c> to</c><00:13:37.970><c> eleventh</c><00:13:38.390><c> left</c><00:13:38.660><c> it</c><00:13:38.930><c> needs</c><00:13:39.080><c> to</c>
+
+00:13:39.160 --> 00:13:39.170 align:start position:0%
+nothing to eleventh left it needs to
+ 
+
+00:13:39.170 --> 00:13:41.410 align:start position:0%
+nothing to eleventh left it needs to
+come<00:13:39.350><c> back</c><00:13:39.470><c> to</c><00:13:39.649><c> itself</c><00:13:39.920><c> and</c><00:13:40.130><c> now</c><00:13:40.399><c> eleven</c><00:13:40.940><c> needs</c>
+
+00:13:41.410 --> 00:13:41.420 align:start position:0%
+come back to itself and now eleven needs
+ 
+
+00:13:41.420 --> 00:13:43.600 align:start position:0%
+come back to itself and now eleven needs
+to<00:13:41.630><c> visit</c><00:13:41.779><c> itself</c><00:13:42.230><c> and</c><00:13:42.470><c> then</c><00:13:42.709><c> eleven</c><00:13:43.220><c> goes</c><00:13:43.430><c> to</c>
+
+00:13:43.600 --> 00:13:43.610 align:start position:0%
+to visit itself and then eleven goes to
+ 
+
+00:13:43.610 --> 00:13:45.579 align:start position:0%
+to visit itself and then eleven goes to
+the<00:13:43.730><c> right</c><00:13:43.970><c> twenty</c><00:13:44.690><c> what</c><00:13:45.020><c> does</c><00:13:45.140><c> it</c><00:13:45.260><c> need</c><00:13:45.320><c> to</c><00:13:45.380><c> do</c>
+
+00:13:45.579 --> 00:13:45.589 align:start position:0%
+the right twenty what does it need to do
+ 
+
+00:13:45.589 --> 00:13:47.650 align:start position:0%
+the right twenty what does it need to do
+it<00:13:45.890><c> needs</c><00:13:46.100><c> to</c><00:13:46.279><c> go</c><00:13:46.399><c> to</c><00:13:46.459><c> the</c><00:13:46.640><c> left</c><00:13:46.850><c> fourteen</c>
+
+00:13:47.650 --> 00:13:47.660 align:start position:0%
+it needs to go to the left fourteen
+ 
+
+00:13:47.660 --> 00:13:49.480 align:start position:0%
+it needs to go to the left fourteen
+needs<00:13:47.870><c> to</c><00:13:47.959><c> go</c><00:13:48.080><c> to</c><00:13:48.140><c> the</c><00:13:48.380><c> left</c><00:13:48.560><c> there's</c><00:13:48.980><c> nothing</c>
+
+00:13:49.480 --> 00:13:49.490 align:start position:0%
+needs to go to the left there's nothing
+ 
+
+00:13:49.490 --> 00:13:49.870 align:start position:0%
+needs to go to the left there's nothing
+there
+
+00:13:49.870 --> 00:13:49.880 align:start position:0%
+there
+ 
+
+00:13:49.880 --> 00:13:51.970 align:start position:0%
+there
+fourteen<00:13:50.450><c> needs</c><00:13:50.690><c> to</c><00:13:50.870><c> visit</c><00:13:50.990><c> itself</c><00:13:51.500><c> and</c><00:13:51.709><c> then</c>
+
+00:13:51.970 --> 00:13:51.980 align:start position:0%
+fourteen needs to visit itself and then
+ 
+
+00:13:51.980 --> 00:13:53.139 align:start position:0%
+fourteen needs to visit itself and then
+we<00:13:52.130><c> see</c><00:13:52.279><c> fourteen</c><00:13:52.700><c> needs</c><00:13:52.910><c> to</c><00:13:53.000><c> go</c><00:13:53.120><c> right</c>
+
+00:13:53.139 --> 00:13:53.149 align:start position:0%
+we see fourteen needs to go right
+ 
+
+00:13:53.149 --> 00:13:54.699 align:start position:0%
+we see fourteen needs to go right
+there's<00:13:53.930><c> nothing</c><00:13:54.350><c> there</c>
+
+00:13:54.699 --> 00:13:54.709 align:start position:0%
+there's nothing there
+ 
+
+00:13:54.709 --> 00:13:56.710 align:start position:0%
+there's nothing there
+so<00:13:54.890><c> fourteen</c><00:13:55.370><c> returns</c><00:13:55.700><c> to</c><00:13:55.940><c> whoever</c><00:13:56.240><c> called</c><00:13:56.540><c> in</c>
+
+00:13:56.710 --> 00:13:56.720 align:start position:0%
+so fourteen returns to whoever called in
+ 
+
+00:13:56.720 --> 00:13:58.540 align:start position:0%
+so fourteen returns to whoever called in
+which<00:13:56.839><c> was</c><00:13:57.020><c> twenty</c><00:13:57.350><c> twenty</c><00:13:57.950><c> is</c><00:13:58.130><c> done</c><00:13:58.370><c> going</c>
+
+00:13:58.540 --> 00:13:58.550 align:start position:0%
+which was twenty twenty is done going
+ 
+
+00:13:58.550 --> 00:14:00.730 align:start position:0%
+which was twenty twenty is done going
+left<00:13:58.820><c> twenty</c><00:13:59.360><c> needs</c><00:13:59.600><c> to</c><00:13:59.779><c> visit</c><00:13:59.930><c> itself</c><00:14:00.380><c> nest</c>
+
+00:14:00.730 --> 00:14:00.740 align:start position:0%
+left twenty needs to visit itself nest
+ 
+
+00:14:00.740 --> 00:14:02.710 align:start position:0%
+left twenty needs to visit itself nest
+and<00:14:01.100><c> then</c><00:14:01.250><c> twenty</c><00:14:01.670><c> needs</c><00:14:01.880><c> to</c><00:14:02.060><c> go</c><00:14:02.180><c> to</c><00:14:02.240><c> the</c><00:14:02.510><c> right</c>
+
+00:14:02.710 --> 00:14:02.720 align:start position:0%
+and then twenty needs to go to the right
+ 
+
+00:14:02.720 --> 00:14:04.630 align:start position:0%
+and then twenty needs to go to the right
+and<00:14:03.080><c> then</c><00:14:03.380><c> we</c><00:14:03.500><c> reach</c><00:14:03.680><c> twenty-two</c><00:14:04.190><c> twenty-two</c>
+
+00:14:04.630 --> 00:14:04.640 align:start position:0%
+and then we reach twenty-two twenty-two
+ 
+
+00:14:04.640 --> 00:14:07.060 align:start position:0%
+and then we reach twenty-two twenty-two
+needs<00:14:05.300><c> to</c><00:14:05.390><c> go</c><00:14:05.510><c> left</c><00:14:05.839><c> to</c><00:14:06.020><c> visit</c><00:14:06.170><c> itself</c><00:14:06.649><c> and</c><00:14:06.890><c> go</c>
+
+00:14:07.060 --> 00:14:07.070 align:start position:0%
+needs to go left to visit itself and go
+ 
+
+00:14:07.070 --> 00:14:08.500 align:start position:0%
+needs to go left to visit itself and go
+right<00:14:07.339><c> so</c><00:14:07.790><c> it</c><00:14:07.910><c> goes</c><00:14:08.029><c> left</c>
+
+00:14:08.500 --> 00:14:08.510 align:start position:0%
+right so it goes left
+ 
+
+00:14:08.510 --> 00:14:10.510 align:start position:0%
+right so it goes left
+there's<00:14:08.690><c> nothing</c><00:14:09.050><c> comes</c><00:14:09.560><c> back</c><00:14:09.800><c> it</c><00:14:10.160><c> needs</c><00:14:10.370><c> to</c>
+
+00:14:10.510 --> 00:14:10.520 align:start position:0%
+there's nothing comes back it needs to
+ 
+
+00:14:10.520 --> 00:14:12.310 align:start position:0%
+there's nothing comes back it needs to
+print<00:14:10.730><c> itself</c><00:14:11.029><c> and</c><00:14:11.209><c> now</c><00:14:11.480><c> twenty-two</c><00:14:11.990><c> needs</c><00:14:12.200><c> to</c>
+
+00:14:12.310 --> 00:14:12.320 align:start position:0%
+print itself and now twenty-two needs to
+ 
+
+00:14:12.320 --> 00:14:14.320 align:start position:0%
+print itself and now twenty-two needs to
+go<00:14:12.440><c> right</c><00:14:12.470><c> there's</c><00:14:13.040><c> nothing</c><00:14:13.399><c> there</c><00:14:13.580><c> we</c><00:14:13.940><c> return</c>
+
+00:14:14.320 --> 00:14:14.330 align:start position:0%
+go right there's nothing there we return
+ 
+
+00:14:14.330 --> 00:14:16.960 align:start position:0%
+go right there's nothing there we return
+to<00:14:14.510><c> 20</c><00:14:14.839><c> 20</c><00:14:15.260><c> is</c><00:14:15.290><c> finished</c><00:14:15.649><c> twenty</c><00:14:16.310><c> returns</c><00:14:16.700><c> to</c>
+
+00:14:16.960 --> 00:14:16.970 align:start position:0%
+to 20 20 is finished twenty returns to
+ 
+
+00:14:16.970 --> 00:14:19.600 align:start position:0%
+to 20 20 is finished twenty returns to
+its<00:14:17.089><c> caller</c><00:14:17.330><c> its</c><00:14:18.020><c> caller</c><00:14:18.350><c> has</c><00:14:18.649><c> finished</c><00:14:19.160><c> its</c>
+
+00:14:19.600 --> 00:14:19.610 align:start position:0%
+its caller its caller has finished its
+ 
+
+00:14:19.610 --> 00:14:21.940 align:start position:0%
+its caller its caller has finished its
+right<00:14:19.820><c> subtree</c><00:14:20.110><c> 11</c><00:14:21.110><c> returns</c><00:14:21.440><c> to</c><00:14:21.620><c> its</c><00:14:21.770><c> caller</c>
+
+00:14:21.940 --> 00:14:21.950 align:start position:0%
+right subtree 11 returns to its caller
+ 
+
+00:14:21.950 --> 00:14:24.130 align:start position:0%
+right subtree 11 returns to its caller
+ten<00:14:22.370><c> ten</c><00:14:23.029><c> has</c><00:14:23.240><c> finished</c><00:14:23.450><c> its</c><00:14:23.750><c> right</c><00:14:23.930><c> subtree</c>
+
+00:14:24.130 --> 00:14:24.140 align:start position:0%
+ten ten has finished its right subtree
+ 
+
+00:14:24.140 --> 00:14:26.170 align:start position:0%
+ten ten has finished its right subtree
+and<00:14:24.589><c> we</c><00:14:24.980><c> are</c><00:14:25.100><c> finished</c><00:14:25.430><c> printing</c><00:14:25.760><c> it</c><00:14:25.880><c> and</c><00:14:26.089><c> I</c>
+
+00:14:26.170 --> 00:14:26.180 align:start position:0%
+and we are finished printing it and I
+ 
+
+00:14:26.180 --> 00:14:27.280 align:start position:0%
+and we are finished printing it and I
+wouldn't<00:14:26.360><c> even</c><00:14:26.420><c> notice</c><00:14:26.690><c> there's</c><00:14:26.990><c> something</c>
+
+00:14:27.280 --> 00:14:27.290 align:start position:0%
+wouldn't even notice there's something
+ 
+
+00:14:27.290 --> 00:14:28.930 align:start position:0%
+wouldn't even notice there's something
+special<00:14:27.500><c> about</c><00:14:27.770><c> this</c><00:14:28.100><c> what</c><00:14:28.430><c> we</c><00:14:28.520><c> just</c><00:14:28.670><c> did</c>
+
+00:14:28.930 --> 00:14:28.940 align:start position:0%
+special about this what we just did
+ 
+
+00:14:28.940 --> 00:14:30.280 align:start position:0%
+special about this what we just did
+there's<00:14:29.300><c> something</c><00:14:29.690><c> special</c><00:14:29.930><c> right</c><00:14:30.260><c> here</c>
+
+00:14:30.280 --> 00:14:30.290 align:start position:0%
+there's something special right here
+ 
+
+00:14:30.290 --> 00:14:31.840 align:start position:0%
+there's something special right here
+because<00:14:30.680><c> do</c><00:14:30.829><c> you</c><00:14:30.890><c> notice</c><00:14:31.220><c> how</c><00:14:31.339><c> these</c><00:14:31.490><c> are</c><00:14:31.700><c> in</c>
+
+00:14:31.840 --> 00:14:31.850 align:start position:0%
+because do you notice how these are in
+ 
+
+00:14:31.850 --> 00:14:34.600 align:start position:0%
+because do you notice how these are in
+increasing<00:14:32.420><c> order</c><00:14:32.750><c> this</c><00:14:33.620><c> tree</c><00:14:33.920><c> is</c><00:14:34.100><c> a</c><00:14:34.250><c> special</c>
+
+00:14:34.600 --> 00:14:34.610 align:start position:0%
+increasing order this tree is a special
+ 
+
+00:14:34.610 --> 00:14:36.960 align:start position:0%
+increasing order this tree is a special
+kind<00:14:34.790><c> of</c><00:14:34.910><c> tree</c><00:14:35.029><c> called</c><00:14:35.300><c> a</c><00:14:35.480><c> binary</c><00:14:35.750><c> search</c><00:14:36.589><c> tree</c>
+
+00:14:36.960 --> 00:14:36.970 align:start position:0%
+kind of tree called a binary search tree
+ 
+
+00:14:36.970 --> 00:14:39.610 align:start position:0%
+kind of tree called a binary search tree
+so<00:14:37.970><c> the</c><00:14:38.329><c> nature</c><00:14:38.570><c> of</c><00:14:38.690><c> the</c><00:14:38.810><c> way</c><00:14:39.020><c> these</c><00:14:39.200><c> notes</c><00:14:39.470><c> are</c>
+
+00:14:39.610 --> 00:14:39.620 align:start position:0%
+so the nature of the way these notes are
+ 
+
+00:14:39.620 --> 00:14:42.430 align:start position:0%
+so the nature of the way these notes are
+oriented<00:14:40.130><c> is</c><00:14:40.310><c> this</c><00:14:40.700><c> node</c><00:14:41.089><c> is</c><00:14:41.360><c> in</c><00:14:41.959><c> the</c><00:14:42.140><c> middle</c>
+
+00:14:42.430 --> 00:14:42.440 align:start position:0%
+oriented is this node is in the middle
+ 
+
+00:14:42.440 --> 00:14:44.470 align:start position:0%
+oriented is this node is in the middle
+of<00:14:42.620><c> all</c><00:14:42.860><c> of</c><00:14:43.279><c> these</c><00:14:43.459><c> guys</c><00:14:43.670><c> and</c><00:14:43.940><c> all</c><00:14:44.209><c> of</c><00:14:44.329><c> these</c>
+
+00:14:44.470 --> 00:14:44.480 align:start position:0%
+of all of these guys and all of these
+ 
+
+00:14:44.480 --> 00:14:46.600 align:start position:0%
+of all of these guys and all of these
+guys<00:14:44.720><c> so</c><00:14:45.260><c> if</c><00:14:45.470><c> we</c><00:14:45.589><c> go</c><00:14:45.709><c> to</c><00:14:45.770><c> the</c><00:14:46.010><c> left</c><00:14:46.160><c> we</c><00:14:46.459><c> go</c>
+
+00:14:46.600 --> 00:14:46.610 align:start position:0%
+guys so if we go to the left we go
+ 
+
+00:14:46.610 --> 00:14:48.490 align:start position:0%
+guys so if we go to the left we go
+lesser<00:14:47.149><c> in</c><00:14:47.240><c> value</c><00:14:47.540><c> we</c><00:14:47.690><c> go</c><00:14:47.810><c> less</c><00:14:48.079><c> than</c><00:14:48.110><c> ten</c>
+
+00:14:48.490 --> 00:14:48.500 align:start position:0%
+lesser in value we go less than ten
+ 
+
+00:14:48.500 --> 00:14:50.110 align:start position:0%
+lesser in value we go less than ten
+everything<00:14:49.190><c> in</c><00:14:49.310><c> the</c><00:14:49.370><c> left</c><00:14:49.550><c> subtree</c><00:14:49.790><c> is</c><00:14:49.970><c> less</c>
+
+00:14:50.110 --> 00:14:50.120 align:start position:0%
+everything in the left subtree is less
+ 
+
+00:14:50.120 --> 00:14:51.699 align:start position:0%
+everything in the left subtree is less
+than<00:14:50.270><c> ten</c><00:14:50.480><c> everything</c><00:14:51.110><c> in</c><00:14:51.200><c> the</c><00:14:51.290><c> right</c><00:14:51.470><c> subtree</c>
+
+00:14:51.699 --> 00:14:51.709 align:start position:0%
+than ten everything in the right subtree
+ 
+
+00:14:51.709 --> 00:14:54.220 align:start position:0%
+than ten everything in the right subtree
+is<00:14:51.920><c> greater</c><00:14:52.130><c> than</c><00:14:52.339><c> ten</c><00:14:52.550><c> so</c><00:14:53.029><c> this</c><00:14:53.420><c> is</c><00:14:53.660><c> a</c><00:14:53.779><c> special</c>
+
+00:14:54.220 --> 00:14:54.230 align:start position:0%
+is greater than ten so this is a special
+ 
+
+00:14:54.230 --> 00:14:56.019 align:start position:0%
+is greater than ten so this is a special
+kind<00:14:54.380><c> of</c><00:14:54.500><c> tree</c><00:14:54.649><c> again</c><00:14:55.100><c> a</c><00:14:55.250><c> binary</c><00:14:55.730><c> search</c><00:14:55.970><c> tree</c>
+
+00:14:56.019 --> 00:14:56.029 align:start position:0%
+kind of tree again a binary search tree
+ 
+
+00:14:56.029 --> 00:14:57.850 align:start position:0%
+kind of tree again a binary search tree
+you're<00:14:56.630><c> probably</c><00:14:56.959><c> already</c><00:14:57.290><c> familiar</c><00:14:57.440><c> with</c>
+
+00:14:57.850 --> 00:14:57.860 align:start position:0%
+you're probably already familiar with
+ 
+
+00:14:57.860 --> 00:15:00.430 align:start position:0%
+you're probably already familiar with
+this<00:14:58.160><c> if</c><00:14:58.370><c> you</c><00:14:58.670><c> are</c><00:14:58.880><c> watching</c><00:14:59.240><c> this</c><00:14:59.510><c> but</c><00:15:00.020><c> anyway</c>
+
+00:15:00.430 --> 00:15:00.440 align:start position:0%
+this if you are watching this but anyway
+ 
+
+00:15:00.440 --> 00:15:02.470 align:start position:0%
+this if you are watching this but anyway
+so<00:15:00.829><c> now</c><00:15:01.160><c> I</c><00:15:01.190><c> think</c><00:15:01.520><c> you</c><00:15:01.880><c> really</c><00:15:02.180><c> get</c><00:15:02.270><c> the</c><00:15:02.450><c> idea</c>
+
+00:15:02.470 --> 00:15:02.480 align:start position:0%
+so now I think you really get the idea
+ 
+
+00:15:02.480 --> 00:15:05.019 align:start position:0%
+so now I think you really get the idea
+but<00:15:03.050><c> just</c><00:15:03.320><c> to</c><00:15:03.529><c> drill</c><00:15:03.740><c> it</c><00:15:03.860><c> in</c><00:15:03.980><c> let's</c><00:15:04.490><c> do</c><00:15:04.820><c> the</c>
+
+00:15:05.019 --> 00:15:05.029 align:start position:0%
+but just to drill it in let's do the
+ 
+
+00:15:05.029 --> 00:15:07.840 align:start position:0%
+but just to drill it in let's do the
+post<00:15:05.300><c> order</c><00:15:05.600><c> traversal</c><00:15:05.750><c> okay</c><00:15:06.680><c> so</c><00:15:07.130><c> now</c><00:15:07.640><c> we're</c>
+
+00:15:07.840 --> 00:15:07.850 align:start position:0%
+post order traversal okay so now we're
+ 
+
+00:15:07.850 --> 00:15:09.900 align:start position:0%
+post order traversal okay so now we're
+going<00:15:08.000><c> to</c><00:15:08.180><c> do</c><00:15:08.300><c> the</c><00:15:08.450><c> post</c><00:15:08.690><c> order</c><00:15:08.959><c> traversal</c><00:15:09.079><c> and</c>
+
+00:15:09.900 --> 00:15:09.910 align:start position:0%
+going to do the post order traversal and
+ 
+
+00:15:09.910 --> 00:15:13.360 align:start position:0%
+going to do the post order traversal and
+nothing<00:15:10.910><c> changes</c><00:15:11.839><c> nothing</c><00:15:12.350><c> changes</c><00:15:12.890><c> except</c>
+
+00:15:13.360 --> 00:15:13.370 align:start position:0%
+nothing changes nothing changes except
+ 
+
+00:15:13.370 --> 00:15:16.540 align:start position:0%
+nothing changes nothing changes except
+our<00:15:14.209><c> policy</c><00:15:14.810><c> at</c><00:15:14.959><c> each</c><00:15:15.110><c> node</c><00:15:15.410><c> the</c><00:15:15.890><c> way</c><00:15:16.040><c> we</c><00:15:16.220><c> visit</c>
+
+00:15:16.540 --> 00:15:16.550 align:start position:0%
+our policy at each node the way we visit
+ 
+
+00:15:16.550 --> 00:15:18.280 align:start position:0%
+our policy at each node the way we visit
+the<00:15:16.640><c> nodes</c><00:15:16.850><c> so</c><00:15:17.120><c> let's</c><00:15:17.720><c> just</c><00:15:17.899><c> go</c><00:15:18.020><c> straight</c>
+
+00:15:18.280 --> 00:15:18.290 align:start position:0%
+the nodes so let's just go straight
+ 
+
+00:15:18.290 --> 00:15:19.750 align:start position:0%
+the nodes so let's just go straight
+through<00:15:18.440><c> this</c><00:15:18.649><c> and</c><00:15:18.860><c> you</c><00:15:18.950><c> should</c><00:15:18.980><c> be</c><00:15:19.310><c> pretty</c>
+
+00:15:19.750 --> 00:15:19.760 align:start position:0%
+through this and you should be pretty
+ 
+
+00:15:19.760 --> 00:15:21.940 align:start position:0%
+through this and you should be pretty
+rapid<00:15:20.240><c> with</c><00:15:20.390><c> this</c><00:15:20.540><c> now</c><00:15:20.750><c> so</c><00:15:21.290><c> what</c><00:15:21.740><c> we're</c><00:15:21.829><c> going</c>
+
+00:15:21.940 --> 00:15:21.950 align:start position:0%
+rapid with this now so what we're going
+ 
+
+00:15:21.950 --> 00:15:23.889 align:start position:0%
+rapid with this now so what we're going
+to<00:15:22.040><c> do</c><00:15:22.220><c> is</c><00:15:22.430><c> we're</c><00:15:22.640><c> going</c><00:15:22.760><c> to</c><00:15:22.880><c> go</c><00:15:23.149><c> to</c><00:15:23.209><c> the</c><00:15:23.570><c> left</c>
+
+00:15:23.889 --> 00:15:23.899 align:start position:0%
+to do is we're going to go to the left
+ 
+
+00:15:23.899 --> 00:15:26.199 align:start position:0%
+to do is we're going to go to the left
+first<00:15:24.500><c> for</c><00:15:24.950><c> Ted</c><00:15:25.160><c> we'll</c><00:15:25.370><c> go</c><00:15:25.490><c> left</c><00:15:25.700><c> first</c><00:15:26.000><c> and</c>
+
+00:15:26.199 --> 00:15:26.209 align:start position:0%
+first for Ted we'll go left first and
+ 
+
+00:15:26.209 --> 00:15:28.870 align:start position:0%
+first for Ted we'll go left first and
+then<00:15:26.450><c> seven</c><00:15:26.900><c> we'll</c><00:15:27.110><c> go</c><00:15:27.260><c> left</c><00:15:27.470><c> six</c><00:15:28.279><c> we'll</c><00:15:28.699><c> go</c>
+
+00:15:28.870 --> 00:15:28.880 align:start position:0%
+then seven we'll go left six we'll go
+ 
+
+00:15:28.880 --> 00:15:29.750 align:start position:0%
+then seven we'll go left six we'll go
+left
+
+00:15:29.750 --> 00:15:29.760 align:start position:0%
+left
+ 
+
+00:15:29.760 --> 00:15:31.490 align:start position:0%
+left
+this<00:15:29.940><c> is</c><00:15:30.090><c> starting</c><00:15:30.480><c> to</c><00:15:30.630><c> look</c><00:15:30.750><c> like</c><00:15:30.810><c> the</c><00:15:31.260><c> in</c>
+
+00:15:31.490 --> 00:15:31.500 align:start position:0%
+this is starting to look like the in
+ 
+
+00:15:31.500 --> 00:15:33.200 align:start position:0%
+this is starting to look like the in
+order<00:15:31.680><c> traversal</c><00:15:31.860><c> but</c><00:15:32.400><c> let's</c><00:15:32.580><c> continue</c>
+
+00:15:33.200 --> 00:15:33.210 align:start position:0%
+order traversal but let's continue
+ 
+
+00:15:33.210 --> 00:15:36.470 align:start position:0%
+order traversal but let's continue
+so<00:15:33.390><c> one</c><00:15:33.870><c> go</c><00:15:34.230><c> to</c><00:15:34.290><c> the</c><00:15:34.530><c> left</c><00:15:34.710><c> we</c><00:15:35.160><c> go</c><00:15:35.340><c> to</c><00:15:35.760><c> the</c><00:15:36.180><c> left</c>
+
+00:15:36.470 --> 00:15:36.480 align:start position:0%
+so one go to the left we go to the left
+ 
+
+00:15:36.480 --> 00:15:38.750 align:start position:0%
+so one go to the left we go to the left
+and<00:15:36.750><c> we</c><00:15:37.230><c> see</c><00:15:37.470><c> that</c><00:15:37.710><c> we</c><00:15:37.950><c> don't</c><00:15:38.130><c> find</c><00:15:38.460><c> anything</c>
+
+00:15:38.750 --> 00:15:38.760 align:start position:0%
+and we see that we don't find anything
+ 
+
+00:15:38.760 --> 00:15:41.600 align:start position:0%
+and we see that we don't find anything
+so<00:15:39.300><c> we</c><00:15:39.600><c> come</c><00:15:39.810><c> back</c><00:15:39.840><c> and</c><00:15:40.230><c> this</c><00:15:40.980><c> is</c><00:15:41.160><c> the</c><00:15:41.280><c> way</c><00:15:41.400><c> this</c>
+
+00:15:41.600 --> 00:15:41.610 align:start position:0%
+so we come back and this is the way this
+ 
+
+00:15:41.610 --> 00:15:43.580 align:start position:0%
+so we come back and this is the way this
+differs<00:15:42.090><c> from</c><00:15:42.120><c> our</c><00:15:42.750><c> in</c><00:15:43.140><c> order</c><00:15:43.440><c> traversal</c>
+
+00:15:43.580 --> 00:15:43.590 align:start position:0%
+differs from our in order traversal
+ 
+
+00:15:43.590 --> 00:15:46.220 align:start position:0%
+differs from our in order traversal
+instead<00:15:44.430><c> of</c><00:15:44.580><c> visiting</c><00:15:45.000><c> ourselves</c><00:15:45.450><c> next</c><00:15:45.720><c> the</c>
+
+00:15:46.220 --> 00:15:46.230 align:start position:0%
+instead of visiting ourselves next the
+ 
+
+00:15:46.230 --> 00:15:49.160 align:start position:0%
+instead of visiting ourselves next the
+next<00:15:46.620><c> task</c><00:15:46.890><c> is</c><00:15:47.280><c> to</c><00:15:47.370><c> visit</c><00:15:48.180><c> our</c><00:15:48.420><c> right</c><00:15:48.660><c> subtree</c>
+
+00:15:49.160 --> 00:15:49.170 align:start position:0%
+next task is to visit our right subtree
+ 
+
+00:15:49.170 --> 00:15:50.990 align:start position:0%
+next task is to visit our right subtree
+remember<00:15:49.710><c> this</c><00:15:49.860><c> is</c><00:15:50.040><c> a</c><00:15:50.190><c> post</c><00:15:50.580><c> order</c><00:15:50.880><c> traversal</c>
+
+00:15:50.990 --> 00:15:51.000 align:start position:0%
+remember this is a post order traversal
+ 
+
+00:15:51.000 --> 00:15:55.340 align:start position:0%
+remember this is a post order traversal
+we<00:15:51.750><c> visit</c><00:15:52.110><c> ourselves</c><00:15:52.650><c> a</c><00:15:52.800><c> post</c><00:15:53.700><c> last</c><00:15:54.210><c> right</c><00:15:54.780><c> so</c>
+
+00:15:55.340 --> 00:15:55.350 align:start position:0%
+we visit ourselves a post last right so
+ 
+
+00:15:55.350 --> 00:15:56.930 align:start position:0%
+we visit ourselves a post last right so
+what<00:15:55.830><c> we're</c><00:15:55.920><c> going</c><00:15:56.100><c> to</c><00:15:56.160><c> do</c><00:15:56.340><c> is</c><00:15:56.490><c> visit</c><00:15:56.670><c> our</c>
+
+00:15:56.930 --> 00:15:56.940 align:start position:0%
+what we're going to do is visit our
+ 
+
+00:15:56.940 --> 00:15:58.490 align:start position:0%
+what we're going to do is visit our
+right<00:15:57.150><c> there's</c><00:15:57.600><c> nothing</c><00:15:57.930><c> there</c><00:15:58.110><c> and</c><00:15:58.380><c> then</c>
+
+00:15:58.490 --> 00:15:58.500 align:start position:0%
+right there's nothing there and then
+ 
+
+00:15:58.500 --> 00:16:00.440 align:start position:0%
+right there's nothing there and then
+we'll<00:15:58.650><c> visit</c><00:15:58.800><c> ourselves</c><00:15:59.550><c> and</c><00:15:59.730><c> what</c><00:16:00.330><c> we're</c>
+
+00:16:00.440 --> 00:16:00.450 align:start position:0%
+we'll visit ourselves and what we're
+ 
+
+00:16:00.450 --> 00:16:01.940 align:start position:0%
+we'll visit ourselves and what we're
+going<00:16:00.600><c> to</c><00:16:00.630><c> do</c><00:16:00.780><c> is</c><00:16:00.900><c> Prince</c><00:16:01.140><c> ourselves</c><00:16:01.590><c> there's</c>
+
+00:16:01.940 --> 00:16:01.950 align:start position:0%
+going to do is Prince ourselves there's
+ 
+
+00:16:01.950 --> 00:16:03.680 align:start position:0%
+going to do is Prince ourselves there's
+nothing<00:16:02.310><c> left</c><00:16:02.460><c> to</c><00:16:02.610><c> do</c><00:16:02.730><c> it</c><00:16:02.850><c> one</c><00:16:03.060><c> so</c><00:16:03.390><c> what</c><00:16:03.540><c> we'll</c>
+
+00:16:03.680 --> 00:16:03.690 align:start position:0%
+nothing left to do it one so what we'll
+ 
+
+00:16:03.690 --> 00:16:05.690 align:start position:0%
+nothing left to do it one so what we'll
+do<00:16:03.840><c> is</c><00:16:03.930><c> return</c><00:16:04.230><c> to</c><00:16:04.290><c> our</c><00:16:04.530><c> collar</c><00:16:04.770><c> six</c><00:16:05.190><c> so</c><00:16:05.670><c> six</c>
+
+00:16:05.690 --> 00:16:05.700 align:start position:0%
+do is return to our collar six so six
+ 
+
+00:16:05.700 --> 00:16:08.150 align:start position:0%
+do is return to our collar six so six
+needs<00:16:06.240><c> to</c><00:16:06.360><c> go</c><00:16:06.510><c> to</c><00:16:06.840><c> the</c><00:16:06.870><c> right</c><00:16:07.260><c> there's</c><00:16:07.740><c> nothing</c>
+
+00:16:08.150 --> 00:16:08.160 align:start position:0%
+needs to go to the right there's nothing
+ 
+
+00:16:08.160 --> 00:16:10.310 align:start position:0%
+needs to go to the right there's nothing
+there<00:16:08.310><c> so</c><00:16:08.550><c> we</c><00:16:08.670><c> come</c><00:16:08.820><c> back</c><00:16:08.850><c> and</c><00:16:09.240><c> so</c><00:16:09.570><c> six</c><00:16:09.930><c> needs</c>
+
+00:16:10.310 --> 00:16:10.320 align:start position:0%
+there so we come back and so six needs
+ 
+
+00:16:10.320 --> 00:16:12.860 align:start position:0%
+there so we come back and so six needs
+to<00:16:10.530><c> visit</c><00:16:10.680><c> itself</c><00:16:11.190><c> so</c><00:16:11.430><c> we</c><00:16:11.550><c> print</c><00:16:11.820><c> six</c><00:16:12.090><c> six</c><00:16:12.690><c> is</c>
+
+00:16:12.860 --> 00:16:12.870 align:start position:0%
+to visit itself so we print six six is
+ 
+
+00:16:12.870 --> 00:16:15.620 align:start position:0%
+to visit itself so we print six six is
+finished<00:16:13.380><c> so</c><00:16:13.620><c> six</c><00:16:14.220><c> returns</c><00:16:14.580><c> to</c><00:16:14.790><c> its</c><00:16:14.910><c> collar</c><00:16:15.150><c> we</c>
+
+00:16:15.620 --> 00:16:15.630 align:start position:0%
+finished so six returns to its collar we
+ 
+
+00:16:15.630 --> 00:16:17.660 align:start position:0%
+finished so six returns to its collar we
+see<00:16:15.810><c> its</c><00:16:15.960><c> collar</c><00:16:16.200><c> was</c><00:16:16.590><c> seven</c><00:16:16.950><c> seven</c><00:16:17.460><c> just</c>
+
+00:16:17.660 --> 00:16:17.670 align:start position:0%
+see its collar was seven seven just
+ 
+
+00:16:17.670 --> 00:16:20.120 align:start position:0%
+see its collar was seven seven just
+finished<00:16:18.000><c> up</c><00:16:18.180><c> its</c><00:16:18.450><c> left</c><00:16:19.050><c> subtree</c><00:16:19.320><c> so</c><00:16:19.920><c> now</c>
+
+00:16:20.120 --> 00:16:20.130 align:start position:0%
+finished up its left subtree so now
+ 
+
+00:16:20.130 --> 00:16:22.220 align:start position:0%
+finished up its left subtree so now
+seven<00:16:20.520><c> goes</c><00:16:20.670><c> to</c><00:16:20.880><c> the</c><00:16:21.000><c> right</c><00:16:21.180><c> seven</c><00:16:21.870><c> goes</c><00:16:22.050><c> to</c>
+
+00:16:22.220 --> 00:16:22.230 align:start position:0%
+seven goes to the right seven goes to
+ 
+
+00:16:22.230 --> 00:16:24.110 align:start position:0%
+seven goes to the right seven goes to
+the<00:16:22.350><c> right</c><00:16:22.560><c> and</c><00:16:22.830><c> we</c><00:16:23.160><c> come</c><00:16:23.310><c> to</c><00:16:23.460><c> eight</c><00:16:23.640><c> what</c><00:16:24.000><c> does</c>
+
+00:16:24.110 --> 00:16:24.120 align:start position:0%
+the right and we come to eight what does
+ 
+
+00:16:24.120 --> 00:16:26.180 align:start position:0%
+the right and we come to eight what does
+eight<00:16:24.270><c> need</c><00:16:24.450><c> to</c><00:16:24.570><c> do</c><00:16:24.720><c> it</c><00:16:24.990><c> needs</c><00:16:25.350><c> to</c><00:16:25.470><c> go</c><00:16:25.620><c> to</c><00:16:25.860><c> the</c>
+
+00:16:26.180 --> 00:16:26.190 align:start position:0%
+eight need to do it needs to go to the
+ 
+
+00:16:26.190 --> 00:16:29.270 align:start position:0%
+eight need to do it needs to go to the
+left<00:16:26.370><c> to</c><00:16:26.610><c> the</c><00:16:26.640><c> right</c><00:16:26.730><c> and</c><00:16:27.150><c> to</c><00:16:27.570><c> itself</c><00:16:28.110><c> so</c><00:16:28.770><c> we</c><00:16:29.100><c> go</c>
+
+00:16:29.270 --> 00:16:29.280 align:start position:0%
+left to the right and to itself so we go
+ 
+
+00:16:29.280 --> 00:16:31.970 align:start position:0%
+left to the right and to itself so we go
+left<00:16:29.640><c> there's</c><00:16:30.240><c> nothing</c><00:16:30.960><c> here</c><00:16:31.260><c> so</c><00:16:31.530><c> we</c><00:16:31.800><c> come</c>
+
+00:16:31.970 --> 00:16:31.980 align:start position:0%
+left there's nothing here so we come
+ 
+
+00:16:31.980 --> 00:16:33.620 align:start position:0%
+left there's nothing here so we come
+back<00:16:32.010><c> to</c><00:16:32.190><c> eight</c><00:16:32.460><c> so</c><00:16:32.760><c> eight</c><00:16:33.000><c> now</c><00:16:33.270><c> needs</c><00:16:33.540><c> to</c>
+
+00:16:33.620 --> 00:16:33.630 align:start position:0%
+back to eight so eight now needs to
+ 
+
+00:16:33.630 --> 00:16:36.050 align:start position:0%
+back to eight so eight now needs to
+explore<00:16:34.050><c> it's</c><00:16:34.290><c> right</c><00:16:34.560><c> and</c><00:16:34.860><c> so</c><00:16:35.340><c> now</c><00:16:35.370><c> eight</c><00:16:35.850><c> is</c>
+
+00:16:36.050 --> 00:16:36.060 align:start position:0%
+explore it's right and so now eight is
+ 
+
+00:16:36.060 --> 00:16:37.910 align:start position:0%
+explore it's right and so now eight is
+exploring<00:16:36.600><c> is</c><00:16:36.690><c> right</c><00:16:36.960><c> we</c><00:16:37.260><c> come</c><00:16:37.440><c> to</c><00:16:37.590><c> the</c><00:16:37.710><c> nine</c>
+
+00:16:37.910 --> 00:16:37.920 align:start position:0%
+exploring is right we come to the nine
+ 
+
+00:16:37.920 --> 00:16:39.950 align:start position:0%
+exploring is right we come to the nine
+so<00:16:38.400><c> nine</c><00:16:38.430><c> needs</c><00:16:38.940><c> to</c><00:16:39.060><c> explore</c><00:16:39.450><c> its</c><00:16:39.690><c> left</c>
+
+00:16:39.950 --> 00:16:39.960 align:start position:0%
+so nine needs to explore its left
+ 
+
+00:16:39.960 --> 00:16:41.210 align:start position:0%
+so nine needs to explore its left
+there's<00:16:40.410><c> nothing</c><00:16:40.830><c> there</c>
+
+00:16:41.210 --> 00:16:41.220 align:start position:0%
+there's nothing there
+ 
+
+00:16:41.220 --> 00:16:43.910 align:start position:0%
+there's nothing there
+so<00:16:41.430><c> now</c><00:16:41.940><c> ninety</c><00:16:42.420><c> needs</c><00:16:42.630><c> to</c><00:16:42.780><c> explore</c><00:16:43.170><c> its</c><00:16:43.440><c> right</c>
+
+00:16:43.910 --> 00:16:43.920 align:start position:0%
+so now ninety needs to explore its right
+ 
+
+00:16:43.920 --> 00:16:46.430 align:start position:0%
+so now ninety needs to explore its right
+there's<00:16:44.430><c> nothing</c><00:16:44.820><c> there</c><00:16:45.000><c> so</c><00:16:45.450><c> now</c><00:16:45.720><c> nine</c><00:16:46.020><c> only</c>
+
+00:16:46.430 --> 00:16:46.440 align:start position:0%
+there's nothing there so now nine only
+ 
+
+00:16:46.440 --> 00:16:48.620 align:start position:0%
+there's nothing there so now nine only
+needs<00:16:46.950><c> to</c><00:16:47.070><c> print</c><00:16:47.310><c> itself</c><00:16:47.550><c> nine</c><00:16:48.000><c> returns</c><00:16:48.450><c> to</c>
+
+00:16:48.620 --> 00:16:48.630 align:start position:0%
+needs to print itself nine returns to
+ 
+
+00:16:48.630 --> 00:16:50.900 align:start position:0%
+needs to print itself nine returns to
+its<00:16:48.750><c> caller</c><00:16:48.990><c> eight</c><00:16:49.380><c> eight</c><00:16:49.860><c> realizes</c><00:16:50.730><c> it's</c>
+
+00:16:50.900 --> 00:16:50.910 align:start position:0%
+its caller eight eight realizes it's
+ 
+
+00:16:50.910 --> 00:16:52.970 align:start position:0%
+its caller eight eight realizes it's
+finished<00:16:51.270><c> its</c><00:16:51.480><c> right</c><00:16:51.630><c> subtree</c><00:16:51.870><c> and</c><00:16:52.320><c> now</c><00:16:52.680><c> eight</c>
+
+00:16:52.970 --> 00:16:52.980 align:start position:0%
+finished its right subtree and now eight
+ 
+
+00:16:52.980 --> 00:16:54.890 align:start position:0%
+finished its right subtree and now eight
+needs<00:16:53.220><c> to</c><00:16:53.400><c> print</c><00:16:53.610><c> itself</c><00:16:53.910><c> it</c><00:16:54.240><c> has</c><00:16:54.510><c> nothing</c>
+
+00:16:54.890 --> 00:16:54.900 align:start position:0%
+needs to print itself it has nothing
+ 
+
+00:16:54.900 --> 00:16:57.620 align:start position:0%
+needs to print itself it has nothing
+left<00:16:54.930><c> to</c><00:16:55.200><c> do</c><00:16:55.380><c> it</c><00:16:55.620><c> returns</c><00:16:55.950><c> to</c><00:16:56.190><c> seven</c><00:16:56.520><c> seven</c><00:16:57.120><c> all</c>
+
+00:16:57.620 --> 00:16:57.630 align:start position:0%
+left to do it returns to seven seven all
+ 
+
+00:16:57.630 --> 00:16:59.690 align:start position:0%
+left to do it returns to seven seven all
+it<00:16:57.960><c> needs</c><00:16:58.110><c> to</c><00:16:58.140><c> do</c><00:16:58.290><c> is</c><00:16:58.380><c> prints</c><00:16:58.620><c> itself</c><00:16:59.010><c> seven</c>
+
+00:16:59.690 --> 00:16:59.700 align:start position:0%
+it needs to do is prints itself seven
+ 
+
+00:16:59.700 --> 00:17:01.430 align:start position:0%
+it needs to do is prints itself seven
+has<00:16:59.820><c> nothing</c><00:17:00.150><c> left</c><00:17:00.180><c> to</c><00:17:00.390><c> do</c><00:17:00.600><c> it</c><00:17:00.840><c> returns</c><00:17:01.200><c> to</c><00:17:01.410><c> its</c>
+
+00:17:01.430 --> 00:17:01.440 align:start position:0%
+has nothing left to do it returns to its
+ 
+
+00:17:01.440 --> 00:17:03.590 align:start position:0%
+has nothing left to do it returns to its
+caller<00:17:01.740><c> ten</c><00:17:02.100><c> ten</c><00:17:02.490><c> finished</c><00:17:02.910><c> its</c><00:17:03.120><c> left</c><00:17:03.360><c> subtree</c>
+
+00:17:03.590 --> 00:17:03.600 align:start position:0%
+caller ten ten finished its left subtree
+ 
+
+00:17:03.600 --> 00:17:06.380 align:start position:0%
+caller ten ten finished its left subtree
+all<00:17:04.199><c> it</c><00:17:04.470><c> has</c><00:17:04.620><c> to</c><00:17:04.800><c> do</c><00:17:04.920><c> is</c><00:17:05.070><c> go</c><00:17:05.220><c> right</c><00:17:05.250><c> and</c><00:17:05.610><c> now</c><00:17:06.060><c> we</c>
+
+00:17:06.380 --> 00:17:06.390 align:start position:0%
+all it has to do is go right and now we
+ 
+
+00:17:06.390 --> 00:17:08.300 align:start position:0%
+all it has to do is go right and now we
+come<00:17:06.570><c> to</c><00:17:06.600><c> eleven</c><00:17:07.079><c> eleven</c><00:17:07.589><c> needs</c><00:17:07.770><c> to</c><00:17:07.920><c> go</c><00:17:08.040><c> to</c><00:17:08.100><c> the</c>
+
+00:17:08.300 --> 00:17:08.310 align:start position:0%
+come to eleven eleven needs to go to the
+ 
+
+00:17:08.310 --> 00:17:10.819 align:start position:0%
+come to eleven eleven needs to go to the
+left<00:17:08.520><c> eleven</c><00:17:09.360><c> does</c><00:17:09.690><c> not</c><00:17:09.959><c> have</c><00:17:10.320><c> anything</c><00:17:10.620><c> on</c>
+
+00:17:10.819 --> 00:17:10.829 align:start position:0%
+left eleven does not have anything on
+ 
+
+00:17:10.829 --> 00:17:13.550 align:start position:0%
+left eleven does not have anything on
+its<00:17:11.010><c> left</c><00:17:11.190><c> so</c><00:17:11.550><c> 11</c><00:17:12.089><c> goes</c><00:17:12.390><c> right</c><00:17:12.780><c> we</c><00:17:13.199><c> come</c><00:17:13.380><c> to</c>
+
+00:17:13.550 --> 00:17:13.560 align:start position:0%
+its left so 11 goes right we come to
+ 
+
+00:17:13.560 --> 00:17:15.620 align:start position:0%
+its left so 11 goes right we come to
+twenty<00:17:13.890><c> twenty</c><00:17:14.490><c> needs</c><00:17:14.699><c> to</c><00:17:14.820><c> go</c><00:17:14.910><c> left</c><00:17:15.209><c> to</c><00:17:15.420><c> right</c>
+
+00:17:15.620 --> 00:17:15.630 align:start position:0%
+twenty twenty needs to go left to right
+ 
+
+00:17:15.630 --> 00:17:17.930 align:start position:0%
+twenty twenty needs to go left to right
+and<00:17:15.900><c> visit</c><00:17:16.199><c> itself</c><00:17:16.500><c> we</c><00:17:16.890><c> go</c><00:17:17.070><c> to</c><00:17:17.130><c> the</c><00:17:17.430><c> left</c><00:17:17.640><c> we</c>
+
+00:17:17.930 --> 00:17:17.940 align:start position:0%
+and visit itself we go to the left we
+ 
+
+00:17:17.940 --> 00:17:19.550 align:start position:0%
+and visit itself we go to the left we
+come<00:17:18.150><c> to</c><00:17:18.270><c> fourteen</c><00:17:18.690><c> we</c><00:17:18.990><c> go</c><00:17:19.110><c> to</c><00:17:19.170><c> the</c><00:17:19.380><c> left</c>
+
+00:17:19.550 --> 00:17:19.560 align:start position:0%
+come to fourteen we go to the left
+ 
+
+00:17:19.560 --> 00:17:21.350 align:start position:0%
+come to fourteen we go to the left
+there's<00:17:19.920><c> nothing</c><00:17:20.310><c> we</c><00:17:20.640><c> go</c><00:17:20.790><c> to</c><00:17:20.850><c> the</c><00:17:21.120><c> right</c>
+
+00:17:21.350 --> 00:17:21.360 align:start position:0%
+there's nothing we go to the right
+ 
+
+00:17:21.360 --> 00:17:23.240 align:start position:0%
+there's nothing we go to the right
+there's<00:17:21.720><c> nothing</c><00:17:22.170><c> we</c><00:17:22.560><c> visit</c><00:17:23.010><c> the</c><00:17:23.100><c> node</c>
+
+00:17:23.240 --> 00:17:23.250 align:start position:0%
+there's nothing we visit the node
+ 
+
+00:17:23.250 --> 00:17:25.069 align:start position:0%
+there's nothing we visit the node
+fourteen<00:17:23.699><c> that's</c><00:17:23.940><c> the</c><00:17:24.150><c> last</c><00:17:24.360><c> task</c><00:17:24.630><c> in</c><00:17:24.959><c> our</c>
+
+00:17:25.069 --> 00:17:25.079 align:start position:0%
+fourteen that's the last task in our
+ 
+
+00:17:25.079 --> 00:17:27.410 align:start position:0%
+fourteen that's the last task in our
+stack<00:17:25.320><c> frame</c><00:17:25.560><c> we</c><00:17:25.709><c> visit</c><00:17:26.040><c> 14</c><00:17:26.400><c> we</c><00:17:26.880><c> come</c><00:17:27.089><c> back</c><00:17:27.209><c> to</c>
+
+00:17:27.410 --> 00:17:27.420 align:start position:0%
+stack frame we visit 14 we come back to
+ 
+
+00:17:27.420 --> 00:17:30.020 align:start position:0%
+stack frame we visit 14 we come back to
+20<00:17:27.720><c> 20</c><00:17:28.140><c> is</c><00:17:28.170><c> exhausted</c><00:17:28.770><c> its</c><00:17:28.890><c> left</c><00:17:29.130><c> subtree</c><00:17:29.370><c> so</c>
+
+00:17:30.020 --> 00:17:30.030 align:start position:0%
+20 20 is exhausted its left subtree so
+ 
+
+00:17:30.030 --> 00:17:32.120 align:start position:0%
+20 20 is exhausted its left subtree so
+twenties<00:17:30.510><c> next</c><00:17:30.870><c> task</c><00:17:31.080><c> is</c><00:17:31.290><c> to</c><00:17:31.320><c> go</c><00:17:31.620><c> to</c><00:17:31.680><c> the</c><00:17:31.920><c> right</c>
+
+00:17:32.120 --> 00:17:32.130 align:start position:0%
+twenties next task is to go to the right
+ 
+
+00:17:32.130 --> 00:17:34.970 align:start position:0%
+twenties next task is to go to the right
+so<00:17:32.640><c> now</c><00:17:33.180><c> we're</c><00:17:33.540><c> going</c><00:17:33.720><c> to</c><00:17:34.020><c> go</c><00:17:34.170><c> to</c><00:17:34.230><c> the</c><00:17:34.410><c> right</c><00:17:34.620><c> we</c>
+
+00:17:34.970 --> 00:17:34.980 align:start position:0%
+so now we're going to go to the right we
+ 
+
+00:17:34.980 --> 00:17:38.030 align:start position:0%
+so now we're going to go to the right we
+see<00:17:35.010><c> 22</c><00:17:35.700><c> 22</c><00:17:36.510><c> s</c><00:17:36.570><c> job</c><00:17:36.840><c> is</c><00:17:37.200><c> not</c><00:17:37.440><c> to</c><00:17:37.590><c> print</c><00:17:37.740><c> itself</c>
+
+00:17:38.030 --> 00:17:38.040 align:start position:0%
+see 22 22 s job is not to print itself
+ 
+
+00:17:38.040 --> 00:17:40.520 align:start position:0%
+see 22 22 s job is not to print itself
+it's<00:17:38.310><c> to</c><00:17:38.670><c> go</c><00:17:38.790><c> left</c><00:17:39.150><c> to</c><00:17:39.720><c> go</c><00:17:39.900><c> right</c><00:17:40.230><c> and</c><00:17:40.470><c> then</c>
+
+00:17:40.520 --> 00:17:40.530 align:start position:0%
+it's to go left to go right and then
+ 
+
+00:17:40.530 --> 00:17:43.130 align:start position:0%
+it's to go left to go right and then
+print<00:17:41.220><c> itself</c><00:17:41.490><c> so</c><00:17:41.850><c> now</c><00:17:42.030><c> 22</c><00:17:42.480><c> is</c><00:17:42.540><c> going</c><00:17:42.750><c> left</c><00:17:42.930><c> so</c>
+
+00:17:43.130 --> 00:17:43.140 align:start position:0%
+print itself so now 22 is going left so
+ 
+
+00:17:43.140 --> 00:17:43.460 align:start position:0%
+print itself so now 22 is going left so
+there's<00:17:43.290><c> no</c>
+
+00:17:43.460 --> 00:17:43.470 align:start position:0%
+there's no
+ 
+
+00:17:43.470 --> 00:17:45.380 align:start position:0%
+there's no
+from<00:17:43.590><c> there</c><00:17:43.799><c> it</c><00:17:44.250><c> needs</c><00:17:44.400><c> to</c><00:17:44.580><c> go</c><00:17:44.700><c> right</c><00:17:44.730><c> there's</c>
+
+00:17:45.380 --> 00:17:45.390 align:start position:0%
+from there it needs to go right there's
+ 
+
+00:17:45.390 --> 00:17:47.330 align:start position:0%
+from there it needs to go right there's
+nothing<00:17:45.750><c> there</c><00:17:45.929><c> it</c><00:17:46.230><c> needs</c><00:17:46.590><c> to</c><00:17:46.740><c> print</c><00:17:47.010><c> itself</c>
+
+00:17:47.330 --> 00:17:47.340 align:start position:0%
+nothing there it needs to print itself
+ 
+
+00:17:47.340 --> 00:17:49.610 align:start position:0%
+nothing there it needs to print itself
+now<00:17:47.549><c> we</c><00:17:47.789><c> come</c><00:17:48.179><c> back</c><00:17:48.330><c> to</c><00:17:48.570><c> our</c><00:17:48.600><c> caller</c><00:17:48.960><c> 20</c><00:17:49.409><c> it's</c>
+
+00:17:49.610 --> 00:17:49.620 align:start position:0%
+now we come back to our caller 20 it's
+ 
+
+00:17:49.620 --> 00:17:51.770 align:start position:0%
+now we come back to our caller 20 it's
+finished<00:17:50.010><c> exploring</c><00:17:50.580><c> its</c><00:17:50.730><c> right</c><00:17:50.909><c> subtree</c><00:17:51.120><c> now</c>
+
+00:17:51.770 --> 00:17:51.780 align:start position:0%
+finished exploring its right subtree now
+ 
+
+00:17:51.780 --> 00:17:54.320 align:start position:0%
+finished exploring its right subtree now
+20<00:17:52.230><c> needs</c><00:17:52.440><c> to</c><00:17:52.559><c> print</c><00:17:52.770><c> itself</c><00:17:53.039><c> 20</c><00:17:53.669><c> is</c><00:17:53.820><c> finished</c>
+
+00:17:54.320 --> 00:17:54.330 align:start position:0%
+20 needs to print itself 20 is finished
+ 
+
+00:17:54.330 --> 00:17:57.380 align:start position:0%
+20 needs to print itself 20 is finished
+with<00:17:54.600><c> its</c><00:17:54.960><c> tasks</c><00:17:55.710><c> so</c><00:17:56.130><c> it</c><00:17:56.370><c> comes</c><00:17:56.549><c> back</c><00:17:56.640><c> to</c><00:17:56.909><c> 11</c>
+
+00:17:57.380 --> 00:17:57.390 align:start position:0%
+with its tasks so it comes back to 11
+ 
+
+00:17:57.390 --> 00:17:59.149 align:start position:0%
+with its tasks so it comes back to 11
+again<00:17:57.570><c> Levin</c><00:17:57.929><c> realizes</c><00:17:58.440><c> I'm</c><00:17:58.559><c> done</c><00:17:58.860><c> with</c><00:17:59.010><c> my</c>
+
+00:17:59.149 --> 00:17:59.159 align:start position:0%
+again Levin realizes I'm done with my
+ 
+
+00:17:59.159 --> 00:18:01.100 align:start position:0%
+again Levin realizes I'm done with my
+right<00:17:59.370><c> subtree</c><00:17:59.820><c> 11</c><00:18:00.390><c> needs</c><00:18:00.539><c> to</c><00:18:00.690><c> print</c><00:18:00.870><c> itself</c>
+
+00:18:01.100 --> 00:18:01.110 align:start position:0%
+right subtree 11 needs to print itself
+ 
+
+00:18:01.110 --> 00:18:03.140 align:start position:0%
+right subtree 11 needs to print itself
+now<00:18:01.350><c> and</c><00:18:01.590><c> now</c><00:18:01.830><c> 11</c><00:18:02.309><c> has</c><00:18:02.400><c> nothing</c><00:18:02.730><c> to</c><00:18:02.760><c> do</c><00:18:03.000><c> we</c>
+
+00:18:03.140 --> 00:18:03.150 align:start position:0%
+now and now 11 has nothing to do we
+ 
+
+00:18:03.150 --> 00:18:05.390 align:start position:0%
+now and now 11 has nothing to do we
+return<00:18:03.480><c> to</c><00:18:03.690><c> our</c><00:18:03.809><c> caller</c><00:18:04.049><c> and</c><00:18:04.350><c> now</c><00:18:04.799><c> we</c><00:18:04.860><c> have</c><00:18:05.130><c> 10</c>
+
+00:18:05.390 --> 00:18:05.400 align:start position:0%
+return to our caller and now we have 10
+ 
+
+00:18:05.400 --> 00:18:07.730 align:start position:0%
+return to our caller and now we have 10
+10<00:18:06.000><c> realizes</c><00:18:06.600><c> I'm</c><00:18:06.809><c> done</c><00:18:07.049><c> with</c><00:18:07.200><c> my</c><00:18:07.350><c> right</c>
+
+00:18:07.730 --> 00:18:07.740 align:start position:0%
+10 realizes I'm done with my right
+ 
+
+00:18:07.740 --> 00:18:10.370 align:start position:0%
+10 realizes I'm done with my right
+subtree<00:18:08.190><c> and</c><00:18:08.309><c> now</c><00:18:08.700><c> finally</c><00:18:09.450><c> 10</c><00:18:09.690><c> prints</c><00:18:10.080><c> itself</c>
+
+00:18:10.370 --> 00:18:10.380 align:start position:0%
+subtree and now finally 10 prints itself
+ 
+
+00:18:10.380 --> 00:18:12.529 align:start position:0%
+subtree and now finally 10 prints itself
+10<00:18:10.860><c> realizes</c><00:18:11.429><c> it</c><00:18:11.610><c> has</c><00:18:11.640><c> nothing</c><00:18:12.090><c> left</c><00:18:12.120><c> to</c><00:18:12.330><c> do</c>
+
+00:18:12.529 --> 00:18:12.539 align:start position:0%
+10 realizes it has nothing left to do
+ 
+
+00:18:12.539 --> 00:18:14.600 align:start position:0%
+10 realizes it has nothing left to do
+and<00:18:12.780><c> we've</c><00:18:13.260><c> completed</c><00:18:13.679><c> our</c><00:18:13.860><c> traversal</c><00:18:14.370><c> that</c>
+
+00:18:14.600 --> 00:18:14.610 align:start position:0%
+and we've completed our traversal that
+ 
+
+00:18:14.610 --> 00:18:16.940 align:start position:0%
+and we've completed our traversal that
+is<00:18:14.789><c> our</c><00:18:14.909><c> post</c><00:18:15.179><c> order</c><00:18:15.450><c> traversal</c><00:18:15.679><c> that</c><00:18:16.679><c> is</c>
+
+00:18:16.940 --> 00:18:16.950 align:start position:0%
+is our post order traversal that is
+ 
+
+00:18:16.950 --> 00:18:20.180 align:start position:0%
+is our post order traversal that is
+basically<00:18:17.669><c> how</c><00:18:17.940><c> you</c><00:18:18.360><c> do</c><00:18:18.630><c> it</c><00:18:18.780><c> see</c><00:18:19.559><c> the</c><00:18:19.799><c> thing</c><00:18:20.010><c> is</c>
+
+00:18:20.180 --> 00:18:20.190 align:start position:0%
+basically how you do it see the thing is
+ 
+
+00:18:20.190 --> 00:18:21.649 align:start position:0%
+basically how you do it see the thing is
+you<00:18:20.730><c> don't</c><00:18:20.880><c> always</c><00:18:21.090><c> have</c><00:18:21.299><c> to</c><00:18:21.419><c> do</c><00:18:21.539><c> this</c>
+
+00:18:21.649 --> 00:18:21.659 align:start position:0%
+you don't always have to do this
+ 
+
+00:18:21.659 --> 00:18:23.840 align:start position:0%
+you don't always have to do this
+recursively<00:18:22.169><c> but</c><00:18:22.679><c> what</c><00:18:23.190><c> we're</c><00:18:23.340><c> going</c><00:18:23.520><c> to</c><00:18:23.580><c> do</c>
+
+00:18:23.840 --> 00:18:23.850 align:start position:0%
+recursively but what we're going to do
+ 
+
+00:18:23.850 --> 00:18:25.669 align:start position:0%
+recursively but what we're going to do
+is<00:18:24.059><c> there's</c><00:18:24.539><c> a</c><00:18:24.780><c> certain</c><00:18:24.960><c> way</c><00:18:25.289><c> we</c><00:18:25.440><c> need</c><00:18:25.559><c> to</c>
+
+00:18:25.669 --> 00:18:25.679 align:start position:0%
+is there's a certain way we need to
+ 
+
+00:18:25.679 --> 00:18:27.260 align:start position:0%
+is there's a certain way we need to
+visit<00:18:25.799><c> these</c><00:18:26.070><c> nodes</c><00:18:26.370><c> and</c><00:18:26.580><c> however</c><00:18:26.940><c> we</c>
+
+00:18:27.260 --> 00:18:27.270 align:start position:0%
+visit these nodes and however we
+ 
+
+00:18:27.270 --> 00:18:28.789 align:start position:0%
+visit these nodes and however we
+structure<00:18:27.720><c> our</c><00:18:27.870><c> recursion</c><00:18:28.260><c> how</c><00:18:28.530><c> every</c>
+
+00:18:28.789 --> 00:18:28.799 align:start position:0%
+structure our recursion how every
+ 
+
+00:18:28.799 --> 00:18:31.220 align:start position:0%
+structure our recursion how every
+structure<00:18:29.250><c> our</c><00:18:29.520><c> are</c><00:18:29.940><c> stacked</c><00:18:30.450><c> what</c><00:18:30.780><c> items</c><00:18:31.140><c> we</c>
+
+00:18:31.220 --> 00:18:31.230 align:start position:0%
+structure our are stacked what items we
+ 
+
+00:18:31.230 --> 00:18:33.200 align:start position:0%
+structure our are stacked what items we
+push<00:18:31.440><c> and</c><00:18:31.650><c> in</c><00:18:32.010><c> what</c><00:18:32.190><c> order</c><00:18:32.370><c> is</c><00:18:32.700><c> going</c><00:18:33.090><c> to</c>
+
+00:18:33.200 --> 00:18:33.210 align:start position:0%
+push and in what order is going to
+ 
+
+00:18:33.210 --> 00:18:35.090 align:start position:0%
+push and in what order is going to
+change<00:18:33.720><c> how</c><00:18:33.990><c> we</c><00:18:34.020><c> visit</c><00:18:34.470><c> these</c><00:18:34.590><c> nodes</c>
+
+00:18:35.090 --> 00:18:35.100 align:start position:0%
+change how we visit these nodes
+ 
+
+00:18:35.100 --> 00:18:37.310 align:start position:0%
+change how we visit these nodes
+it's<00:18:35.340><c> not</c><00:18:35.669><c> that</c><00:18:35.880><c> scary</c><00:18:36.150><c> to</c><00:18:36.600><c> deal</c><00:18:36.809><c> with</c><00:18:37.020><c> binary</c>
+
+00:18:37.310 --> 00:18:37.320 align:start position:0%
+it's not that scary to deal with binary
+ 
+
+00:18:37.320 --> 00:18:39.200 align:start position:0%
+it's not that scary to deal with binary
+structures<00:18:38.070><c> binary</c><00:18:38.490><c> tree</c><00:18:38.730><c> structures</c>
+
+00:18:39.200 --> 00:18:39.210 align:start position:0%
+structures binary tree structures
+ 
+
+00:18:39.210 --> 00:18:41.419 align:start position:0%
+structures binary tree structures
+because<00:18:39.870><c> as</c><00:18:40.110><c> long</c><00:18:40.710><c> as</c><00:18:40.770><c> we</c><00:18:40.950><c> know</c><00:18:41.280><c> our</c>
+
+00:18:41.419 --> 00:18:41.429 align:start position:0%
+because as long as we know our
+ 
+
+00:18:41.429 --> 00:18:43.430 align:start position:0%
+because as long as we know our
+fundamentals<00:18:42.120><c> as</c><00:18:42.270><c> long</c><00:18:42.659><c> as</c><00:18:42.809><c> we</c><00:18:42.929><c> know</c><00:18:43.200><c> how</c><00:18:43.230><c> to</c>
+
+00:18:43.430 --> 00:18:43.440 align:start position:0%
+fundamentals as long as we know how to
+ 
+
+00:18:43.440 --> 00:18:46.039 align:start position:0%
+fundamentals as long as we know how to
+visit<00:18:43.830><c> nodes</c><00:18:44.130><c> we</c><00:18:44.700><c> can</c><00:18:44.730><c> be</c><00:18:44.940><c> very</c><00:18:45.150><c> flexible</c><00:18:45.539><c> in</c>
+
+00:18:46.039 --> 00:18:46.049 align:start position:0%
+visit nodes we can be very flexible in
+ 
+
+00:18:46.049 --> 00:18:47.360 align:start position:0%
+visit nodes we can be very flexible in
+how<00:18:46.080><c> we</c><00:18:46.260><c> deal</c><00:18:46.500><c> with</c><00:18:46.530><c> these</c><00:18:46.770><c> structures</c><00:18:47.039><c> I</c>
+
+00:18:47.360 --> 00:18:47.370 align:start position:0%
+how we deal with these structures I
+ 
+
+00:18:47.370 --> 00:18:49.549 align:start position:0%
+how we deal with these structures I
+haven't<00:18:47.789><c> even</c><00:18:47.909><c> gotten</c><00:18:48.210><c> into</c><00:18:48.559><c> breadth-first</c>
+
+00:18:49.549 --> 00:18:49.559 align:start position:0%
+haven't even gotten into breadth-first
+ 
+
+00:18:49.559 --> 00:18:51.890 align:start position:0%
+haven't even gotten into breadth-first
+traversal<00:18:49.860><c> we</c><00:18:50.400><c> can</c><00:18:50.549><c> do</c><00:18:50.640><c> a</c><00:18:50.669><c> zigzag</c><00:18:51.030><c> traversal</c>
+
+00:18:51.890 --> 00:18:51.900 align:start position:0%
+traversal we can do a zigzag traversal
+ 
+
+00:18:51.900 --> 00:18:54.230 align:start position:0%
+traversal we can do a zigzag traversal
+we<00:18:52.350><c> would</c><00:18:52.500><c> use</c><00:18:52.679><c> a</c><00:18:52.860><c> queue</c><00:18:53.190><c> for</c><00:18:53.340><c> that</c><00:18:53.490><c> but</c><00:18:54.090><c> that's</c>
+
+00:18:54.230 --> 00:18:54.240 align:start position:0%
+we would use a queue for that but that's
+ 
+
+00:18:54.240 --> 00:18:56.060 align:start position:0%
+we would use a queue for that but that's
+for<00:18:54.450><c> another</c><00:18:54.480><c> video</c><00:18:54.870><c> but</c><00:18:55.559><c> I</c><00:18:55.679><c> just</c><00:18:55.710><c> want</c><00:18:56.039><c> to</c>
+
+00:18:56.060 --> 00:18:56.070 align:start position:0%
+for another video but I just want to
+ 
+
+00:18:56.070 --> 00:18:57.440 align:start position:0%
+for another video but I just want to
+introduce<00:18:56.190><c> this</c><00:18:56.549><c> concept</c><00:18:56.730><c> you're</c><00:18:57.210><c> probably</c>
+
+00:18:57.440 --> 00:18:57.450 align:start position:0%
+introduce this concept you're probably
+ 
+
+00:18:57.450 --> 00:18:59.180 align:start position:0%
+introduce this concept you're probably
+already<00:18:57.659><c> familiar</c><00:18:57.870><c> with</c><00:18:58.169><c> this</c><00:18:58.470><c> if</c><00:18:58.799><c> we</c><00:18:58.860><c> are</c>
+
+00:18:59.180 --> 00:18:59.190 align:start position:0%
+already familiar with this if we are
+ 
+
+00:18:59.190 --> 00:19:00.919 align:start position:0%
+already familiar with this if we are
+thinking<00:18:59.340><c> about</c><00:18:59.580><c> complexities</c><00:19:00.360><c> if</c><00:19:00.630><c> we</c><00:19:00.809><c> think</c>
+
+00:19:00.919 --> 00:19:00.929 align:start position:0%
+thinking about complexities if we think
+ 
+
+00:19:00.929 --> 00:19:02.360 align:start position:0%
+thinking about complexities if we think
+about<00:19:01.080><c> any</c><00:19:01.350><c> of</c><00:19:01.500><c> these</c><00:19:01.590><c> traversals</c><00:19:02.190><c> where</c>
+
+00:19:02.360 --> 00:19:02.370 align:start position:0%
+about any of these traversals where
+ 
+
+00:19:02.370 --> 00:19:04.700 align:start position:0%
+about any of these traversals where
+we're<00:19:02.520><c> touching</c><00:19:02.669><c> all</c><00:19:02.970><c> of</c><00:19:03.179><c> the</c><00:19:03.270><c> nodes</c><00:19:03.480><c> if</c><00:19:03.750><c> n</c><00:19:04.200><c> is</c>
+
+00:19:04.700 --> 00:19:04.710 align:start position:0%
+we're touching all of the nodes if n is
+ 
+
+00:19:04.710 --> 00:19:06.860 align:start position:0%
+we're touching all of the nodes if n is
+the<00:19:04.890><c> number</c><00:19:05.039><c> of</c><00:19:05.190><c> nodes</c><00:19:05.460><c> then</c><00:19:06.059><c> the</c><00:19:06.390><c> upper</c><00:19:06.659><c> bound</c>
+
+00:19:06.860 --> 00:19:06.870 align:start position:0%
+the number of nodes then the upper bound
+ 
+
+00:19:06.870 --> 00:19:09.049 align:start position:0%
+the number of nodes then the upper bound
+we<00:19:07.140><c> can</c><00:19:07.320><c> set</c><00:19:07.650><c> on</c><00:19:07.830><c> the</c><00:19:07.980><c> time</c><00:19:08.250><c> we're</c><00:19:08.490><c> taking</c><00:19:08.880><c> is</c>
+
+00:19:09.049 --> 00:19:09.059 align:start position:0%
+we can set on the time we're taking is
+ 
+
+00:19:09.059 --> 00:19:11.180 align:start position:0%
+we can set on the time we're taking is
+going<00:19:09.240><c> to</c><00:19:09.780><c> be</c><00:19:09.929><c> linear</c><00:19:10.230><c> time</c><00:19:10.679><c> we're</c><00:19:10.950><c> going</c><00:19:11.070><c> to</c>
+
+00:19:11.180 --> 00:19:11.190 align:start position:0%
+going to be linear time we're going to
+ 
+
+00:19:11.190 --> 00:19:13.850 align:start position:0%
+going to be linear time we're going to
+scale<00:19:11.549><c> in</c><00:19:11.850><c> a</c><00:19:11.970><c> linear</c><00:19:12.270><c> fashion</c><00:19:12.659><c> as</c><00:19:13.110><c> our</c><00:19:13.650><c> tree</c>
+
+00:19:13.850 --> 00:19:13.860 align:start position:0%
+scale in a linear fashion as our tree
+ 
+
+00:19:13.860 --> 00:19:15.529 align:start position:0%
+scale in a linear fashion as our tree
+gets<00:19:14.039><c> bigger</c><00:19:14.280><c> if</c><00:19:14.640><c> we're</c><00:19:14.820><c> touching</c><00:19:15.179><c> all</c><00:19:15.299><c> of</c><00:19:15.450><c> the</c>
+
+00:19:15.529 --> 00:19:15.539 align:start position:0%
+gets bigger if we're touching all of the
+ 
+
+00:19:15.539 --> 00:19:16.010 align:start position:0%
+gets bigger if we're touching all of the
+nodes
+
+00:19:16.010 --> 00:19:16.020 align:start position:0%
+nodes
+ 
+
+00:19:16.020 --> 00:19:17.450 align:start position:0%
+nodes
+anyway<00:19:16.559><c> we're</c><00:19:16.740><c> going</c><00:19:16.890><c> to</c><00:19:16.980><c> get</c><00:19:17.100><c> more</c><00:19:17.250><c> familiar</c>
+
+00:19:17.450 --> 00:19:17.460 align:start position:0%
+anyway we're going to get more familiar
+ 
+
+00:19:17.460 --> 00:19:19.580 align:start position:0%
+anyway we're going to get more familiar
+with<00:19:17.760><c> tree</c><00:19:18.120><c> complexities</c><00:19:18.780><c> and</c><00:19:18.929><c> all</c><00:19:19.140><c> that</c><00:19:19.380><c> it</c>
+
+00:19:19.580 --> 00:19:19.590 align:start position:0%
+with tree complexities and all that it
+ 
+
+00:19:19.590 --> 00:19:21.110 align:start position:0%
+with tree complexities and all that it
+gets<00:19:19.890><c> fairly</c><00:19:20.039><c> straightforward</c><00:19:20.730><c> as</c><00:19:20.850><c> you</c><00:19:20.880><c> do</c>
+
+00:19:21.110 --> 00:19:21.120 align:start position:0%
+gets fairly straightforward as you do
+ 
+
+00:19:21.120 --> 00:19:23.210 align:start position:0%
+gets fairly straightforward as you do
+more<00:19:21.299><c> problems</c><00:19:21.750><c> but</c><00:19:22.080><c> that</c><00:19:22.140><c> is</c><00:19:22.590><c> all</c><00:19:22.799><c> for</c><00:19:23.039><c> this</c>
+
+00:19:23.210 --> 00:19:23.220 align:start position:0%
+more problems but that is all for this
+ 
+
+00:19:23.220 --> 00:19:24.680 align:start position:0%
+more problems but that is all for this
+video<00:19:23.400><c> if</c><00:19:23.549><c> you</c><00:19:23.789><c> liked</c><00:19:24.000><c> this</c><00:19:24.150><c> video</c><00:19:24.330><c> hit</c><00:19:24.510><c> the</c>
+
+00:19:24.680 --> 00:19:24.690 align:start position:0%
+video if you liked this video hit the
+ 
+
+00:19:24.690 --> 00:19:26.570 align:start position:0%
+video if you liked this video hit the
+like<00:19:24.929><c> button</c><00:19:25.260><c> subscribe</c><00:19:25.860><c> to</c><00:19:26.130><c> the</c><00:19:26.250><c> channel</c>
+
+00:19:26.570 --> 00:19:26.580 align:start position:0%
+like button subscribe to the channel
+ 
+
+00:19:26.580 --> 00:19:28.850 align:start position:0%
+like button subscribe to the channel
+this<00:19:26.909><c> was</c><00:19:27.120><c> a</c><00:19:27.150><c> very</c><00:19:27.360><c> basic</c><00:19:27.600><c> fundamental</c><00:19:28.049><c> one</c><00:19:28.679><c> of</c>
+
+00:19:28.850 --> 00:19:28.860 align:start position:0%
+this was a very basic fundamental one of
+ 
+
+00:19:28.860 --> 00:19:30.560 align:start position:0%
+this was a very basic fundamental one of
+course<00:19:29.280><c> we</c><00:19:29.429><c> have</c><00:19:29.549><c> a</c><00:19:29.580><c> table</c><00:19:29.940><c> of</c><00:19:30.000><c> contents</c><00:19:30.030><c> so</c>
+
+00:19:30.560 --> 00:19:30.570 align:start position:0%
+course we have a table of contents so
+ 
+
+00:19:30.570 --> 00:19:31.909 align:start position:0%
+course we have a table of contents so
+you<00:19:30.659><c> could</c><00:19:30.809><c> skip</c><00:19:30.929><c> through</c><00:19:31.260><c> this</c><00:19:31.380><c> I</c><00:19:31.590><c> would</c><00:19:31.770><c> do</c>
+
+00:19:31.909 --> 00:19:31.919 align:start position:0%
+you could skip through this I would do
+ 
+
+00:19:31.919 --> 00:19:33.710 align:start position:0%
+you could skip through this I would do
+not<00:19:32.070><c> expect</c><00:19:32.490><c> anyone</c><00:19:32.940><c> to</c><00:19:33.090><c> watch</c><00:19:33.240><c> all</c><00:19:33.480><c> of</c><00:19:33.510><c> this</c>
+
+00:19:33.710 --> 00:19:33.720 align:start position:0%
+not expect anyone to watch all of this
+ 
+
+00:19:33.720 --> 00:19:36.919 align:start position:0%
+not expect anyone to watch all of this
+but<00:19:34.080><c> that</c><00:19:34.409><c> is</c><00:19:34.710><c> all</c><00:19:34.919><c> for</c><00:19:35.220><c> this</c><00:19:35.429><c> video</c><00:19:35.640><c> and</c><00:19:36.090><c> what</c>
+
+00:19:36.919 --> 00:19:36.929 align:start position:0%
+but that is all for this video and what
+ 
+
+00:19:36.929 --> 00:19:38.510 align:start position:0%
+but that is all for this video and what
+I'm<00:19:37.320><c> gonna</c><00:19:37.620><c> do</c>
+
+00:19:38.510 --> 00:19:38.520 align:start position:0%
+I'm gonna do
+ 
+
+00:19:38.520 --> 00:19:41.090 align:start position:0%
+I'm gonna do
+and
+
+00:19:41.090 --> 00:19:41.100 align:start position:0%
+and
+ 
+
+00:19:41.100 --> 00:20:00.739 align:start position:0%
+and
+[Music]
+

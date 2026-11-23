@@ -1,0 +1,3224 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:05.960 --> 00:00:07.230 align:start position:0%
+ 
+All<00:00:06.040><c> right,</c><00:00:06.240><c> working</c><00:00:06.440><c> with</c><00:00:06.600><c> single</c><00:00:06.840><c> variables</c>
+
+00:00:07.230 --> 00:00:07.240 align:start position:0%
+All right, working with single variables
+ 
+
+00:00:07.240 --> 00:00:08.430 align:start position:0%
+All right, working with single variables
+is<00:00:07.320><c> pretty</c><00:00:07.600><c> fun,</c><00:00:07.800><c> but</c><00:00:07.960><c> what</c><00:00:08.080><c> if</c><00:00:08.160><c> we</c><00:00:08.240><c> want</c><00:00:08.360><c> to</c>
+
+00:00:08.430 --> 00:00:08.440 align:start position:0%
+is pretty fun, but what if we want to
+ 
+
+00:00:08.440 --> 00:00:09.790 align:start position:0%
+is pretty fun, but what if we want to
+work<00:00:08.560><c> with</c><00:00:08.640><c> a</c><00:00:08.720><c> lot</c><00:00:09.120><c> of</c><00:00:09.240><c> variables,</c><00:00:09.600><c> but</c><00:00:09.720><c> we</c>
+
+00:00:09.790 --> 00:00:09.800 align:start position:0%
+work with a lot of variables, but we
+ 
+
+00:00:09.800 --> 00:00:11.350 align:start position:0%
+work with a lot of variables, but we
+don't<00:00:10.000><c> want</c><00:00:10.120><c> to</c><00:00:10.200><c> have</c><00:00:10.400><c> a</c><00:00:10.840><c> bunch</c><00:00:11.040><c> of</c><00:00:11.120><c> different</c>
+
+00:00:11.350 --> 00:00:11.360 align:start position:0%
+don't want to have a bunch of different
+ 
+
+00:00:11.360 --> 00:00:13.190 align:start position:0%
+don't want to have a bunch of different
+names<00:00:11.720><c> flying</c><00:00:11.960><c> around</c><00:00:12.160><c> our</c><00:00:12.280><c> code?</c><00:00:12.880><c> In</c><00:00:13.040><c> this</c>
+
+00:00:13.190 --> 00:00:13.200 align:start position:0%
+names flying around our code? In this
+ 
+
+00:00:13.200 --> 00:00:15.070 align:start position:0%
+names flying around our code? In this
+case,<00:00:13.760><c> arrays</c><00:00:14.240><c> are</c><00:00:14.280><c> going</c><00:00:14.400><c> to</c><00:00:14.480><c> come</c><00:00:14.600><c> in</c><00:00:14.760><c> really</c>
+
+00:00:15.070 --> 00:00:15.080 align:start position:0%
+case, arrays are going to come in really
+ 
+
+00:00:15.080 --> 00:00:16.110 align:start position:0%
+case, arrays are going to come in really
+handy.
+
+00:00:16.110 --> 00:00:16.120 align:start position:0%
+handy.
+ 
+
+00:00:16.120 --> 00:00:17.790 align:start position:0%
+handy.
+Arrays<00:00:16.480><c> are</c><00:00:16.600><c> a</c><00:00:16.640><c> really</c><00:00:17.000><c> fundamental</c><00:00:17.560><c> data</c>
+
+00:00:17.790 --> 00:00:17.800 align:start position:0%
+Arrays are a really fundamental data
+ 
+
+00:00:17.800 --> 00:00:19.710 align:start position:0%
+Arrays are a really fundamental data
+structure<00:00:18.160><c> for</c><00:00:18.440><c> any</c><00:00:18.840><c> programming</c><00:00:19.400><c> language</c>
+
+00:00:19.710 --> 00:00:19.720 align:start position:0%
+structure for any programming language
+ 
+
+00:00:19.720 --> 00:00:21.070 align:start position:0%
+structure for any programming language
+that<00:00:19.840><c> you</c><00:00:19.920><c> will</c><00:00:20.080><c> use,</c><00:00:20.400><c> and</c><00:00:20.520><c> they're</c><00:00:20.720><c> really,</c>
+
+00:00:21.070 --> 00:00:21.080 align:start position:0%
+that you will use, and they're really,
+ 
+
+00:00:21.080 --> 00:00:22.910 align:start position:0%
+that you will use, and they're really,
+really<00:00:21.440><c> useful,</c><00:00:21.880><c> particularly</c><00:00:22.400><c> as</c><00:00:22.520><c> we'll</c><00:00:22.640><c> see</c>
+
+00:00:22.910 --> 00:00:22.920 align:start position:0%
+really useful, particularly as we'll see
+ 
+
+00:00:22.920 --> 00:00:24.630 align:start position:0%
+really useful, particularly as we'll see
+in<00:00:23.080><c> CS50.</c>
+
+00:00:24.630 --> 00:00:24.640 align:start position:0%
+in CS50.
+ 
+
+00:00:24.640 --> 00:00:27.030 align:start position:0%
+in CS50.
+We<00:00:24.760><c> use</c><00:00:25.000><c> arrays</c><00:00:25.400><c> to</c><00:00:25.520><c> hold</c><00:00:25.880><c> values</c><00:00:26.240><c> of</c><00:00:26.360><c> the</c><00:00:26.480><c> same</c>
+
+00:00:27.030 --> 00:00:27.040 align:start position:0%
+We use arrays to hold values of the same
+ 
+
+00:00:27.040 --> 00:00:29.270 align:start position:0%
+We use arrays to hold values of the same
+data<00:00:27.400><c> type</c><00:00:28.240><c> at</c><00:00:28.360><c> contiguous</c><00:00:28.960><c> memory</c>
+
+00:00:29.270 --> 00:00:29.280 align:start position:0%
+data type at contiguous memory
+ 
+
+00:00:29.280 --> 00:00:31.310 align:start position:0%
+data type at contiguous memory
+locations.<00:00:30.000><c> That</c><00:00:30.160><c> is</c><00:00:30.280><c> to</c><00:00:30.400><c> say,</c><00:00:30.960><c> it's</c><00:00:31.120><c> a</c><00:00:31.160><c> way</c>
+
+00:00:31.310 --> 00:00:31.320 align:start position:0%
+locations. That is to say, it's a way
+ 
+
+00:00:31.320 --> 00:00:33.670 align:start position:0%
+locations. That is to say, it's a way
+that<00:00:31.440><c> we</c><00:00:31.560><c> can</c><00:00:32.119><c> group</c><00:00:32.520><c> a</c><00:00:32.599><c> bunch</c><00:00:33.000><c> of</c><00:00:33.200><c> integers</c>
+
+00:00:33.670 --> 00:00:33.680 align:start position:0%
+that we can group a bunch of integers
+ 
+
+00:00:33.680 --> 00:00:34.990 align:start position:0%
+that we can group a bunch of integers
+together<00:00:34.040><c> in</c><00:00:34.160><c> memory,</c><00:00:34.520><c> or</c><00:00:34.640><c> a</c><00:00:34.680><c> bunch</c><00:00:34.920><c> of</c>
+
+00:00:34.990 --> 00:00:35.000 align:start position:0%
+together in memory, or a bunch of
+ 
+
+00:00:35.000 --> 00:00:36.790 align:start position:0%
+together in memory, or a bunch of
+characters<00:00:35.520><c> or</c><00:00:35.640><c> floats</c><00:00:36.040><c> in</c><00:00:36.160><c> memory</c><00:00:36.520><c> really</c>
+
+00:00:36.790 --> 00:00:36.800 align:start position:0%
+characters or floats in memory really
+ 
+
+00:00:36.800 --> 00:00:38.830 align:start position:0%
+characters or floats in memory really
+close<00:00:37.120><c> together,</c><00:00:37.880><c> and</c><00:00:38.120><c> work</c><00:00:38.360><c> with</c><00:00:38.560><c> them</c>
+
+00:00:38.830 --> 00:00:38.840 align:start position:0%
+close together, and work with them
+ 
+
+00:00:38.840 --> 00:00:40.790 align:start position:0%
+close together, and work with them
+without<00:00:39.120><c> having</c><00:00:39.280><c> to</c><00:00:39.360><c> give</c><00:00:39.600><c> each</c><00:00:39.880><c> one</c><00:00:40.160><c> its</c><00:00:40.360><c> own</c>
+
+00:00:40.790 --> 00:00:40.800 align:start position:0%
+without having to give each one its own
+ 
+
+00:00:40.800 --> 00:00:42.670 align:start position:0%
+without having to give each one its own
+unique<00:00:41.200><c> name,</c><00:00:41.760><c> which</c><00:00:41.920><c> can</c><00:00:42.040><c> get</c><00:00:42.200><c> cumbersome</c>
+
+00:00:42.670 --> 00:00:42.680 align:start position:0%
+unique name, which can get cumbersome
+ 
+
+00:00:42.680 --> 00:00:44.630 align:start position:0%
+unique name, which can get cumbersome
+after<00:00:42.920><c> a</c><00:00:42.960><c> little</c><00:00:43.120><c> while.</c>
+
+00:00:44.630 --> 00:00:44.640 align:start position:0%
+after a little while.
+ 
+
+00:00:44.640 --> 00:00:47.150 align:start position:0%
+after a little while.
+Now,<00:00:45.040><c> one</c><00:00:45.280><c> way</c><00:00:45.360><c> to</c><00:00:45.480><c> analogize</c><00:00:46.360><c> arrays</c><00:00:46.960><c> is</c><00:00:47.080><c> to</c>
+
+00:00:47.150 --> 00:00:47.160 align:start position:0%
+Now, one way to analogize arrays is to
+ 
+
+00:00:47.160 --> 00:00:48.670 align:start position:0%
+Now, one way to analogize arrays is to
+think<00:00:47.320><c> about</c><00:00:47.480><c> your</c><00:00:47.640><c> local</c><00:00:47.960><c> post</c><00:00:48.240><c> office</c><00:00:48.520><c> for</c><00:00:48.640><c> a</c>
+
+00:00:48.670 --> 00:00:48.680 align:start position:0%
+think about your local post office for a
+ 
+
+00:00:48.680 --> 00:00:50.550 align:start position:0%
+think about your local post office for a
+second.<00:00:49.080><c> So,</c><00:00:49.440><c> step</c><00:00:49.680><c> away</c><00:00:49.920><c> from</c><00:00:50.080><c> programming</c>
+
+00:00:50.550 --> 00:00:50.560 align:start position:0%
+second. So, step away from programming
+ 
+
+00:00:50.560 --> 00:00:52.430 align:start position:0%
+second. So, step away from programming
+and<00:00:50.680><c> just</c><00:00:51.440><c> close</c><00:00:51.640><c> your</c><00:00:51.760><c> eyes</c><00:00:51.920><c> and</c><00:00:52.000><c> visualize</c>
+
+00:00:52.430 --> 00:00:52.440 align:start position:0%
+and just close your eyes and visualize
+ 
+
+00:00:52.440 --> 00:00:54.230 align:start position:0%
+and just close your eyes and visualize
+in<00:00:52.520><c> your</c><00:00:52.640><c> mind</c><00:00:53.240><c> your</c><00:00:53.400><c> local</c><00:00:53.640><c> post</c><00:00:53.920><c> office.</c>
+
+00:00:54.230 --> 00:00:54.240 align:start position:0%
+in your mind your local post office.
+ 
+
+00:00:54.240 --> 00:00:56.590 align:start position:0%
+in your mind your local post office.
+Usually,<00:00:55.080><c> in</c><00:00:55.200><c> most</c><00:00:55.440><c> post</c><00:00:55.680><c> offices,</c><00:00:56.400><c> there's</c><00:00:56.560><c> a</c>
+
+00:00:56.590 --> 00:00:56.600 align:start position:0%
+Usually, in most post offices, there's a
+ 
+
+00:00:56.600 --> 00:00:58.590 align:start position:0%
+Usually, in most post offices, there's a
+large<00:00:57.000><c> bank</c><00:00:57.240><c> of</c><00:00:57.360><c> post</c><00:00:57.720><c> office</c><00:00:57.960><c> boxes</c><00:00:58.360><c> on</c><00:00:58.520><c> the</c>
+
+00:00:58.590 --> 00:00:58.600 align:start position:0%
+large bank of post office boxes on the
+ 
+
+00:00:58.600 --> 00:01:00.630 align:start position:0%
+large bank of post office boxes on the
+wall.
+
+00:01:00.630 --> 00:01:00.640 align:start position:0%
+wall.
+ 
+
+00:01:00.640 --> 00:01:02.950 align:start position:0%
+wall.
+An<00:01:00.760><c> array</c><00:01:01.200><c> is</c><00:01:01.360><c> a</c><00:01:01.440><c> giant</c><00:01:02.000><c> block</c><00:01:02.320><c> of</c><00:01:02.440><c> contiguous</c>
+
+00:01:02.950 --> 00:01:02.960 align:start position:0%
+An array is a giant block of contiguous
+ 
+
+00:01:02.960 --> 00:01:05.350 align:start position:0%
+An array is a giant block of contiguous
+memory,<00:01:03.600><c> the</c><00:01:03.720><c> same</c><00:01:04.080><c> way</c><00:01:04.239><c> that</c><00:01:04.440><c> a</c><00:01:04.480><c> mail</c><00:01:04.879><c> bank</c><00:01:05.239><c> in</c>
+
+00:01:05.350 --> 00:01:05.360 align:start position:0%
+memory, the same way that a mail bank in
+ 
+
+00:01:05.360 --> 00:01:07.630 align:start position:0%
+memory, the same way that a mail bank in
+your<00:01:05.480><c> post</c><00:01:05.800><c> office</c><00:01:06.200><c> is</c><00:01:06.360><c> a</c><00:01:06.440><c> large</c><00:01:06.960><c> space</c><00:01:07.400><c> on</c><00:01:07.520><c> the</c>
+
+00:01:07.630 --> 00:01:07.640 align:start position:0%
+your post office is a large space on the
+ 
+
+00:01:07.640 --> 00:01:11.350 align:start position:0%
+your post office is a large space on the
+wall<00:01:08.360><c> of</c><00:01:08.560><c> the</c><00:01:08.680><c> post</c><00:01:08.960><c> office.</c>
+
+00:01:11.350 --> 00:01:11.360 align:start position:0%
+wall of the post office.
+ 
+
+00:01:11.360 --> 00:01:13.670 align:start position:0%
+wall of the post office.
+Arrays<00:01:11.840><c> have</c><00:01:11.960><c> been</c><00:01:12.120><c> partitioned</c><00:01:12.760><c> into</c><00:01:13.000><c> small,</c>
+
+00:01:13.670 --> 00:01:13.680 align:start position:0%
+Arrays have been partitioned into small,
+ 
+
+00:01:13.680 --> 00:01:16.030 align:start position:0%
+Arrays have been partitioned into small,
+identically-sized<00:01:14.720><c> blocks</c><00:01:15.080><c> of</c><00:01:15.200><c> space,</c><00:01:15.840><c> each</c>
+
+00:01:16.030 --> 00:01:16.040 align:start position:0%
+identically-sized blocks of space, each
+ 
+
+00:01:16.040 --> 00:01:18.270 align:start position:0%
+identically-sized blocks of space, each
+of<00:01:16.160><c> which</c><00:01:16.320><c> is</c><00:01:16.440><c> called</c><00:01:16.880><c> an</c><00:01:17.080><c> element.</c>
+
+00:01:18.270 --> 00:01:18.280 align:start position:0%
+of which is called an element.
+ 
+
+00:01:18.280 --> 00:01:19.710 align:start position:0%
+of which is called an element.
+In<00:01:18.360><c> the</c><00:01:18.440><c> same</c><00:01:18.720><c> way</c><00:01:18.920><c> that</c><00:01:19.080><c> the</c><00:01:19.200><c> wall</c><00:01:19.560><c> at</c><00:01:19.640><c> the</c>
+
+00:01:19.710 --> 00:01:19.720 align:start position:0%
+In the same way that the wall at the
+ 
+
+00:01:19.720 --> 00:01:21.470 align:start position:0%
+In the same way that the wall at the
+post<00:01:20.040><c> office</c><00:01:20.360><c> has</c><00:01:20.440><c> been</c><00:01:20.600><c> partitioned</c><00:01:21.240><c> into</c>
+
+00:01:21.470 --> 00:01:21.480 align:start position:0%
+post office has been partitioned into
+ 
+
+00:01:21.480 --> 00:01:23.390 align:start position:0%
+post office has been partitioned into
+small,<00:01:22.240><c> identically-sized</c><00:01:23.000><c> blocks</c><00:01:23.320><c> of</c>
+
+00:01:23.390 --> 00:01:23.400 align:start position:0%
+small, identically-sized blocks of
+ 
+
+00:01:23.400 --> 00:01:27.670 align:start position:0%
+small, identically-sized blocks of
+space,<00:01:24.000><c> which</c><00:01:24.200><c> we</c><00:01:24.320><c> call</c><00:01:24.880><c> a</c><00:01:24.960><c> PO</c><00:01:25.200><c> box.</c>
+
+00:01:27.670 --> 00:01:27.680 align:start position:0%
+space, which we call a PO box.
+ 
+
+00:01:27.680 --> 00:01:29.870 align:start position:0%
+space, which we call a PO box.
+Each<00:01:27.960><c> element</c><00:01:28.360><c> of</c><00:01:28.480><c> the</c><00:01:28.600><c> array</c><00:01:29.280><c> can</c><00:01:29.440><c> store</c><00:01:29.800><c> a</c>
+
+00:01:29.870 --> 00:01:29.880 align:start position:0%
+Each element of the array can store a
+ 
+
+00:01:29.880 --> 00:01:32.550 align:start position:0%
+Each element of the array can store a
+certain<00:01:30.280><c> amount</c><00:01:30.600><c> of</c><00:01:30.800><c> data,</c><00:01:31.800><c> just</c><00:01:32.080><c> as</c><00:01:32.320><c> each</c>
+
+00:01:32.550 --> 00:01:32.560 align:start position:0%
+certain amount of data, just as each
+ 
+
+00:01:32.560 --> 00:01:34.830 align:start position:0%
+certain amount of data, just as each
+post<00:01:32.920><c> office</c><00:01:33.160><c> box</c><00:01:33.760><c> is</c><00:01:33.920><c> able</c><00:01:34.160><c> to</c><00:01:34.280><c> hold</c><00:01:34.760><c> a</c>
+
+00:01:34.830 --> 00:01:34.840 align:start position:0%
+post office box is able to hold a
+ 
+
+00:01:34.840 --> 00:01:37.670 align:start position:0%
+post office box is able to hold a
+certain<00:01:35.200><c> amount</c><00:01:35.600><c> of</c><00:01:35.720><c> mail.</c>
+
+00:01:37.670 --> 00:01:37.680 align:start position:0%
+certain amount of mail.
+ 
+
+00:01:37.680 --> 00:01:39.110 align:start position:0%
+certain amount of mail.
+What<00:01:37.920><c> can</c><00:01:38.040><c> be</c><00:01:38.160><c> stored</c><00:01:38.520><c> in</c><00:01:38.640><c> each</c><00:01:38.800><c> element</c><00:01:39.080><c> of</c>
+
+00:01:39.110 --> 00:01:39.120 align:start position:0%
+What can be stored in each element of
+ 
+
+00:01:39.120 --> 00:01:41.630 align:start position:0%
+What can be stored in each element of
+the<00:01:39.240><c> array</c><00:01:40.040><c> is</c><00:01:40.200><c> variables</c><00:01:40.640><c> of</c><00:01:40.720><c> the</c><00:01:40.840><c> same</c><00:01:41.280><c> data</c>
+
+00:01:41.630 --> 00:01:41.640 align:start position:0%
+the array is variables of the same data
+ 
+
+00:01:41.640 --> 00:01:44.190 align:start position:0%
+the array is variables of the same data
+type,<00:01:42.160><c> such</c><00:01:42.360><c> as</c><00:01:42.560><c> int</c><00:01:42.960><c> or</c><00:01:43.120><c> char.</c><00:01:43.840><c> Just</c><00:01:44.000><c> like</c><00:01:44.120><c> in</c>
+
+00:01:44.190 --> 00:01:44.200 align:start position:0%
+type, such as int or char. Just like in
+ 
+
+00:01:44.200 --> 00:01:46.390 align:start position:0%
+type, such as int or char. Just like in
+your<00:01:44.320><c> post</c><00:01:44.640><c> office</c><00:01:44.880><c> box,</c><00:01:45.400><c> you</c><00:01:45.480><c> can</c><00:01:45.680><c> only</c><00:01:45.960><c> fit</c>
+
+00:01:46.390 --> 00:01:46.400 align:start position:0%
+your post office box, you can only fit
+ 
+
+00:01:46.400 --> 00:01:47.750 align:start position:0%
+your post office box, you can only fit
+things<00:01:46.640><c> of</c><00:01:46.760><c> a</c><00:01:46.800><c> similar</c><00:01:47.160><c> type,</c><00:01:47.400><c> such</c><00:01:47.600><c> as</c>
+
+00:01:47.750 --> 00:01:47.760 align:start position:0%
+things of a similar type, such as
+ 
+
+00:01:47.760 --> 00:01:50.550 align:start position:0%
+things of a similar type, such as
+letters<00:01:48.480><c> or</c><00:01:48.640><c> small</c><00:01:48.880><c> packages.</c>
+
+00:01:50.550 --> 00:01:50.560 align:start position:0%
+letters or small packages.
+ 
+
+00:01:50.560 --> 00:01:52.470 align:start position:0%
+letters or small packages.
+Lastly,<00:01:50.960><c> we</c><00:01:51.080><c> can</c><00:01:51.280><c> access</c><00:01:51.760><c> each</c><00:01:52.000><c> element</c><00:01:52.360><c> of</c>
+
+00:01:52.470 --> 00:01:52.480 align:start position:0%
+Lastly, we can access each element of
+ 
+
+00:01:52.480 --> 00:01:55.310 align:start position:0%
+Lastly, we can access each element of
+the<00:01:52.600><c> array</c><00:01:53.160><c> directly</c><00:01:53.720><c> by</c><00:01:53.960><c> index</c><00:01:54.400><c> number,</c><00:01:55.160><c> just</c>
+
+00:01:55.310 --> 00:01:55.320 align:start position:0%
+the array directly by index number, just
+ 
+
+00:01:55.320 --> 00:01:57.550 align:start position:0%
+the array directly by index number, just
+as<00:01:55.400><c> we</c><00:01:55.480><c> can</c><00:01:55.680><c> access</c><00:01:56.080><c> our</c><00:01:56.240><c> post</c><00:01:56.560><c> office</c><00:01:56.800><c> box</c><00:01:57.400><c> by</c>
+
+00:01:57.550 --> 00:01:57.560 align:start position:0%
+as we can access our post office box by
+ 
+
+00:01:57.560 --> 00:01:59.910 align:start position:0%
+as we can access our post office box by
+knowing<00:01:57.920><c> its</c><00:01:58.360><c> mailbox</c><00:01:58.840><c> number.</c>
+
+00:01:59.910 --> 00:01:59.920 align:start position:0%
+knowing its mailbox number.
+ 
+
+00:01:59.920 --> 00:02:02.190 align:start position:0%
+knowing its mailbox number.
+Hopefully,<00:02:00.160><c> that</c><00:02:00.280><c> analogy</c><00:02:00.720><c> helps</c><00:02:00.960><c> to</c>
+
+00:02:02.190 --> 00:02:02.200 align:start position:0%
+Hopefully, that analogy helps to
+ 
+
+00:02:02.200 --> 00:02:03.590 align:start position:0%
+Hopefully, that analogy helps to
+helps<00:02:02.440><c> you</c><00:02:02.520><c> get</c><00:02:02.640><c> your</c><00:02:02.720><c> head</c><00:02:02.880><c> around</c><00:02:03.160><c> the</c><00:02:03.240><c> idea</c>
+
+00:02:03.590 --> 00:02:03.600 align:start position:0%
+helps you get your head around the idea
+ 
+
+00:02:03.600 --> 00:02:05.430 align:start position:0%
+helps you get your head around the idea
+of<00:02:03.720><c> arrays</c><00:02:04.480><c> by</c><00:02:04.600><c> analogizing</c><00:02:05.120><c> to</c><00:02:05.200><c> something</c>
+
+00:02:05.430 --> 00:02:05.440 align:start position:0%
+of arrays by analogizing to something
+ 
+
+00:02:05.440 --> 00:02:06.630 align:start position:0%
+of arrays by analogizing to something
+else<00:02:05.640><c> that</c><00:02:05.760><c> you</c><00:02:06.040><c> are</c><00:02:06.160><c> probably</c><00:02:06.440><c> already</c>
+
+00:02:06.630 --> 00:02:06.640 align:start position:0%
+else that you are probably already
+ 
+
+00:02:06.640 --> 00:02:08.510 align:start position:0%
+else that you are probably already
+familiar<00:02:06.960><c> with.</c>
+
+00:02:08.510 --> 00:02:08.520 align:start position:0%
+familiar with.
+ 
+
+00:02:08.520 --> 00:02:10.350 align:start position:0%
+familiar with.
+In<00:02:08.720><c> C,</c><00:02:09.320><c> the</c><00:02:09.479><c> elements</c><00:02:09.800><c> of</c><00:02:09.880><c> an</c><00:02:09.960><c> array</c><00:02:10.200><c> are</c>
+
+00:02:10.350 --> 00:02:10.360 align:start position:0%
+In C, the elements of an array are
+ 
+
+00:02:10.360 --> 00:02:13.110 align:start position:0%
+In C, the elements of an array are
+indexed<00:02:10.920><c> starting</c><00:02:11.320><c> from</c><00:02:11.880><c> zero,</c><00:02:12.560><c> not</c><00:02:12.880><c> from</c>
+
+00:02:13.110 --> 00:02:13.120 align:start position:0%
+indexed starting from zero, not from
+ 
+
+00:02:13.120 --> 00:02:14.630 align:start position:0%
+indexed starting from zero, not from
+one,<00:02:13.400><c> and</c><00:02:13.520><c> this</c><00:02:13.640><c> is</c><00:02:13.800><c> really</c><00:02:14.040><c> important.</c><00:02:14.520><c> And</c>
+
+00:02:14.630 --> 00:02:14.640 align:start position:0%
+one, and this is really important. And
+ 
+
+00:02:14.640 --> 00:02:16.790 align:start position:0%
+one, and this is really important. And
+in<00:02:14.680><c> fact,</c><00:02:14.960><c> this</c><00:02:15.120><c> is</c><00:02:15.280><c> why</c><00:02:15.520><c> we</c><00:02:15.680><c> in</c><00:02:15.800><c> CS50,</c><00:02:16.480><c> and</c><00:02:16.640><c> why</c>
+
+00:02:16.790 --> 00:02:16.800 align:start position:0%
+in fact, this is why we in CS50, and why
+ 
+
+00:02:16.800 --> 00:02:18.870 align:start position:0%
+in fact, this is why we in CS50, and why
+computer<00:02:17.120><c> scientists</c><00:02:17.800><c> frequently</c><00:02:18.720><c> will</c>
+
+00:02:18.870 --> 00:02:18.880 align:start position:0%
+computer scientists frequently will
+ 
+
+00:02:18.880 --> 00:02:21.550 align:start position:0%
+computer scientists frequently will
+count<00:02:19.240><c> from</c><00:02:19.680><c> zero.</c><00:02:20.480><c> It's</c><00:02:20.640><c> because</c><00:02:21.000><c> of</c><00:02:21.160><c> C's</c>
+
+00:02:21.550 --> 00:02:21.560 align:start position:0%
+count from zero. It's because of C's
+ 
+
+00:02:21.560 --> 00:02:23.870 align:start position:0%
+count from zero. It's because of C's
+array<00:02:22.200><c> indexing,</c><00:02:22.840><c> which</c><00:02:23.080><c> always</c><00:02:23.440><c> starts</c><00:02:23.760><c> at</c>
+
+00:02:23.870 --> 00:02:23.880 align:start position:0%
+array indexing, which always starts at
+ 
+
+00:02:23.880 --> 00:02:26.390 align:start position:0%
+array indexing, which always starts at
+zero.<00:02:24.800><c> So,</c><00:02:24.880><c> if</c><00:02:24.960><c> an</c><00:02:25.040><c> array</c><00:02:25.320><c> consists</c><00:02:25.840><c> of</c><00:02:26.120><c> n</c>
+
+00:02:26.390 --> 00:02:26.400 align:start position:0%
+zero. So, if an array consists of n
+ 
+
+00:02:26.400 --> 00:02:28.510 align:start position:0%
+zero. So, if an array consists of n
+elements,<00:02:27.400><c> the</c><00:02:27.520><c> first</c><00:02:27.920><c> element</c><00:02:28.240><c> of</c><00:02:28.320><c> that</c>
+
+00:02:28.510 --> 00:02:28.520 align:start position:0%
+elements, the first element of that
+ 
+
+00:02:28.520 --> 00:02:31.590 align:start position:0%
+elements, the first element of that
+array<00:02:28.880><c> is</c><00:02:29.000><c> located</c><00:02:29.440><c> at</c><00:02:29.840><c> index</c><00:02:30.240><c> zero,</c>
+
+00:02:31.590 --> 00:02:31.600 align:start position:0%
+array is located at index zero,
+ 
+
+00:02:31.600 --> 00:02:33.230 align:start position:0%
+array is located at index zero,
+and<00:02:31.760><c> the</c><00:02:31.880><c> last</c><00:02:32.280><c> element</c><00:02:32.600><c> of</c><00:02:32.680><c> the</c><00:02:32.800><c> array</c><00:02:33.080><c> is</c>
+
+00:02:33.230 --> 00:02:33.240 align:start position:0%
+and the last element of the array is
+ 
+
+00:02:33.240 --> 00:02:36.710 align:start position:0%
+and the last element of the array is
+located<00:02:33.720><c> at</c><00:02:33.840><c> index</c><00:02:34.520><c> n</c><00:02:34.920><c> minus</c><00:02:35.440><c> one.</c>
+
+00:02:36.710 --> 00:02:36.720 align:start position:0%
+located at index n minus one.
+ 
+
+00:02:36.720 --> 00:02:38.230 align:start position:0%
+located at index n minus one.
+Again,<00:02:36.960><c> if</c><00:02:37.040><c> there's</c><00:02:37.320><c> n</c><00:02:37.560><c> elements</c><00:02:38.000><c> in</c><00:02:38.080><c> our</c>
+
+00:02:38.230 --> 00:02:38.240 align:start position:0%
+Again, if there's n elements in our
+ 
+
+00:02:38.240 --> 00:02:43.270 align:start position:0%
+Again, if there's n elements in our
+array,<00:02:39.280><c> the</c><00:02:39.440><c> last</c><00:02:40.080><c> index</c><00:02:41.200><c> is</c><00:02:41.480><c> n</c><00:02:41.800><c> minus</c><00:02:42.240><c> one.</c>
+
+00:02:43.270 --> 00:02:43.280 align:start position:0%
+array, the last index is n minus one.
+ 
+
+00:02:43.280 --> 00:02:44.790 align:start position:0%
+array, the last index is n minus one.
+So,<00:02:43.360><c> if</c><00:02:43.440><c> our</c><00:02:43.560><c> array</c><00:02:43.720><c> has</c><00:02:43.920><c> 50</c><00:02:44.280><c> elements,</c><00:02:44.680><c> the</c>
+
+00:02:44.790 --> 00:02:44.800 align:start position:0%
+So, if our array has 50 elements, the
+ 
+
+00:02:44.800 --> 00:02:46.910 align:start position:0%
+So, if our array has 50 elements, the
+first<00:02:45.080><c> element</c><00:02:45.360><c> is</c><00:02:45.440><c> located</c><00:02:45.800><c> at</c><00:02:45.840><c> index</c><00:02:46.160><c> zero,</c>
+
+00:02:46.910 --> 00:02:46.920 align:start position:0%
+first element is located at index zero,
+ 
+
+00:02:46.920 --> 00:02:49.110 align:start position:0%
+first element is located at index zero,
+and<00:02:47.040><c> the</c><00:02:47.120><c> last</c><00:02:47.400><c> element</c><00:02:47.720><c> is</c><00:02:47.800><c> located</c><00:02:48.240><c> at</c><00:02:48.320><c> index</c>
+
+00:02:49.110 --> 00:02:49.120 align:start position:0%
+and the last element is located at index
+ 
+
+00:02:49.120 --> 00:02:51.150 align:start position:0%
+and the last element is located at index
+49.
+
+00:02:51.150 --> 00:02:51.160 align:start position:0%
+49.
+ 
+
+00:02:51.160 --> 00:02:52.910 align:start position:0%
+49.
+Unfortunately,<00:02:51.960><c> or</c><00:02:52.080><c> fortunately,</c><00:02:52.560><c> depending</c>
+
+00:02:52.910 --> 00:02:52.920 align:start position:0%
+Unfortunately, or fortunately, depending
+ 
+
+00:02:52.920 --> 00:02:55.630 align:start position:0%
+Unfortunately, or fortunately, depending
+on<00:02:53.040><c> your</c><00:02:53.160><c> perspective,</c><00:02:54.080><c> C</c><00:02:54.440><c> is</c><00:02:54.640><c> very</c><00:02:55.040><c> lenient</c>
+
+00:02:55.630 --> 00:02:55.640 align:start position:0%
+on your perspective, C is very lenient
+ 
+
+00:02:55.640 --> 00:02:57.950 align:start position:0%
+on your perspective, C is very lenient
+here.<00:02:56.240><c> It</c><00:02:56.360><c> will</c><00:02:56.480><c> not</c><00:02:56.720><c> prevent</c><00:02:57.160><c> you</c><00:02:57.280><c> from</c><00:02:57.520><c> going</c>
+
+00:02:57.950 --> 00:02:57.960 align:start position:0%
+here. It will not prevent you from going
+ 
+
+00:02:57.960 --> 00:02:59.990 align:start position:0%
+here. It will not prevent you from going
+out<00:02:58.120><c> of</c><00:02:58.280><c> bounds</c><00:02:58.720><c> of</c><00:02:58.800><c> your</c><00:02:58.960><c> array.</c><00:02:59.600><c> You</c><00:02:59.720><c> could</c>
+
+00:02:59.990 --> 00:03:00.000 align:start position:0%
+out of bounds of your array. You could
+ 
+
+00:03:00.000 --> 00:03:02.830 align:start position:0%
+out of bounds of your array. You could
+access<00:03:00.400><c> the</c><00:03:00.720><c> minus</c><00:03:01.200><c> three</c><00:03:01.960><c> element</c><00:03:02.600><c> of</c><00:03:02.680><c> your</c>
+
+00:03:02.830 --> 00:03:02.840 align:start position:0%
+access the minus three element of your
+ 
+
+00:03:02.840 --> 00:03:05.510 align:start position:0%
+access the minus three element of your
+array,<00:03:03.200><c> or</c><00:03:03.360><c> the</c><00:03:03.840><c> 59th</c><00:03:04.680><c> element</c><00:03:05.040><c> of</c><00:03:05.120><c> your</c><00:03:05.280><c> array</c>
+
+00:03:05.510 --> 00:03:05.520 align:start position:0%
+array, or the 59th element of your array
+ 
+
+00:03:05.520 --> 00:03:07.670 align:start position:0%
+array, or the 59th element of your array
+if<00:03:05.640><c> your</c><00:03:05.760><c> array</c><00:03:05.960><c> only</c><00:03:06.160><c> has</c><00:03:06.400><c> 50</c><00:03:06.720><c> elements.</c><00:03:07.520><c> It</c>
+
+00:03:07.670 --> 00:03:07.680 align:start position:0%
+if your array only has 50 elements. It
+ 
+
+00:03:07.680 --> 00:03:09.310 align:start position:0%
+if your array only has 50 elements. It
+won't<00:03:07.920><c> stop</c><00:03:08.200><c> you</c><00:03:08.320><c> from</c><00:03:08.720><c> your</c><00:03:08.840><c> program</c><00:03:09.120><c> from</c>
+
+00:03:09.310 --> 00:03:09.320 align:start position:0%
+won't stop you from your program from
+ 
+
+00:03:09.320 --> 00:03:11.510 align:start position:0%
+won't stop you from your program from
+compiling,<00:03:10.320><c> but</c><00:03:10.440><c> at</c><00:03:10.640><c> runtime,</c><00:03:11.200><c> you</c><00:03:11.280><c> might</c>
+
+00:03:11.510 --> 00:03:11.520 align:start position:0%
+compiling, but at runtime, you might
+ 
+
+00:03:11.520 --> 00:03:14.430 align:start position:0%
+compiling, but at runtime, you might
+encounter<00:03:12.040><c> a</c><00:03:12.200><c> dreaded</c><00:03:12.760><c> segmentation</c><00:03:13.760><c> fault</c>
+
+00:03:14.430 --> 00:03:14.440 align:start position:0%
+encounter a dreaded segmentation fault
+ 
+
+00:03:14.440 --> 00:03:15.950 align:start position:0%
+encounter a dreaded segmentation fault
+if<00:03:14.560><c> you</c><00:03:14.640><c> start</c><00:03:14.840><c> to</c><00:03:14.960><c> access</c><00:03:15.320><c> memory</c><00:03:15.640><c> that</c><00:03:15.760><c> is</c>
+
+00:03:15.950 --> 00:03:15.960 align:start position:0%
+if you start to access memory that is
+ 
+
+00:03:15.960 --> 00:03:18.230 align:start position:0%
+if you start to access memory that is
+outside<00:03:16.400><c> the</c><00:03:16.480><c> bounds</c><00:03:17.240><c> of</c><00:03:17.400><c> what</c><00:03:17.560><c> you</c><00:03:17.920><c> asked</c>
+
+00:03:18.230 --> 00:03:18.240 align:start position:0%
+outside the bounds of what you asked
+ 
+
+00:03:18.240 --> 00:03:19.990 align:start position:0%
+outside the bounds of what you asked
+your<00:03:18.320><c> program</c><00:03:18.880><c> to</c><00:03:19.000><c> give</c><00:03:19.200><c> you.</c><00:03:19.360><c> So,</c><00:03:19.560><c> do</c><00:03:19.840><c> be</c>
+
+00:03:19.990 --> 00:03:20.000 align:start position:0%
+your program to give you. So, do be
+ 
+
+00:03:20.000 --> 00:03:21.430 align:start position:0%
+your program to give you. So, do be
+careful.
+
+00:03:21.430 --> 00:03:21.440 align:start position:0%
+careful.
+ 
+
+00:03:21.440 --> 00:03:23.070 align:start position:0%
+careful.
+What<00:03:21.560><c> does</c><00:03:21.640><c> an</c><00:03:21.720><c> array</c><00:03:22.040><c> declaration</c><00:03:22.880><c> look</c>
+
+00:03:23.070 --> 00:03:23.080 align:start position:0%
+What does an array declaration look
+ 
+
+00:03:23.080 --> 00:03:24.550 align:start position:0%
+What does an array declaration look
+like?<00:03:23.280><c> How</c><00:03:23.360><c> do</c><00:03:23.440><c> we</c><00:03:23.600><c> code</c><00:03:24.040><c> an</c><00:03:24.120><c> array</c><00:03:24.360><c> into</c>
+
+00:03:24.550 --> 00:03:24.560 align:start position:0%
+like? How do we code an array into
+ 
+
+00:03:24.560 --> 00:03:25.950 align:start position:0%
+like? How do we code an array into
+existence<00:03:25.040><c> like</c><00:03:25.200><c> we</c><00:03:25.280><c> code</c><00:03:25.560><c> any</c><00:03:25.800><c> other</c>
+
+00:03:25.950 --> 00:03:25.960 align:start position:0%
+existence like we code any other
+ 
+
+00:03:25.960 --> 00:03:28.750 align:start position:0%
+existence like we code any other
+variable?<00:03:27.040><c> There</c><00:03:27.200><c> are</c><00:03:27.280><c> three</c><00:03:27.960><c> parts</c><00:03:28.560><c> to</c><00:03:28.680><c> an</c>
+
+00:03:28.750 --> 00:03:28.760 align:start position:0%
+variable? There are three parts to an
+ 
+
+00:03:28.760 --> 00:03:31.550 align:start position:0%
+variable? There are three parts to an
+array<00:03:28.960><c> declaration:</c><00:03:29.840><c> a</c><00:03:29.920><c> type,</c><00:03:30.640><c> a</c><00:03:30.720><c> name,</c><00:03:31.360><c> and</c><00:03:31.520><c> a</c>
+
+00:03:31.550 --> 00:03:31.560 align:start position:0%
+array declaration: a type, a name, and a
+ 
+
+00:03:31.560 --> 00:03:33.310 align:start position:0%
+array declaration: a type, a name, and a
+size.<00:03:31.960><c> This</c><00:03:32.120><c> is</c><00:03:32.200><c> very</c><00:03:32.400><c> similar</c><00:03:32.760><c> to</c><00:03:32.880><c> a</c><00:03:32.960><c> variable</c>
+
+00:03:33.310 --> 00:03:33.320 align:start position:0%
+size. This is very similar to a variable
+ 
+
+00:03:33.320 --> 00:03:35.230 align:start position:0%
+size. This is very similar to a variable
+declaration,<00:03:33.800><c> which</c><00:03:33.960><c> is</c><00:03:34.040><c> just</c><00:03:34.240><c> a</c><00:03:34.320><c> type</c><00:03:35.080><c> and</c><00:03:35.200><c> a</c>
+
+00:03:35.230 --> 00:03:35.240 align:start position:0%
+declaration, which is just a type and a
+ 
+
+00:03:35.240 --> 00:03:37.510 align:start position:0%
+declaration, which is just a type and a
+name,<00:03:36.000><c> the</c><00:03:36.120><c> size</c><00:03:36.520><c> element</c><00:03:36.880><c> being</c><00:03:37.080><c> the</c><00:03:37.160><c> special</c>
+
+00:03:37.510 --> 00:03:37.520 align:start position:0%
+name, the size element being the special
+ 
+
+00:03:37.520 --> 00:03:38.830 align:start position:0%
+name, the size element being the special
+case<00:03:37.720><c> for</c><00:03:37.840><c> an</c><00:03:37.920><c> array</c><00:03:38.160><c> because</c><00:03:38.400><c> we</c><00:03:38.480><c> are</c><00:03:38.560><c> getting</c>
+
+00:03:38.830 --> 00:03:38.840 align:start position:0%
+case for an array because we are getting
+ 
+
+00:03:38.840 --> 00:03:41.830 align:start position:0%
+case for an array because we are getting
+a<00:03:38.960><c> bunch</c><00:03:39.360><c> of</c><00:03:39.480><c> them</c><00:03:39.960><c> at</c><00:03:40.160><c> the</c><00:03:40.240><c> same</c><00:03:40.520><c> time.</c>
+
+00:03:41.830 --> 00:03:41.840 align:start position:0%
+a bunch of them at the same time.
+ 
+
+00:03:41.840 --> 00:03:43.030 align:start position:0%
+a bunch of them at the same time.
+So,<00:03:41.960><c> the</c><00:03:42.080><c> type</c><00:03:42.360><c> is</c><00:03:42.520><c> what</c><00:03:42.680><c> you</c><00:03:42.760><c> kind</c><00:03:42.960><c> of</c>
+
+00:03:43.030 --> 00:03:43.040 align:start position:0%
+So, the type is what you kind of
+ 
+
+00:03:43.040 --> 00:03:44.750 align:start position:0%
+So, the type is what you kind of
+variable<00:03:43.400><c> you</c><00:03:43.520><c> want</c><00:03:43.840><c> each</c><00:03:44.160><c> element</c><00:03:44.560><c> of</c><00:03:44.640><c> the</c>
+
+00:03:44.750 --> 00:03:44.760 align:start position:0%
+variable you want each element of the
+ 
+
+00:03:44.760 --> 00:03:46.190 align:start position:0%
+variable you want each element of the
+array<00:03:45.000><c> to</c><00:03:45.120><c> be.</c><00:03:45.640><c> Do</c><00:03:45.720><c> you</c><00:03:45.760><c> want</c><00:03:45.880><c> it</c><00:03:45.960><c> to</c><00:03:46.040><c> be</c><00:03:46.120><c> an</c>
+
+00:03:46.190 --> 00:03:46.200 align:start position:0%
+array to be. Do you want it to be an
+ 
+
+00:03:46.200 --> 00:03:47.870 align:start position:0%
+array to be. Do you want it to be an
+array<00:03:46.360><c> of</c><00:03:46.480><c> integers?</c><00:03:47.280><c> Then</c><00:03:47.400><c> your</c><00:03:47.520><c> data</c><00:03:47.720><c> type</c>
+
+00:03:47.870 --> 00:03:47.880 align:start position:0%
+array of integers? Then your data type
+ 
+
+00:03:47.880 --> 00:03:49.990 align:start position:0%
+array of integers? Then your data type
+should<00:03:48.040><c> be</c><00:03:48.840><c> int.</c><00:03:49.440><c> Do</c><00:03:49.520><c> you</c><00:03:49.560><c> want</c><00:03:49.680><c> it</c><00:03:49.760><c> to</c><00:03:49.840><c> be</c><00:03:49.920><c> an</c>
+
+00:03:49.990 --> 00:03:50.000 align:start position:0%
+should be int. Do you want it to be an
+ 
+
+00:03:50.000 --> 00:03:52.230 align:start position:0%
+should be int. Do you want it to be an
+array<00:03:50.240><c> of</c><00:03:50.480><c> doubles</c><00:03:50.920><c> or</c><00:03:51.000><c> floats?</c><00:03:51.840><c> Data</c><00:03:52.040><c> type</c>
+
+00:03:52.230 --> 00:03:52.240 align:start position:0%
+array of doubles or floats? Data type
+ 
+
+00:03:52.240 --> 00:03:54.870 align:start position:0%
+array of doubles or floats? Data type
+should<00:03:52.360><c> be</c><00:03:52.840><c> double</c><00:03:53.400><c> or</c><00:03:53.520><c> float.</c>
+
+00:03:54.870 --> 00:03:54.880 align:start position:0%
+should be double or float.
+ 
+
+00:03:54.880 --> 00:03:56.190 align:start position:0%
+should be double or float.
+The<00:03:54.960><c> name</c><00:03:55.280><c> is</c><00:03:55.360><c> what</c><00:03:55.480><c> you</c><00:03:55.560><c> want</c><00:03:55.680><c> to</c><00:03:55.760><c> call</c><00:03:56.040><c> your</c>
+
+00:03:56.190 --> 00:03:56.200 align:start position:0%
+The name is what you want to call your
+ 
+
+00:03:56.200 --> 00:03:57.630 align:start position:0%
+The name is what you want to call your
+array.<00:03:56.480><c> What</c><00:03:56.600><c> do</c><00:03:56.680><c> you</c><00:03:56.760><c> want</c><00:03:56.880><c> to</c><00:03:57.040><c> name</c><00:03:57.440><c> this</c>
+
+00:03:57.630 --> 00:03:57.640 align:start position:0%
+array. What do you want to name this
+ 
+
+00:03:57.640 --> 00:04:00.670 align:start position:0%
+array. What do you want to name this
+giant<00:03:58.160><c> bank</c><00:03:58.680><c> of</c><00:03:59.600><c> integers</c><00:04:00.120><c> or</c><00:04:00.200><c> floats</c><00:04:00.560><c> or</c>
+
+00:04:00.670 --> 00:04:00.680 align:start position:0%
+giant bank of integers or floats or
+ 
+
+00:04:00.680 --> 00:04:02.070 align:start position:0%
+giant bank of integers or floats or
+chars<00:04:01.040><c> or</c><00:04:01.120><c> doubles</c><00:04:01.440><c> or</c><00:04:01.520><c> whatever</c><00:04:01.800><c> you</c><00:04:01.880><c> have</c>
+
+00:04:02.070 --> 00:04:02.080 align:start position:0%
+chars or doubles or whatever you have
+ 
+
+00:04:02.080 --> 00:04:03.830 align:start position:0%
+chars or doubles or whatever you have
+whatever<00:04:02.320><c> have</c><00:04:02.520><c> you?</c><00:04:03.240><c> Uh</c><00:04:03.480><c> what</c><00:04:03.600><c> do</c><00:04:03.640><c> you</c><00:04:03.720><c> want</c>
+
+00:04:03.830 --> 00:04:03.840 align:start position:0%
+whatever have you? Uh what do you want
+ 
+
+00:04:03.840 --> 00:04:06.230 align:start position:0%
+whatever have you? Uh what do you want
+to<00:04:03.880><c> call</c><00:04:04.120><c> it?</c><00:04:04.840><c> Pretty</c><00:04:05.000><c> self-explanatory.</c>
+
+00:04:06.230 --> 00:04:06.240 align:start position:0%
+to call it? Pretty self-explanatory.
+ 
+
+00:04:06.240 --> 00:04:07.830 align:start position:0%
+to call it? Pretty self-explanatory.
+Lastly,<00:04:06.720><c> size,</c><00:04:07.200><c> which</c><00:04:07.320><c> goes</c><00:04:07.520><c> inside</c><00:04:07.760><c> of</c>
+
+00:04:07.830 --> 00:04:07.840 align:start position:0%
+Lastly, size, which goes inside of
+ 
+
+00:04:07.840 --> 00:04:10.670 align:start position:0%
+Lastly, size, which goes inside of
+square<00:04:08.200><c> brackets,</c><00:04:08.720><c> is</c><00:04:08.920><c> how</c><00:04:09.200><c> many</c><00:04:10.120><c> elements</c>
+
+00:04:10.670 --> 00:04:10.680 align:start position:0%
+square brackets, is how many elements
+ 
+
+00:04:10.680 --> 00:04:12.310 align:start position:0%
+square brackets, is how many elements
+you<00:04:10.760><c> would</c><00:04:10.880><c> like</c><00:04:11.080><c> your</c><00:04:11.240><c> array</c><00:04:11.480><c> to</c><00:04:11.640><c> contain.</c>
+
+00:04:12.310 --> 00:04:12.320 align:start position:0%
+you would like your array to contain.
+ 
+
+00:04:12.320 --> 00:04:14.030 align:start position:0%
+you would like your array to contain.
+How<00:04:12.480><c> many</c><00:04:12.800><c> integers</c><00:04:13.240><c> do</c><00:04:13.320><c> you</c><00:04:13.440><c> want?</c><00:04:13.680><c> How</c><00:04:13.760><c> many</c>
+
+00:04:14.030 --> 00:04:14.040 align:start position:0%
+How many integers do you want? How many
+ 
+
+00:04:14.040 --> 00:04:15.590 align:start position:0%
+How many integers do you want? How many
+floats<00:04:14.400><c> do</c><00:04:14.520><c> you</c><00:04:14.640><c> want?</c>
+
+00:04:15.590 --> 00:04:15.600 align:start position:0%
+floats do you want?
+ 
+
+00:04:15.600 --> 00:04:19.190 align:start position:0%
+floats do you want?
+So,<00:04:15.720><c> for</c><00:04:15.840><c> example,</c><00:04:16.680><c> int</c><00:04:17.200><c> student</c><00:04:17.640><c> grades</c><00:04:18.320><c> 40.</c>
+
+00:04:19.190 --> 00:04:19.200 align:start position:0%
+So, for example, int student grades 40.
+ 
+
+00:04:19.200 --> 00:04:21.069 align:start position:0%
+So, for example, int student grades 40.
+This<00:04:19.359><c> declares</c><00:04:19.760><c> an</c><00:04:19.840><c> array</c><00:04:20.160><c> called</c><00:04:20.600><c> student</c>
+
+00:04:21.069 --> 00:04:21.079 align:start position:0%
+This declares an array called student
+ 
+
+00:04:21.079 --> 00:04:22.310 align:start position:0%
+This declares an array called student
+grades,
+
+00:04:22.310 --> 00:04:22.320 align:start position:0%
+grades,
+ 
+
+00:04:22.320 --> 00:04:24.750 align:start position:0%
+grades,
+which<00:04:22.480><c> consists</c><00:04:22.920><c> of</c><00:04:23.320><c> 40</c>
+
+00:04:24.750 --> 00:04:24.760 align:start position:0%
+which consists of 40
+ 
+
+00:04:24.760 --> 00:04:26.110 align:start position:0%
+which consists of 40
+integers.
+
+00:04:26.110 --> 00:04:26.120 align:start position:0%
+integers.
+ 
+
+00:04:26.120 --> 00:04:28.310 align:start position:0%
+integers.
+Pretty<00:04:26.240><c> self-explanatory,</c><00:04:26.960><c> I</c><00:04:27.000><c> hope.</c>
+
+00:04:28.310 --> 00:04:28.320 align:start position:0%
+Pretty self-explanatory, I hope.
+ 
+
+00:04:28.320 --> 00:04:30.430 align:start position:0%
+Pretty self-explanatory, I hope.
+Here's<00:04:28.480><c> another</c><00:04:28.680><c> example.</c><00:04:29.480><c> Double</c><00:04:30.120><c> menu</c>
+
+00:04:30.430 --> 00:04:30.440 align:start position:0%
+Here's another example. Double menu
+ 
+
+00:04:30.440 --> 00:04:32.350 align:start position:0%
+Here's another example. Double menu
+prices<00:04:31.120><c> eight.</c><00:04:31.680><c> This</c><00:04:31.800><c> creates</c><00:04:32.040><c> an</c><00:04:32.120><c> array</c>
+
+00:04:32.350 --> 00:04:32.360 align:start position:0%
+prices eight. This creates an array
+ 
+
+00:04:32.360 --> 00:04:35.270 align:start position:0%
+prices eight. This creates an array
+called<00:04:33.000><c> menu</c><00:04:33.320><c> prices,</c><00:04:34.040><c> which</c><00:04:34.240><c> consists</c><00:04:34.720><c> of</c>
+
+00:04:35.270 --> 00:04:35.280 align:start position:0%
+called menu prices, which consists of
+ 
+
+00:04:35.280 --> 00:04:38.110 align:start position:0%
+called menu prices, which consists of
+room<00:04:35.840><c> in</c><00:04:35.960><c> memory</c><00:04:36.320><c> for</c><00:04:36.920><c> eight</c>
+
+00:04:38.110 --> 00:04:38.120 align:start position:0%
+room in memory for eight
+ 
+
+00:04:38.120 --> 00:04:42.110 align:start position:0%
+room in memory for eight
+doubles.
+
+00:04:42.110 --> 00:04:42.120 align:start position:0%
+ 
+ 
+
+00:04:42.120 --> 00:04:43.910 align:start position:0%
+ 
+If<00:04:42.240><c> you</c><00:04:42.360><c> think</c><00:04:42.520><c> of</c><00:04:42.760><c> every</c><00:04:43.120><c> element</c><00:04:43.720><c> of</c><00:04:43.840><c> an</c>
+
+00:04:43.910 --> 00:04:43.920 align:start position:0%
+If you think of every element of an
+ 
+
+00:04:43.920 --> 00:04:46.310 align:start position:0%
+If you think of every element of an
+array<00:04:44.720><c> of</c><00:04:44.920><c> type</c><00:04:45.240><c> data</c><00:04:45.560><c> type,</c><00:04:45.800><c> so</c><00:04:45.920><c> for</c><00:04:46.000><c> example,</c>
+
+00:04:46.310 --> 00:04:46.320 align:start position:0%
+array of type data type, so for example,
+ 
+
+00:04:46.320 --> 00:04:48.510 align:start position:0%
+array of type data type, so for example,
+if<00:04:46.800><c> a</c><00:04:46.880><c> single</c><00:04:47.200><c> element</c><00:04:47.480><c> of</c><00:04:47.560><c> an</c><00:04:47.640><c> array</c><00:04:47.840><c> of</c><00:04:48.000><c> type</c>
+
+00:04:48.510 --> 00:04:48.520 align:start position:0%
+if a single element of an array of type
+ 
+
+00:04:48.520 --> 00:04:50.750 align:start position:0%
+if a single element of an array of type
+int,<00:04:49.440><c> the</c><00:04:49.480><c> same</c><00:04:49.720><c> way</c><00:04:49.880><c> you</c><00:04:49.960><c> would</c><00:04:50.080><c> think</c><00:04:50.240><c> of</c><00:04:50.440><c> any</c>
+
+00:04:50.750 --> 00:04:50.760 align:start position:0%
+int, the same way you would think of any
+ 
+
+00:04:50.760 --> 00:04:52.910 align:start position:0%
+int, the same way you would think of any
+other<00:04:51.000><c> variable</c><00:04:51.440><c> of</c><00:04:51.520><c> type</c><00:04:51.880><c> int,</c>
+
+00:04:52.910 --> 00:04:52.920 align:start position:0%
+other variable of type int,
+ 
+
+00:04:52.920 --> 00:04:54.270 align:start position:0%
+other variable of type int,
+all<00:04:53.080><c> the</c><00:04:53.160><c> familiar</c><00:04:53.600><c> operations</c><00:04:54.120><c> that</c><00:04:54.200><c> we</c>
+
+00:04:54.270 --> 00:04:54.280 align:start position:0%
+all the familiar operations that we
+ 
+
+00:04:54.280 --> 00:04:56.510 align:start position:0%
+all the familiar operations that we
+discussed<00:04:54.720><c> previously</c><00:04:55.520><c> in</c><00:04:55.640><c> the</c><00:04:55.880><c> operations</c>
+
+00:04:56.510 --> 00:04:56.520 align:start position:0%
+discussed previously in the operations
+ 
+
+00:04:56.520 --> 00:04:58.830 align:start position:0%
+discussed previously in the operations
+video<00:04:57.280><c> will</c><00:04:57.400><c> make</c><00:04:57.600><c> sense.</c><00:04:58.360><c> So,</c><00:04:58.480><c> here</c><00:04:58.640><c> we</c><00:04:58.720><c> could</c>
+
+00:04:58.830 --> 00:04:58.840 align:start position:0%
+video will make sense. So, here we could
+ 
+
+00:04:58.840 --> 00:05:00.750 align:start position:0%
+video will make sense. So, here we could
+declare<00:04:59.280><c> an</c><00:04:59.360><c> array</c><00:04:59.640><c> of</c><00:04:59.840><c> booleans</c><00:05:00.400><c> called</c>
+
+00:05:00.750 --> 00:05:00.760 align:start position:0%
+declare an array of booleans called
+ 
+
+00:05:00.760 --> 00:05:03.230 align:start position:0%
+declare an array of booleans called
+truth<00:05:01.080><c> table,</c><00:05:01.760><c> which</c><00:05:01.920><c> consists</c><00:05:02.320><c> of</c><00:05:02.480><c> 10</c><00:05:03.040><c> room</c>
+
+00:05:03.230 --> 00:05:03.240 align:start position:0%
+truth table, which consists of 10 room
+ 
+
+00:05:03.240 --> 00:05:05.790 align:start position:0%
+truth table, which consists of 10 room
+for<00:05:03.400><c> 10</c><00:05:04.200><c> booleans.</c>
+
+00:05:05.790 --> 00:05:05.800 align:start position:0%
+for 10 booleans.
+ 
+
+00:05:05.800 --> 00:05:07.510 align:start position:0%
+for 10 booleans.
+And<00:05:05.880><c> then,</c><00:05:06.040><c> just</c><00:05:06.200><c> like</c><00:05:06.320><c> we</c><00:05:06.400><c> could</c><00:05:06.520><c> just</c><00:05:06.920><c> assign</c>
+
+00:05:07.510 --> 00:05:07.520 align:start position:0%
+And then, just like we could just assign
+ 
+
+00:05:07.520 --> 00:05:09.790 align:start position:0%
+And then, just like we could just assign
+a<00:05:07.600><c> value</c><00:05:08.000><c> to</c><00:05:08.240><c> any</c><00:05:08.520><c> other</c><00:05:08.800><c> variable</c><00:05:09.240><c> of</c><00:05:09.360><c> type</c>
+
+00:05:09.790 --> 00:05:09.800 align:start position:0%
+a value to any other variable of type
+ 
+
+00:05:09.800 --> 00:05:11.950 align:start position:0%
+a value to any other variable of type
+boolean,<00:05:10.840><c> we</c><00:05:10.920><c> could</c><00:05:11.080><c> say</c><00:05:11.240><c> something</c><00:05:11.480><c> like</c>
+
+00:05:11.950 --> 00:05:11.960 align:start position:0%
+boolean, we could say something like
+ 
+
+00:05:11.960 --> 00:05:14.470 align:start position:0%
+boolean, we could say something like
+truth<00:05:12.320><c> table</c><00:05:12.880><c> square</c><00:05:13.160><c> bracket</c><00:05:13.560><c> two,</c><00:05:14.240><c> which</c><00:05:14.400><c> is</c>
+
+00:05:14.470 --> 00:05:14.480 align:start position:0%
+truth table square bracket two, which is
+ 
+
+00:05:14.480 --> 00:05:16.230 align:start position:0%
+truth table square bracket two, which is
+how<00:05:14.600><c> we</c><00:05:14.760><c> indicate</c><00:05:15.480><c> which</c><00:05:15.720><c> element</c><00:05:16.080><c> of</c><00:05:16.160><c> the</c>
+
+00:05:16.230 --> 00:05:16.240 align:start position:0%
+how we indicate which element of the
+ 
+
+00:05:16.240 --> 00:05:18.190 align:start position:0%
+how we indicate which element of the
+truth<00:05:16.440><c> table?</c>
+
+00:05:18.190 --> 00:05:18.200 align:start position:0%
+truth table?
+ 
+
+00:05:18.200 --> 00:05:19.990 align:start position:0%
+truth table?
+The<00:05:18.320><c> third</c><00:05:19.000><c> element</c><00:05:19.400><c> of</c><00:05:19.480><c> the</c><00:05:19.560><c> truth</c><00:05:19.760><c> table,</c>
+
+00:05:19.990 --> 00:05:20.000 align:start position:0%
+The third element of the truth table,
+ 
+
+00:05:20.000 --> 00:05:21.950 align:start position:0%
+The third element of the truth table,
+cuz<00:05:20.120><c> remember,</c><00:05:20.360><c> we're</c><00:05:20.440><c> counting</c><00:05:20.800><c> from</c><00:05:20.960><c> zero.</c>
+
+00:05:21.950 --> 00:05:21.960 align:start position:0%
+cuz remember, we're counting from zero.
+ 
+
+00:05:21.960 --> 00:05:24.190 align:start position:0%
+cuz remember, we're counting from zero.
+So,<00:05:22.200><c> that's</c><00:05:22.440><c> how</c><00:05:22.560><c> we</c><00:05:22.680><c> indicate</c><00:05:23.360><c> the</c><00:05:23.720><c> third</c>
+
+00:05:24.190 --> 00:05:24.200 align:start position:0%
+So, that's how we indicate the third
+ 
+
+00:05:24.200 --> 00:05:26.430 align:start position:0%
+So, that's how we indicate the third
+element<00:05:24.600><c> of</c><00:05:24.680><c> the</c><00:05:24.760><c> truth</c><00:05:25.000><c> table.</c><00:05:25.800><c> Truth</c><00:05:26.120><c> table</c>
+
+00:05:26.430 --> 00:05:26.440 align:start position:0%
+element of the truth table. Truth table
+ 
+
+00:05:26.440 --> 00:05:28.150 align:start position:0%
+element of the truth table. Truth table
+two<00:05:26.920><c> equals</c><00:05:27.360><c> false,</c><00:05:27.720><c> just</c><00:05:27.840><c> like</c><00:05:27.960><c> we</c><00:05:28.040><c> could</c>
+
+00:05:28.150 --> 00:05:28.160 align:start position:0%
+two equals false, just like we could
+ 
+
+00:05:28.160 --> 00:05:30.710 align:start position:0%
+two equals false, just like we could
+declare<00:05:28.880><c> or</c><00:05:28.920><c> we</c><00:05:29.040><c> could</c><00:05:29.160><c> assign,</c><00:05:29.560><c> rather,</c><00:05:30.000><c> any</c>
+
+00:05:30.710 --> 00:05:30.720 align:start position:0%
+declare or we could assign, rather, any
+ 
+
+00:05:30.720 --> 00:05:33.630 align:start position:0%
+declare or we could assign, rather, any
+boolean<00:05:31.120><c> type</c><00:05:31.360><c> variable</c><00:05:32.120><c> to</c><00:05:32.200><c> be</c><00:05:32.320><c> false.</c>
+
+00:05:33.630 --> 00:05:33.640 align:start position:0%
+boolean type variable to be false.
+ 
+
+00:05:33.640 --> 00:05:35.470 align:start position:0%
+boolean type variable to be false.
+We<00:05:33.680><c> can</c><00:05:33.800><c> also</c><00:05:33.960><c> use</c><00:05:34.120><c> it</c><00:05:34.280><c> in</c><00:05:34.440><c> conditions.</c><00:05:35.160><c> If</c>
+
+00:05:35.470 --> 00:05:35.480 align:start position:0%
+We can also use it in conditions. If
+ 
+
+00:05:35.480 --> 00:05:38.070 align:start position:0%
+We can also use it in conditions. If
+truth<00:05:35.800><c> table</c><00:05:36.120><c> seven</c><00:05:36.760><c> equals</c><00:05:37.040><c> equals</c><00:05:37.400><c> true,</c>
+
+00:05:38.070 --> 00:05:38.080 align:start position:0%
+truth table seven equals equals true,
+ 
+
+00:05:38.080 --> 00:05:41.190 align:start position:0%
+truth table seven equals equals true,
+which<00:05:38.280><c> is</c><00:05:38.400><c> to</c><00:05:38.480><c> say,</c><00:05:39.120><c> if</c><00:05:39.360><c> the</c><00:05:40.040><c> eighth</c><00:05:40.680><c> element</c>
+
+00:05:41.190 --> 00:05:41.200 align:start position:0%
+which is to say, if the eighth element
+ 
+
+00:05:41.200 --> 00:05:43.270 align:start position:0%
+which is to say, if the eighth element
+of<00:05:41.320><c> truth</c><00:05:41.560><c> table</c><00:05:41.840><c> is</c><00:05:42.000><c> true,</c><00:05:42.840><c> maybe</c><00:05:43.040><c> we</c><00:05:43.080><c> want</c><00:05:43.200><c> to</c>
+
+00:05:43.270 --> 00:05:43.280 align:start position:0%
+of truth table is true, maybe we want to
+ 
+
+00:05:43.280 --> 00:05:45.310 align:start position:0%
+of truth table is true, maybe we want to
+print<00:05:43.480><c> a</c><00:05:43.520><c> message</c><00:05:43.880><c> to</c><00:05:43.960><c> the</c><00:05:44.080><c> user.</c><00:05:44.440><c> Printf</c>
+
+00:05:45.310 --> 00:05:45.320 align:start position:0%
+print a message to the user. Printf
+ 
+
+00:05:45.320 --> 00:05:46.870 align:start position:0%
+print a message to the user. Printf
+true.
+
+00:05:46.870 --> 00:05:46.880 align:start position:0%
+true.
+ 
+
+00:05:46.880 --> 00:05:48.390 align:start position:0%
+true.
+I<00:05:46.960><c> could</c><00:05:47.080><c> also</c><00:05:47.240><c> just</c><00:05:47.400><c> say</c><00:05:47.520><c> truth</c><00:05:47.840><c> table</c><00:05:48.120><c> 10</c>
+
+00:05:48.390 --> 00:05:48.400 align:start position:0%
+I could also just say truth table 10
+ 
+
+00:05:48.400 --> 00:05:50.390 align:start position:0%
+I could also just say truth table 10
+equals<00:05:48.720><c> true,</c><00:05:49.000><c> right?</c>
+
+00:05:50.390 --> 00:05:50.400 align:start position:0%
+equals true, right?
+ 
+
+00:05:50.400 --> 00:05:52.630 align:start position:0%
+equals true, right?
+Well,<00:05:50.560><c> I</c><00:05:50.640><c> can,</c><00:05:51.760><c> but</c><00:05:51.880><c> it's</c><00:05:52.000><c> pretty</c><00:05:52.240><c> dangerous,</c>
+
+00:05:52.630 --> 00:05:52.640 align:start position:0%
+Well, I can, but it's pretty dangerous,
+ 
+
+00:05:52.640 --> 00:05:55.230 align:start position:0%
+Well, I can, but it's pretty dangerous,
+cuz<00:05:52.760><c> remember,</c><00:05:53.680><c> we</c><00:05:53.840><c> have</c><00:05:53.960><c> an</c><00:05:54.080><c> array</c><00:05:54.520><c> of</c><00:05:54.800><c> 10</c>
+
+00:05:55.230 --> 00:05:55.240 align:start position:0%
+cuz remember, we have an array of 10
+ 
+
+00:05:55.240 --> 00:05:58.190 align:start position:0%
+cuz remember, we have an array of 10
+booleans.<00:05:56.240><c> So,</c><00:05:56.360><c> the</c><00:05:56.520><c> highest</c><00:05:57.080><c> index</c><00:05:57.560><c> that</c><00:05:57.760><c> the</c>
+
+00:05:58.190 --> 00:05:58.200 align:start position:0%
+booleans. So, the highest index that the
+ 
+
+00:05:58.200 --> 00:06:00.990 align:start position:0%
+booleans. So, the highest index that the
+compiler<00:05:58.800><c> has</c><00:05:58.960><c> given</c><00:05:59.280><c> us</c><00:06:00.080><c> is</c>
+
+00:06:00.990 --> 00:06:01.000 align:start position:0%
+compiler has given us is
+ 
+
+00:06:01.000 --> 00:06:02.470 align:start position:0%
+compiler has given us is
+nine.
+
+00:06:02.470 --> 00:06:02.480 align:start position:0%
+nine.
+ 
+
+00:06:02.480 --> 00:06:05.070 align:start position:0%
+nine.
+This<00:06:02.600><c> program</c><00:06:02.960><c> will</c><00:06:03.400><c> compile,</c><00:06:04.480><c> but</c><00:06:04.960><c> if</c>
+
+00:06:05.070 --> 00:06:05.080 align:start position:0%
+This program will compile, but if
+ 
+
+00:06:05.080 --> 00:06:06.990 align:start position:0%
+This program will compile, but if
+something<00:06:05.440><c> else</c><00:06:05.680><c> in</c><00:06:05.800><c> memory</c><00:06:06.120><c> exists</c><00:06:06.680><c> where</c><00:06:06.880><c> we</c>
+
+00:06:06.990 --> 00:06:07.000 align:start position:0%
+something else in memory exists where we
+ 
+
+00:06:07.000 --> 00:06:09.430 align:start position:0%
+something else in memory exists where we
+would<00:06:07.120><c> expect</c><00:06:07.680><c> truth</c><00:06:07.920><c> table</c><00:06:08.240><c> 10</c><00:06:08.560><c> to</c><00:06:08.640><c> go,</c><00:06:09.280><c> we</c>
+
+00:06:09.430 --> 00:06:09.440 align:start position:0%
+would expect truth table 10 to go, we
+ 
+
+00:06:09.440 --> 00:06:11.030 align:start position:0%
+would expect truth table 10 to go, we
+could<00:06:09.720><c> suffer</c><00:06:09.960><c> a</c><00:06:10.040><c> segmentation</c><00:06:10.680><c> fault.</c><00:06:10.920><c> We</c>
+
+00:06:11.030 --> 00:06:11.040 align:start position:0%
+could suffer a segmentation fault. We
+ 
+
+00:06:11.040 --> 00:06:12.790 align:start position:0%
+could suffer a segmentation fault. We
+might<00:06:11.280><c> get</c><00:06:11.440><c> away</c><00:06:11.640><c> with</c><00:06:11.840><c> it.</c>
+
+00:06:12.790 --> 00:06:12.800 align:start position:0%
+might get away with it.
+ 
+
+00:06:12.800 --> 00:06:14.110 align:start position:0%
+might get away with it.
+But<00:06:12.880><c> in</c><00:06:12.960><c> general,</c>
+
+00:06:14.110 --> 00:06:14.120 align:start position:0%
+But in general,
+ 
+
+00:06:14.120 --> 00:06:15.430 align:start position:0%
+But in general,
+pretty<00:06:14.320><c> dangerous.</c><00:06:14.800><c> So,</c><00:06:14.960><c> what</c><00:06:15.120><c> I'm</c><00:06:15.200><c> doing</c>
+
+00:06:15.430 --> 00:06:15.440 align:start position:0%
+pretty dangerous. So, what I'm doing
+ 
+
+00:06:15.440 --> 00:06:17.790 align:start position:0%
+pretty dangerous. So, what I'm doing
+here<00:06:15.600><c> is</c><00:06:15.760><c> legal</c><00:06:16.160><c> C,</c><00:06:16.840><c> but</c><00:06:17.000><c> not</c><00:06:17.200><c> necessarily</c><00:06:17.720><c> the</c>
+
+00:06:17.790 --> 00:06:17.800 align:start position:0%
+here is legal C, but not necessarily the
+ 
+
+00:06:17.800 --> 00:06:20.030 align:start position:0%
+here is legal C, but not necessarily the
+best<00:06:18.080><c> move.</c>
+
+00:06:20.030 --> 00:06:20.040 align:start position:0%
+best move.
+ 
+
+00:06:20.040 --> 00:06:21.350 align:start position:0%
+best move.
+Now,<00:06:20.120><c> when</c><00:06:20.240><c> you</c><00:06:20.280><c> declare</c><00:06:20.680><c> and</c><00:06:20.760><c> initialize</c><00:06:21.280><c> an</c>
+
+00:06:21.350 --> 00:06:21.360 align:start position:0%
+Now, when you declare and initialize an
+ 
+
+00:06:21.360 --> 00:06:22.830 align:start position:0%
+Now, when you declare and initialize an
+array<00:06:21.600><c> simultaneously,</c><00:06:22.400><c> there's</c><00:06:22.560><c> actually</c><00:06:22.800><c> a</c>
+
+00:06:22.830 --> 00:06:22.840 align:start position:0%
+array simultaneously, there's actually a
+ 
+
+00:06:22.840 --> 00:06:24.470 align:start position:0%
+array simultaneously, there's actually a
+pretty<00:06:23.040><c> special</c><00:06:23.400><c> syntax</c><00:06:23.880><c> that</c><00:06:24.000><c> you</c><00:06:24.080><c> can</c><00:06:24.240><c> use</c>
+
+00:06:24.470 --> 00:06:24.480 align:start position:0%
+pretty special syntax that you can use
+ 
+
+00:06:24.480 --> 00:06:25.870 align:start position:0%
+pretty special syntax that you can use
+to<00:06:24.600><c> fill</c><00:06:24.920><c> up</c><00:06:25.040><c> the</c><00:06:25.120><c> array</c><00:06:25.360><c> with</c><00:06:25.480><c> its</c><00:06:25.600><c> starting</c>
+
+00:06:25.870 --> 00:06:25.880 align:start position:0%
+to fill up the array with its starting
+ 
+
+00:06:25.880 --> 00:06:28.510 align:start position:0%
+to fill up the array with its starting
+values.<00:06:26.320><c> It</c><00:06:26.400><c> can</c><00:06:26.480><c> get</c><00:06:26.640><c> kind</c><00:06:26.800><c> of</c><00:06:26.880><c> cumbersome</c><00:06:27.880><c> to</c>
+
+00:06:28.510 --> 00:06:28.520 align:start position:0%
+values. It can get kind of cumbersome to
+ 
+
+00:06:28.520 --> 00:06:30.390 align:start position:0%
+values. It can get kind of cumbersome to
+declare<00:06:28.840><c> an</c><00:06:28.920><c> array</c><00:06:29.120><c> of</c><00:06:29.240><c> size</c><00:06:29.640><c> 100,</c><00:06:30.200><c> and</c><00:06:30.320><c> then</c>
+
+00:06:30.390 --> 00:06:30.400 align:start position:0%
+declare an array of size 100, and then
+ 
+
+00:06:30.400 --> 00:06:32.470 align:start position:0%
+declare an array of size 100, and then
+have<00:06:30.520><c> to</c><00:06:30.600><c> say,</c><00:06:31.320><c> element</c><00:06:31.600><c> zero</c><00:06:31.880><c> equals</c><00:06:32.200><c> this,</c>
+
+00:06:32.470 --> 00:06:32.480 align:start position:0%
+have to say, element zero equals this,
+ 
+
+00:06:32.480 --> 00:06:33.910 align:start position:0%
+have to say, element zero equals this,
+element<00:06:32.840><c> one</c><00:06:33.040><c> equals</c><00:06:33.320><c> this,</c><00:06:33.520><c> element</c><00:06:33.800><c> two</c>
+
+00:06:33.910 --> 00:06:33.920 align:start position:0%
+element one equals this, element two
+ 
+
+00:06:33.920 --> 00:06:36.630 align:start position:0%
+element one equals this, element two
+equals<00:06:34.160><c> that.</c><00:06:35.040><c> What's</c><00:06:35.480><c> the</c><00:06:35.560><c> point,</c><00:06:35.840><c> right?</c><00:06:36.480><c> If</c>
+
+00:06:36.630 --> 00:06:36.640 align:start position:0%
+equals that. What's the point, right? If
+ 
+
+00:06:36.640 --> 00:06:38.510 align:start position:0%
+equals that. What's the point, right? If
+it's<00:06:36.800><c> a</c><00:06:36.880><c> small</c><00:06:37.320><c> array,</c><00:06:38.200><c> you</c><00:06:38.320><c> could</c><00:06:38.440><c> do</c>
+
+00:06:38.510 --> 00:06:38.520 align:start position:0%
+it's a small array, you could do
+ 
+
+00:06:38.520 --> 00:06:40.630 align:start position:0%
+it's a small array, you could do
+something<00:06:38.760><c> like</c><00:06:39.040><c> this.</c><00:06:39.640><c> Bool</c><00:06:40.000><c> truth</c><00:06:40.320><c> table</c>
+
+00:06:40.630 --> 00:06:40.640 align:start position:0%
+something like this. Bool truth table
+ 
+
+00:06:40.640 --> 00:06:44.070 align:start position:0%
+something like this. Bool truth table
+three<00:06:41.680><c> equals</c><00:06:42.680><c> open</c><00:06:43.000><c> curly</c><00:06:43.320><c> brace,</c><00:06:43.800><c> and</c><00:06:43.880><c> then</c>
+
+00:06:44.070 --> 00:06:44.080 align:start position:0%
+three equals open curly brace, and then
+ 
+
+00:06:44.080 --> 00:06:45.950 align:start position:0%
+three equals open curly brace, and then
+comma<00:06:44.480><c> separate</c><00:06:44.960><c> the</c><00:06:45.080><c> list</c><00:06:45.360><c> of</c><00:06:45.480><c> elements</c><00:06:45.840><c> that</c>
+
+00:06:45.950 --> 00:06:45.960 align:start position:0%
+comma separate the list of elements that
+ 
+
+00:06:45.960 --> 00:06:48.190 align:start position:0%
+comma separate the list of elements that
+you<00:06:46.080><c> want</c><00:06:46.400><c> to</c><00:06:46.880><c> put</c><00:06:47.040><c> in</c><00:06:47.120><c> the</c><00:06:47.240><c> array.</c>
+
+00:06:48.190 --> 00:06:48.200 align:start position:0%
+you want to put in the array.
+ 
+
+00:06:48.200 --> 00:06:50.750 align:start position:0%
+you want to put in the array.
+Then<00:06:48.360><c> close</c><00:06:48.640><c> curly</c><00:06:48.880><c> brace,</c><00:06:49.680><c> semicolon.</c><00:06:50.600><c> This</c>
+
+00:06:50.750 --> 00:06:50.760 align:start position:0%
+Then close curly brace, semicolon. This
+ 
+
+00:06:50.760 --> 00:06:52.670 align:start position:0%
+Then close curly brace, semicolon. This
+creates<00:06:51.040><c> an</c><00:06:51.120><c> array</c><00:06:51.760><c> of</c><00:06:51.840><c> size</c><00:06:52.160><c> three</c><00:06:52.440><c> called</c>
+
+00:06:52.670 --> 00:06:52.680 align:start position:0%
+creates an array of size three called
+ 
+
+00:06:52.680 --> 00:06:54.070 align:start position:0%
+creates an array of size three called
+truth<00:06:52.920><c> table,</c>
+
+00:06:54.070 --> 00:06:54.080 align:start position:0%
+truth table,
+ 
+
+00:06:54.080 --> 00:06:56.230 align:start position:0%
+truth table,
+with<00:06:54.280><c> elements</c><00:06:54.800><c> false,</c><00:06:55.320><c> true,</c><00:06:55.640><c> and</c><00:06:55.760><c> true.</c><00:06:56.120><c> And</c>
+
+00:06:56.230 --> 00:06:56.240 align:start position:0%
+with elements false, true, and true. And
+ 
+
+00:06:56.240 --> 00:06:58.630 align:start position:0%
+with elements false, true, and true. And
+in<00:06:56.360><c> fact,</c><00:06:56.720><c> the</c><00:06:57.000><c> instantiation</c><00:06:57.840><c> syntax</c><00:06:58.280><c> I</c><00:06:58.360><c> have</c>
+
+00:06:58.630 --> 00:06:58.640 align:start position:0%
+in fact, the instantiation syntax I have
+ 
+
+00:06:58.640 --> 00:07:00.910 align:start position:0%
+in fact, the instantiation syntax I have
+here<00:06:59.240><c> is</c><00:06:59.360><c> exactly</c><00:06:59.960><c> the</c><00:07:00.080><c> same</c><00:07:00.440><c> as</c><00:07:00.600><c> doing</c><00:07:00.800><c> the</c>
+
+00:07:00.910 --> 00:07:00.920 align:start position:0%
+here is exactly the same as doing the
+ 
+
+00:07:00.920 --> 00:07:03.470 align:start position:0%
+here is exactly the same as doing the
+individual<00:07:01.480><c> element</c><00:07:01.880><c> syntax</c><00:07:02.360><c> below.</c>
+
+00:07:03.470 --> 00:07:03.480 align:start position:0%
+individual element syntax below.
+ 
+
+00:07:03.480 --> 00:07:06.630 align:start position:0%
+individual element syntax below.
+These<00:07:03.880><c> two</c><00:07:04.840><c> ways</c><00:07:05.160><c> of</c><00:07:05.280><c> coding</c><00:07:06.160><c> would</c><00:07:06.320><c> produce</c>
+
+00:07:06.630 --> 00:07:06.640 align:start position:0%
+These two ways of coding would produce
+ 
+
+00:07:06.640 --> 00:07:09.430 align:start position:0%
+These two ways of coding would produce
+the<00:07:06.760><c> exact</c><00:07:07.280><c> same</c><00:07:07.920><c> array.</c>
+
+00:07:09.430 --> 00:07:09.440 align:start position:0%
+the exact same array.
+ 
+
+00:07:09.440 --> 00:07:11.390 align:start position:0%
+the exact same array.
+Similarly,<00:07:09.920><c> we</c><00:07:10.040><c> could</c><00:07:10.520><c> iterate</c><00:07:10.960><c> over</c><00:07:11.200><c> all</c><00:07:11.320><c> of</c>
+
+00:07:11.390 --> 00:07:11.400 align:start position:0%
+Similarly, we could iterate over all of
+ 
+
+00:07:11.400 --> 00:07:13.510 align:start position:0%
+Similarly, we could iterate over all of
+the<00:07:11.520><c> elements</c><00:07:11.840><c> of</c><00:07:11.920><c> an</c><00:07:12.000><c> array</c><00:07:12.520><c> using</c><00:07:13.040><c> a</c><00:07:13.120><c> loop,</c>
+
+00:07:13.510 --> 00:07:13.520 align:start position:0%
+the elements of an array using a loop,
+ 
+
+00:07:13.520 --> 00:07:14.950 align:start position:0%
+the elements of an array using a loop,
+which<00:07:13.720><c> in</c><00:07:13.800><c> fact</c><00:07:14.000><c> is</c><00:07:14.080><c> a</c><00:07:14.160><c> very</c><00:07:14.520><c> strongly</c>
+
+00:07:14.950 --> 00:07:14.960 align:start position:0%
+which in fact is a very strongly
+ 
+
+00:07:14.960 --> 00:07:17.270 align:start position:0%
+which in fact is a very strongly
+recommended<00:07:15.520><c> at-home</c><00:07:16.000><c> exercise.</c><00:07:16.920><c> How</c><00:07:17.040><c> do</c><00:07:17.160><c> you</c>
+
+00:07:17.270 --> 00:07:17.280 align:start position:0%
+recommended at-home exercise. How do you
+ 
+
+00:07:17.280 --> 00:07:20.790 align:start position:0%
+recommended at-home exercise. How do you
+create<00:07:17.880><c> an</c><00:07:18.000><c> array</c><00:07:18.760><c> of</c><00:07:19.080><c> 100</c><00:07:19.760><c> integers</c><00:07:20.600><c> where</c>
+
+00:07:20.790 --> 00:07:20.800 align:start position:0%
+create an array of 100 integers where
+ 
+
+00:07:20.800 --> 00:07:23.710 align:start position:0%
+create an array of 100 integers where
+every<00:07:21.120><c> element</c><00:07:21.560><c> of</c><00:07:21.640><c> the</c><00:07:21.800><c> array</c><00:07:22.600><c> is</c><00:07:23.120><c> its</c><00:07:23.280><c> index?</c>
+
+00:07:23.710 --> 00:07:23.720 align:start position:0%
+every element of the array is its index?
+ 
+
+00:07:23.720 --> 00:07:25.390 align:start position:0%
+every element of the array is its index?
+So,<00:07:23.840><c> for</c><00:07:23.960><c> example,</c><00:07:24.640><c> we</c><00:07:24.720><c> have</c><00:07:24.800><c> an</c><00:07:24.880><c> array</c><00:07:25.000><c> of</c><00:07:25.080><c> 100</c>
+
+00:07:25.390 --> 00:07:25.400 align:start position:0%
+So, for example, we have an array of 100
+ 
+
+00:07:25.400 --> 00:07:26.710 align:start position:0%
+So, for example, we have an array of 100
+integers,<00:07:25.760><c> and</c><00:07:25.840><c> in</c><00:07:25.920><c> the</c><00:07:26.000><c> first</c><00:07:26.400><c> element,</c><00:07:26.640><c> we</c>
+
+00:07:26.710 --> 00:07:26.720 align:start position:0%
+integers, and in the first element, we
+ 
+
+00:07:26.720 --> 00:07:28.670 align:start position:0%
+integers, and in the first element, we
+want<00:07:26.880><c> to</c><00:07:26.920><c> put</c><00:07:27.440><c> zero.</c><00:07:27.880><c> In</c><00:07:28.000><c> the</c><00:07:28.080><c> second</c><00:07:28.400><c> element,</c>
+
+00:07:28.670 --> 00:07:28.680 align:start position:0%
+want to put zero. In the second element,
+ 
+
+00:07:28.680 --> 00:07:30.430 align:start position:0%
+want to put zero. In the second element,
+we<00:07:28.720><c> want</c><00:07:28.880><c> to</c><00:07:28.920><c> put</c><00:07:29.480><c> one.</c><00:07:29.960><c> In</c><00:07:30.040><c> the</c><00:07:30.120><c> third</c>
+
+00:07:30.430 --> 00:07:30.440 align:start position:0%
+we want to put one. In the third
+ 
+
+00:07:30.440 --> 00:07:32.430 align:start position:0%
+we want to put one. In the third
+element,<00:07:30.800><c> we</c><00:07:30.880><c> want</c><00:07:31.040><c> to</c><00:07:31.120><c> put</c><00:07:31.680><c> two,</c><00:07:32.080><c> and</c><00:07:32.240><c> so</c><00:07:32.360><c> on,</c>
+
+00:07:32.430 --> 00:07:32.440 align:start position:0%
+element, we want to put two, and so on,
+ 
+
+00:07:32.440 --> 00:07:33.510 align:start position:0%
+element, we want to put two, and so on,
+and<00:07:32.560><c> so</c><00:07:32.760><c> on.</c>
+
+00:07:33.510 --> 00:07:33.520 align:start position:0%
+and so on.
+ 
+
+00:07:33.520 --> 00:07:35.070 align:start position:0%
+and so on.
+That's<00:07:33.680><c> a</c><00:07:33.760><c> really</c><00:07:34.000><c> good</c><00:07:34.200><c> at-home</c><00:07:34.520><c> exercise</c><00:07:35.000><c> to</c>
+
+00:07:35.070 --> 00:07:35.080 align:start position:0%
+That's a really good at-home exercise to
+ 
+
+00:07:35.080 --> 00:07:38.350 align:start position:0%
+That's a really good at-home exercise to
+do<00:07:35.200><c> that.</c>
+
+00:07:38.350 --> 00:07:38.360 align:start position:0%
+ 
+ 
+
+00:07:38.360 --> 00:07:39.870 align:start position:0%
+ 
+Here,<00:07:39.080><c> doesn't</c><00:07:39.280><c> look</c><00:07:39.360><c> like</c><00:07:39.480><c> too</c><00:07:39.600><c> much</c><00:07:39.760><c> has</c>
+
+00:07:39.870 --> 00:07:39.880 align:start position:0%
+Here, doesn't look like too much has
+ 
+
+00:07:39.880 --> 00:07:42.710 align:start position:0%
+Here, doesn't look like too much has
+changed,<00:07:40.280><c> but</c><00:07:40.480><c> notice</c><00:07:41.040><c> that</c><00:07:41.320><c> in</c><00:07:41.600><c> between</c><00:07:42.280><c> the</c>
+
+00:07:42.710 --> 00:07:42.720 align:start position:0%
+changed, but notice that in between the
+ 
+
+00:07:42.720 --> 00:07:44.710 align:start position:0%
+changed, but notice that in between the
+square<00:07:43.080><c> brackets</c><00:07:43.480><c> this</c><00:07:43.680><c> time,</c><00:07:44.240><c> I've</c><00:07:44.360><c> actually</c>
+
+00:07:44.710 --> 00:07:44.720 align:start position:0%
+square brackets this time, I've actually
+ 
+
+00:07:44.720 --> 00:07:46.670 align:start position:0%
+square brackets this time, I've actually
+omitted<00:07:45.160><c> the</c><00:07:45.240><c> number.</c><00:07:46.000><c> If</c><00:07:46.160><c> you're</c><00:07:46.280><c> using</c><00:07:46.560><c> this</c>
+
+00:07:46.670 --> 00:07:46.680 align:start position:0%
+omitted the number. If you're using this
+ 
+
+00:07:46.680 --> 00:07:48.630 align:start position:0%
+omitted the number. If you're using this
+very<00:07:46.920><c> special</c><00:07:47.320><c> instantiation</c><00:07:48.040><c> syntax</c><00:07:48.520><c> to</c>
+
+00:07:48.630 --> 00:07:48.640 align:start position:0%
+very special instantiation syntax to
+ 
+
+00:07:48.640 --> 00:07:50.630 align:start position:0%
+very special instantiation syntax to
+create<00:07:48.880><c> an</c><00:07:49.000><c> array,</c><00:07:49.640><c> you</c><00:07:49.800><c> actually</c><00:07:50.160><c> don't</c><00:07:50.440><c> need</c>
+
+00:07:50.630 --> 00:07:50.640 align:start position:0%
+create an array, you actually don't need
+ 
+
+00:07:50.640 --> 00:07:52.510 align:start position:0%
+create an array, you actually don't need
+to<00:07:50.760><c> indicate</c><00:07:51.320><c> the</c><00:07:51.440><c> size</c><00:07:52.080><c> of</c><00:07:52.240><c> the</c><00:07:52.360><c> array</c>
+
+00:07:52.510 --> 00:07:52.520 align:start position:0%
+to indicate the size of the array
+ 
+
+00:07:52.520 --> 00:07:54.950 align:start position:0%
+to indicate the size of the array
+beforehand.<00:07:53.680><c> The</c><00:07:53.960><c> compiler</c><00:07:54.400><c> is</c><00:07:54.480><c> smart</c><00:07:54.720><c> enough</c>
+
+00:07:54.950 --> 00:07:54.960 align:start position:0%
+beforehand. The compiler is smart enough
+ 
+
+00:07:54.960 --> 00:07:56.350 align:start position:0%
+beforehand. The compiler is smart enough
+to<00:07:55.080><c> know</c><00:07:55.320><c> that</c><00:07:55.440><c> you</c><00:07:55.560><c> actually</c><00:07:55.840><c> want</c><00:07:56.040><c> an</c><00:07:56.120><c> array</c>
+
+00:07:56.350 --> 00:07:56.360 align:start position:0%
+to know that you actually want an array
+ 
+
+00:07:56.360 --> 00:07:58.630 align:start position:0%
+to know that you actually want an array
+of<00:07:56.480><c> size</c><00:07:56.880><c> three</c><00:07:57.600><c> because</c><00:07:57.840><c> you</c><00:07:57.960><c> put</c><00:07:58.240><c> three</c>
+
+00:07:58.630 --> 00:07:58.640 align:start position:0%
+of size three because you put three
+ 
+
+00:07:58.640 --> 00:08:00.750 align:start position:0%
+of size three because you put three
+elements<00:07:59.080><c> to</c><00:07:59.160><c> the</c><00:07:59.280><c> right</c><00:07:59.600><c> of</c><00:07:59.680><c> the</c><00:07:59.800><c> equal</c><00:08:00.120><c> sign.</c>
+
+00:08:00.750 --> 00:08:00.760 align:start position:0%
+elements to the right of the equal sign.
+ 
+
+00:08:00.760 --> 00:08:01.830 align:start position:0%
+elements to the right of the equal sign.
+If<00:08:00.880><c> you</c><00:08:00.960><c> would</c><00:08:01.040><c> put</c><00:08:01.240><c> four,</c><00:08:01.560><c> it</c><00:08:01.640><c> would</c><00:08:01.720><c> have</c>
+
+00:08:01.830 --> 00:08:01.840 align:start position:0%
+If you would put four, it would have
+ 
+
+00:08:01.840 --> 00:08:04.190 align:start position:0%
+If you would put four, it would have
+given<00:08:02.080><c> you</c><00:08:02.160><c> a</c><00:08:02.200><c> truth</c><00:08:02.440><c> table</c><00:08:02.680><c> of</c><00:08:02.760><c> size</c><00:08:03.480><c> four,</c>
+
+00:08:04.190 --> 00:08:04.200 align:start position:0%
+given you a truth table of size four,
+ 
+
+00:08:04.200 --> 00:08:06.350 align:start position:0%
+given you a truth table of size four,
+and<00:08:04.360><c> so</c><00:08:04.480><c> on,</c><00:08:04.560><c> and</c><00:08:04.680><c> so</c><00:08:04.840><c> on.</c>
+
+00:08:06.350 --> 00:08:06.360 align:start position:0%
+and so on, and so on.
+ 
+
+00:08:06.360 --> 00:08:08.350 align:start position:0%
+and so on, and so on.
+Arrays<00:08:06.720><c> are</c><00:08:06.800><c> not</c><00:08:07.000><c> restricted</c><00:08:07.880><c> to</c><00:08:08.000><c> a</c><00:08:08.040><c> single</c>
+
+00:08:08.350 --> 00:08:08.360 align:start position:0%
+Arrays are not restricted to a single
+ 
+
+00:08:08.360 --> 00:08:09.550 align:start position:0%
+Arrays are not restricted to a single
+dimension,<00:08:08.800><c> which</c><00:08:08.920><c> is</c><00:08:09.000><c> pretty</c><00:08:09.200><c> cool.</c><00:08:09.360><c> You</c><00:08:09.440><c> can</c>
+
+00:08:09.550 --> 00:08:09.560 align:start position:0%
+dimension, which is pretty cool. You can
+ 
+
+00:08:09.560 --> 00:08:11.230 align:start position:0%
+dimension, which is pretty cool. You can
+actually<00:08:09.800><c> have</c><00:08:09.880><c> as</c><00:08:10.000><c> many</c><00:08:10.240><c> size</c><00:08:10.520><c> specifiers</c><00:08:11.080><c> as</c>
+
+00:08:11.230 --> 00:08:11.240 align:start position:0%
+actually have as many size specifiers as
+ 
+
+00:08:11.240 --> 00:08:12.710 align:start position:0%
+actually have as many size specifiers as
+you<00:08:11.400><c> wish.</c><00:08:11.960><c> So,</c><00:08:12.080><c> for</c><00:08:12.160><c> example,</c><00:08:12.440><c> if</c><00:08:12.520><c> you</c><00:08:12.600><c> want</c>
+
+00:08:12.710 --> 00:08:12.720 align:start position:0%
+you wish. So, for example, if you want
+ 
+
+00:08:12.720 --> 00:08:14.150 align:start position:0%
+you wish. So, for example, if you want
+to<00:08:12.760><c> create</c><00:08:13.120><c> a</c>
+
+00:08:14.150 --> 00:08:14.160 align:start position:0%
+to create a
+ 
+
+00:08:14.160 --> 00:08:16.710 align:start position:0%
+to create a
+board<00:08:14.600><c> for</c><00:08:14.680><c> the</c><00:08:14.800><c> game</c><00:08:15.080><c> Battleship,</c><00:08:16.280><c> which,</c><00:08:16.560><c> if</c>
+
+00:08:16.710 --> 00:08:16.720 align:start position:0%
+board for the game Battleship, which, if
+ 
+
+00:08:16.720 --> 00:08:18.110 align:start position:0%
+board for the game Battleship, which, if
+you've<00:08:16.800><c> ever</c><00:08:16.960><c> played,</c><00:08:17.200><c> is</c><00:08:17.360><c> a</c><00:08:17.600><c> game</c><00:08:17.960><c> that</c><00:08:18.040><c> is</c>
+
+00:08:18.110 --> 00:08:18.120 align:start position:0%
+you've ever played, is a game that is
+ 
+
+00:08:18.120 --> 00:08:21.190 align:start position:0%
+you've ever played, is a game that is
+played<00:08:18.320><c> with</c><00:08:18.480><c> pegs</c><00:08:18.840><c> on</c><00:08:18.960><c> a</c><00:08:19.000><c> 10</c><00:08:19.400><c> by</c><00:08:19.600><c> 10</c><00:08:20.120><c> grid,</c><00:08:21.080><c> you</c>
+
+00:08:21.190 --> 00:08:21.200 align:start position:0%
+played with pegs on a 10 by 10 grid, you
+ 
+
+00:08:21.200 --> 00:08:22.630 align:start position:0%
+played with pegs on a 10 by 10 grid, you
+could<00:08:21.360><c> create</c><00:08:21.920><c> an</c><00:08:22.000><c> array</c><00:08:22.200><c> like</c><00:08:22.360><c> this.</c><00:08:22.560><c> You</c>
+
+00:08:22.630 --> 00:08:22.640 align:start position:0%
+could create an array like this. You
+ 
+
+00:08:22.640 --> 00:08:25.590 align:start position:0%
+could create an array like this. You
+could<00:08:22.800><c> say</c><00:08:22.960><c> bool</c><00:08:23.920><c> battleship</c><00:08:24.920><c> square</c><00:08:25.240><c> bracket</c>
+
+00:08:25.590 --> 00:08:25.600 align:start position:0%
+could say bool battleship square bracket
+ 
+
+00:08:25.600 --> 00:08:28.030 align:start position:0%
+could say bool battleship square bracket
+10<00:08:26.120><c> close</c><00:08:26.360><c> square</c><00:08:26.520><c> bracket</c><00:08:27.440><c> square</c><00:08:27.680><c> bracket</c>
+
+00:08:28.030 --> 00:08:28.040 align:start position:0%
+10 close square bracket square bracket
+ 
+
+00:08:28.040 --> 00:08:30.030 align:start position:0%
+10 close square bracket square bracket
+10<00:08:28.480><c> close</c><00:08:28.680><c> square</c><00:08:28.840><c> bracket.</c><00:08:29.720><c> And</c><00:08:29.840><c> then,</c><00:08:29.960><c> you</c>
+
+00:08:30.030 --> 00:08:30.040 align:start position:0%
+10 close square bracket. And then, you
+ 
+
+00:08:30.040 --> 00:08:31.470 align:start position:0%
+10 close square bracket. And then, you
+can<00:08:30.200><c> choose</c><00:08:30.560><c> to</c><00:08:30.680><c> interpret</c><00:08:31.080><c> this</c><00:08:31.280><c> in</c><00:08:31.360><c> your</c>
+
+00:08:31.470 --> 00:08:31.480 align:start position:0%
+can choose to interpret this in your
+ 
+
+00:08:31.480 --> 00:08:35.709 align:start position:0%
+can choose to interpret this in your
+mind<00:08:32.120><c> as</c><00:08:32.280><c> a</c><00:08:32.360><c> 10</c><00:08:32.800><c> by</c><00:08:33.000><c> 10</c><00:08:33.520><c> grid</c><00:08:34.440><c> of</c><00:08:34.599><c> cells.</c><00:08:35.599><c> Now,</c>
+
+00:08:35.709 --> 00:08:35.719 align:start position:0%
+mind as a 10 by 10 grid of cells. Now,
+ 
+
+00:08:35.719 --> 00:08:37.510 align:start position:0%
+mind as a 10 by 10 grid of cells. Now,
+in<00:08:35.800><c> fact,</c><00:08:36.039><c> in</c><00:08:36.159><c> memory,</c><00:08:36.520><c> it</c><00:08:36.680><c> really</c><00:08:36.919><c> does</c><00:08:37.240><c> just</c>
+
+00:08:37.510 --> 00:08:37.520 align:start position:0%
+in fact, in memory, it really does just
+ 
+
+00:08:37.520 --> 00:08:40.310 align:start position:0%
+in fact, in memory, it really does just
+remain<00:08:37.840><c> a</c><00:08:37.919><c> 100-element</c><00:08:39.360><c> single-dimensional</c>
+
+00:08:40.310 --> 00:08:40.320 align:start position:0%
+remain a 100-element single-dimensional
+ 
+
+00:08:40.320 --> 00:08:41.430 align:start position:0%
+remain a 100-element single-dimensional
+array.
+
+00:08:41.430 --> 00:08:41.440 align:start position:0%
+array.
+ 
+
+00:08:41.440 --> 00:08:42.589 align:start position:0%
+array.
+Um
+
+00:08:42.589 --> 00:08:42.599 align:start position:0%
+Um
+ 
+
+00:08:42.599 --> 00:08:44.350 align:start position:0%
+Um
+and<00:08:42.719><c> this</c><00:08:42.960><c> this</c><00:08:43.200><c> in</c><00:08:43.320><c> fact</c><00:08:43.479><c> goes</c><00:08:43.719><c> for</c><00:08:44.000><c> if</c><00:08:44.200><c> you</c>
+
+00:08:44.350 --> 00:08:44.360 align:start position:0%
+and this this in fact goes for if you
+ 
+
+00:08:44.360 --> 00:08:46.030 align:start position:0%
+and this this in fact goes for if you
+have<00:08:44.600><c> three</c><00:08:44.800><c> dimensions</c><00:08:45.280><c> or</c><00:08:45.360><c> four</c><00:08:45.640><c> or</c><00:08:45.720><c> five,</c>
+
+00:08:46.030 --> 00:08:46.040 align:start position:0%
+have three dimensions or four or five,
+ 
+
+00:08:46.040 --> 00:08:48.190 align:start position:0%
+have three dimensions or four or five,
+it<00:08:46.160><c> really</c><00:08:46.360><c> just</c><00:08:46.600><c> does</c><00:08:46.760><c> become</c><00:08:47.440><c> multiply</c><00:08:48.000><c> all</c>
+
+00:08:48.190 --> 00:08:48.200 align:start position:0%
+it really just does become multiply all
+ 
+
+00:08:48.200 --> 00:08:50.310 align:start position:0%
+it really just does become multiply all
+of<00:08:48.360><c> the</c><00:08:48.600><c> indices</c><00:08:49.520><c> or</c><00:08:49.680><c> all</c><00:08:49.800><c> of</c><00:08:49.880><c> the</c><00:08:50.000><c> size</c>
+
+00:08:50.310 --> 00:08:50.320 align:start position:0%
+of the indices or all of the size
+ 
+
+00:08:50.320 --> 00:08:51.750 align:start position:0%
+of the indices or all of the size
+specifiers<00:08:50.880><c> together,</c><00:08:51.240><c> and</c><00:08:51.360><c> you</c><00:08:51.400><c> just</c><00:08:51.560><c> get</c><00:08:51.680><c> a</c>
+
+00:08:51.750 --> 00:08:51.760 align:start position:0%
+specifiers together, and you just get a
+ 
+
+00:08:51.760 --> 00:08:53.710 align:start position:0%
+specifiers together, and you just get a
+one-dimensional<00:08:52.360><c> array</c><00:08:52.560><c> of</c><00:08:52.640><c> that</c><00:08:52.880><c> size.</c><00:08:53.600><c> But</c>
+
+00:08:53.710 --> 00:08:53.720 align:start position:0%
+one-dimensional array of that size. But
+ 
+
+00:08:53.720 --> 00:08:55.150 align:start position:0%
+one-dimensional array of that size. But
+in<00:08:53.800><c> terms</c><00:08:54.040><c> of</c><00:08:54.240><c> organization</c><00:08:55.000><c> and</c>
+
+00:08:55.150 --> 00:08:55.160 align:start position:0%
+in terms of organization and
+ 
+
+00:08:55.160 --> 00:08:57.270 align:start position:0%
+in terms of organization and
+visualization<00:08:55.840><c> and</c><00:08:55.960><c> human</c><00:08:56.280><c> perception,</c><00:08:57.200><c> it</c>
+
+00:08:57.270 --> 00:08:57.280 align:start position:0%
+visualization and human perception, it
+ 
+
+00:08:57.280 --> 00:08:59.030 align:start position:0%
+visualization and human perception, it
+can<00:08:57.400><c> be</c><00:08:57.520><c> a</c><00:08:57.600><c> lot</c><00:08:57.920><c> easier</c><00:08:58.200><c> to</c><00:08:58.360><c> work</c><00:08:58.640><c> with</c><00:08:58.800><c> a</c><00:08:58.880><c> game</c>
+
+00:08:59.030 --> 00:08:59.040 align:start position:0%
+can be a lot easier to work with a game
+ 
+
+00:08:59.040 --> 00:09:00.470 align:start position:0%
+can be a lot easier to work with a game
+like<00:08:59.120><c> Tic-Tac-Toe</c><00:08:59.640><c> or</c><00:08:59.720><c> Battleship</c><00:09:00.400><c> or</c>
+
+00:09:00.470 --> 00:09:00.480 align:start position:0%
+like Tic-Tac-Toe or Battleship or
+ 
+
+00:09:00.480 --> 00:09:05.470 align:start position:0%
+like Tic-Tac-Toe or Battleship or
+something<00:09:00.800><c> like</c><00:09:00.960><c> that.</c><00:09:01.800><c> Um</c>
+
+00:09:05.470 --> 00:09:05.480 align:start position:0%
+ 
+ 
+
+00:09:05.480 --> 00:09:06.870 align:start position:0%
+ 
+It's<00:09:05.600><c> a</c><00:09:05.640><c> great</c><00:09:05.920><c> abstraction</c><00:09:06.600><c> instead</c><00:09:06.800><c> of</c>
+
+00:09:06.870 --> 00:09:06.880 align:start position:0%
+It's a great abstraction instead of
+ 
+
+00:09:06.880 --> 00:09:08.230 align:start position:0%
+It's a great abstraction instead of
+having<00:09:07.040><c> to</c><00:09:07.160><c> think</c><00:09:07.360><c> about</c><00:09:07.600><c> a</c><00:09:07.640><c> Tic-Tac-Toe</c>
+
+00:09:08.230 --> 00:09:08.240 align:start position:0%
+having to think about a Tic-Tac-Toe
+ 
+
+00:09:08.240 --> 00:09:10.030 align:start position:0%
+having to think about a Tic-Tac-Toe
+board<00:09:08.480><c> as</c><00:09:08.560><c> a</c><00:09:08.640><c> line</c><00:09:09.080><c> of</c><00:09:09.160><c> nine</c><00:09:09.440><c> squares,</c><00:09:09.920><c> or</c><00:09:10.000><c> a</c>
+
+00:09:10.030 --> 00:09:10.040 align:start position:0%
+board as a line of nine squares, or a
+ 
+
+00:09:10.040 --> 00:09:12.630 align:start position:0%
+board as a line of nine squares, or a
+Battleship<00:09:10.640><c> board</c><00:09:10.880><c> as</c><00:09:11.000><c> a</c><00:09:11.120><c> line</c><00:09:11.520><c> of</c><00:09:11.920><c> 100</c>
+
+00:09:12.630 --> 00:09:12.640 align:start position:0%
+Battleship board as a line of 100
+ 
+
+00:09:12.640 --> 00:09:13.750 align:start position:0%
+Battleship board as a line of 100
+squares.
+
+00:09:13.750 --> 00:09:13.760 align:start position:0%
+squares.
+ 
+
+00:09:13.760 --> 00:09:15.430 align:start position:0%
+squares.
+Um<00:09:13.880><c> a</c><00:09:13.960><c> 10</c><00:09:14.160><c> by</c><00:09:14.280><c> 10</c><00:09:14.520><c> grid</c><00:09:14.800><c> or</c><00:09:14.880><c> three</c><00:09:15.040><c> by</c><00:09:15.200><c> three</c>
+
+00:09:15.430 --> 00:09:15.440 align:start position:0%
+Um a 10 by 10 grid or three by three
+ 
+
+00:09:15.440 --> 00:09:16.910 align:start position:0%
+Um a 10 by 10 grid or three by three
+grid<00:09:15.760><c> is</c><00:09:15.880><c> probably</c><00:09:16.120><c> a</c><00:09:16.160><c> lot</c><00:09:16.360><c> more</c><00:09:16.560><c> easy</c><00:09:16.800><c> to</c>
+
+00:09:16.910 --> 00:09:16.920 align:start position:0%
+grid is probably a lot more easy to
+ 
+
+00:09:16.920 --> 00:09:19.910 align:start position:0%
+grid is probably a lot more easy to
+perceive.
+
+00:09:19.910 --> 00:09:19.920 align:start position:0%
+ 
+ 
+
+00:09:19.920 --> 00:09:21.710 align:start position:0%
+ 
+Now,<00:09:20.640><c> something</c><00:09:20.960><c> really</c><00:09:21.160><c> important</c><00:09:21.560><c> about</c>
+
+00:09:21.710 --> 00:09:21.720 align:start position:0%
+Now, something really important about
+ 
+
+00:09:21.720 --> 00:09:24.230 align:start position:0%
+Now, something really important about
+arrays.<00:09:22.400><c> We</c><00:09:22.520><c> can</c><00:09:22.680><c> treat</c><00:09:23.280><c> each</c><00:09:23.600><c> individual</c>
+
+00:09:24.230 --> 00:09:24.240 align:start position:0%
+arrays. We can treat each individual
+ 
+
+00:09:24.240 --> 00:09:26.470 align:start position:0%
+arrays. We can treat each individual
+element<00:09:24.640><c> of</c><00:09:24.720><c> the</c><00:09:24.840><c> array</c><00:09:25.440><c> as</c><00:09:25.600><c> a</c><00:09:25.640><c> variable.</c><00:09:26.360><c> We</c>
+
+00:09:26.470 --> 00:09:26.480 align:start position:0%
+element of the array as a variable. We
+ 
+
+00:09:26.480 --> 00:09:27.830 align:start position:0%
+element of the array as a variable. We
+saw<00:09:26.640><c> that</c><00:09:26.800><c> earlier</c><00:09:27.080><c> when</c><00:09:27.200><c> we</c><00:09:27.320><c> were</c><00:09:27.400><c> assigning</c>
+
+00:09:27.830 --> 00:09:27.840 align:start position:0%
+saw that earlier when we were assigning
+ 
+
+00:09:27.840 --> 00:09:29.510 align:start position:0%
+saw that earlier when we were assigning
+the<00:09:27.920><c> value</c><00:09:28.240><c> true</c><00:09:28.640><c> to</c><00:09:28.760><c> certain</c><00:09:29.000><c> booleans</c><00:09:29.400><c> or</c>
+
+00:09:29.510 --> 00:09:29.520 align:start position:0%
+the value true to certain booleans or
+ 
+
+00:09:29.520 --> 00:09:32.390 align:start position:0%
+the value true to certain booleans or
+testing<00:09:29.920><c> them</c><00:09:30.120><c> in</c><00:09:30.800><c> uh</c><00:09:31.000><c> conditionals.</c>
+
+00:09:32.390 --> 00:09:32.400 align:start position:0%
+testing them in uh conditionals.
+ 
+
+00:09:32.400 --> 00:09:34.510 align:start position:0%
+testing them in uh conditionals.
+But<00:09:32.480><c> we</c><00:09:32.600><c> can't</c><00:09:32.960><c> treat</c><00:09:33.280><c> entire</c><00:09:33.920><c> arrays</c>
+
+00:09:34.510 --> 00:09:34.520 align:start position:0%
+But we can't treat entire arrays
+ 
+
+00:09:34.520 --> 00:09:36.710 align:start position:0%
+But we can't treat entire arrays
+themselves<00:09:35.400><c> as</c><00:09:35.560><c> variables.</c><00:09:36.080><c> We</c><00:09:36.200><c> cannot,</c><00:09:36.600><c> for</c>
+
+00:09:36.710 --> 00:09:36.720 align:start position:0%
+themselves as variables. We cannot, for
+ 
+
+00:09:36.720 --> 00:09:39.750 align:start position:0%
+themselves as variables. We cannot, for
+example,<00:09:37.120><c> assign</c><00:09:38.160><c> one</c><00:09:38.440><c> array</c><00:09:38.920><c> to</c><00:09:39.200><c> another</c>
+
+00:09:39.750 --> 00:09:39.760 align:start position:0%
+example, assign one array to another
+ 
+
+00:09:39.760 --> 00:09:43.030 align:start position:0%
+example, assign one array to another
+array<00:09:40.760><c> using</c><00:09:41.160><c> the</c><00:09:41.320><c> assignment</c><00:09:41.880><c> operator.</c>
+
+00:09:43.030 --> 00:09:43.040 align:start position:0%
+array using the assignment operator.
+ 
+
+00:09:43.040 --> 00:09:44.750 align:start position:0%
+array using the assignment operator.
+It's<00:09:43.200><c> not</c><00:09:43.440><c> legal</c><00:09:43.800><c> C.</c>
+
+00:09:44.750 --> 00:09:44.760 align:start position:0%
+It's not legal C.
+ 
+
+00:09:44.760 --> 00:09:46.550 align:start position:0%
+It's not legal C.
+If<00:09:44.840><c> we</c><00:09:44.920><c> want</c><00:09:45.080><c> to,</c><00:09:45.240><c> for</c><00:09:45.360><c> example,</c><00:09:45.800><c> which</c><00:09:46.440><c> what</c>
+
+00:09:46.550 --> 00:09:46.560 align:start position:0%
+If we want to, for example, which what
+ 
+
+00:09:46.560 --> 00:09:48.030 align:start position:0%
+If we want to, for example, which what
+we<00:09:46.640><c> would</c><00:09:46.760><c> be</c><00:09:46.840><c> doing</c><00:09:47.080><c> in</c><00:09:47.200><c> the</c><00:09:47.320><c> in</c><00:09:47.480><c> that</c><00:09:47.720><c> example</c>
+
+00:09:48.030 --> 00:09:48.040 align:start position:0%
+we would be doing in the in that example
+ 
+
+00:09:48.040 --> 00:09:50.270 align:start position:0%
+we would be doing in the in that example
+would<00:09:48.120><c> be</c><00:09:48.240><c> to</c><00:09:48.640><c> copy</c><00:09:49.040><c> one</c><00:09:49.200><c> array</c><00:09:49.400><c> into</c><00:09:49.600><c> another.</c>
+
+00:09:50.270 --> 00:09:50.280 align:start position:0%
+would be to copy one array into another.
+ 
+
+00:09:50.280 --> 00:09:52.110 align:start position:0%
+would be to copy one array into another.
+If<00:09:50.400><c> we</c><00:09:50.520><c> want</c><00:09:50.720><c> to</c><00:09:50.800><c> do</c><00:09:51.000><c> that,</c><00:09:51.680><c> we</c><00:09:51.800><c> actually</c><00:09:52.000><c> need</c>
+
+00:09:52.110 --> 00:09:52.120 align:start position:0%
+If we want to do that, we actually need
+ 
+
+00:09:52.120 --> 00:09:54.190 align:start position:0%
+If we want to do that, we actually need
+to<00:09:52.240><c> use</c><00:09:52.400><c> a</c><00:09:52.480><c> loop</c><00:09:52.920><c> to</c><00:09:53.040><c> copy</c><00:09:53.440><c> over</c><00:09:53.920><c> each</c>
+
+00:09:54.190 --> 00:09:54.200 align:start position:0%
+to use a loop to copy over each
+ 
+
+00:09:54.200 --> 00:09:56.950 align:start position:0%
+to use a loop to copy over each
+individual<00:09:54.920><c> element</c><00:09:55.800><c> one</c><00:09:56.040><c> at</c><00:09:56.160><c> a</c><00:09:56.200><c> time.</c><00:09:56.880><c> I</c>
+
+00:09:56.950 --> 00:09:56.960 align:start position:0%
+individual element one at a time. I
+ 
+
+00:09:56.960 --> 00:09:58.830 align:start position:0%
+individual element one at a time. I
+know,<00:09:57.080><c> it's</c><00:09:57.240><c> a</c><00:09:57.280><c> little</c><00:09:57.400><c> time</c><00:09:57.600><c> consuming.</c>
+
+00:09:58.830 --> 00:09:58.840 align:start position:0%
+know, it's a little time consuming.
+ 
+
+00:09:58.840 --> 00:10:00.630 align:start position:0%
+know, it's a little time consuming.
+So,<00:09:58.960><c> for</c><00:09:59.040><c> example,</c><00:09:59.360><c> if</c><00:09:59.480><c> we</c><00:09:59.600><c> had</c><00:09:59.960><c> this</c><00:10:00.280><c> line</c><00:10:00.520><c> of</c>
+
+00:10:00.630 --> 00:10:00.640 align:start position:0%
+So, for example, if we had this line of
+ 
+
+00:10:00.640 --> 00:10:02.270 align:start position:0%
+So, for example, if we had this line of
+code<00:10:01.000><c> or</c><00:10:01.120><c> these</c><00:10:01.360><c> couple</c><00:10:01.600><c> lines</c><00:10:01.840><c> of</c><00:10:01.920><c> code,</c>
+
+00:10:02.270 --> 00:10:02.280 align:start position:0%
+code or these couple lines of code,
+ 
+
+00:10:02.280 --> 00:10:04.190 align:start position:0%
+code or these couple lines of code,
+would<00:10:02.440><c> this</c><00:10:02.680><c> work?</c>
+
+00:10:04.190 --> 00:10:04.200 align:start position:0%
+would this work?
+ 
+
+00:10:04.200 --> 00:10:05.510 align:start position:0%
+would this work?
+Well,<00:10:04.480><c> no,</c><00:10:04.760><c> it</c><00:10:04.880><c> wouldn't,</c><00:10:05.160><c> right?</c><00:10:05.320><c> Because</c>
+
+00:10:05.510 --> 00:10:05.520 align:start position:0%
+Well, no, it wouldn't, right? Because
+ 
+
+00:10:05.520 --> 00:10:08.470 align:start position:0%
+Well, no, it wouldn't, right? Because
+we're<00:10:05.600><c> trying</c><00:10:05.960><c> to</c><00:10:06.080><c> assign</c><00:10:06.600><c> foo</c><00:10:07.040><c> to</c><00:10:07.160><c> bar.</c>
+
+00:10:08.470 --> 00:10:08.480 align:start position:0%
+we're trying to assign foo to bar.
+ 
+
+00:10:08.480 --> 00:10:09.590 align:start position:0%
+we're trying to assign foo to bar.
+That's<00:10:08.680><c> not</c><00:10:08.800><c> going</c><00:10:08.920><c> to</c><00:10:09.000><c> work</c><00:10:09.240><c> cuz</c><00:10:09.400><c> it's</c><00:10:09.520><c> an</c>
+
+00:10:09.590 --> 00:10:09.600 align:start position:0%
+That's not going to work cuz it's an
+ 
+
+00:10:09.600 --> 00:10:11.630 align:start position:0%
+That's not going to work cuz it's an
+array<00:10:09.920><c> and</c><00:10:10.040><c> we</c><00:10:10.120><c> just</c><00:10:10.360><c> described</c><00:10:10.800><c> that</c><00:10:11.000><c> that's</c>
+
+00:10:11.630 --> 00:10:11.640 align:start position:0%
+array and we just described that that's
+ 
+
+00:10:11.640 --> 00:10:13.230 align:start position:0%
+array and we just described that that's
+not<00:10:11.840><c> legal</c><00:10:12.080><c> C.</c>
+
+00:10:13.230 --> 00:10:13.240 align:start position:0%
+not legal C.
+ 
+
+00:10:13.240 --> 00:10:14.950 align:start position:0%
+not legal C.
+Instead,<00:10:13.600><c> if</c><00:10:13.680><c> we</c><00:10:13.760><c> want</c><00:10:13.880><c> to</c><00:10:13.960><c> copy</c><00:10:14.280><c> the</c><00:10:14.400><c> contents</c>
+
+00:10:14.950 --> 00:10:14.960 align:start position:0%
+Instead, if we want to copy the contents
+ 
+
+00:10:14.960 --> 00:10:16.750 align:start position:0%
+Instead, if we want to copy the contents
+of<00:10:15.320><c> foo</c><00:10:15.680><c> into</c><00:10:16.000><c> bar,</c><00:10:16.360><c> which</c><00:10:16.480><c> is</c><00:10:16.560><c> what</c><00:10:16.640><c> we're</c>
+
+00:10:16.750 --> 00:10:16.760 align:start position:0%
+of foo into bar, which is what we're
+ 
+
+00:10:16.760 --> 00:10:18.750 align:start position:0%
+of foo into bar, which is what we're
+trying<00:10:17.080><c> to</c><00:10:17.160><c> do</c><00:10:17.320><c> here,</c><00:10:18.200><c> uh</c><00:10:18.360><c> we</c><00:10:18.480><c> would</c><00:10:18.600><c> need</c><00:10:18.720><c> a</c>
+
+00:10:18.750 --> 00:10:18.760 align:start position:0%
+trying to do here, uh we would need a
+ 
+
+00:10:18.760 --> 00:10:20.910 align:start position:0%
+trying to do here, uh we would need a
+syntax<00:10:19.240><c> like</c><00:10:19.440><c> this.</c><00:10:20.120><c> We</c><00:10:20.240><c> have</c><00:10:20.360><c> a</c><00:10:20.440><c> for</c><00:10:20.760><c> loop</c>
+
+00:10:20.910 --> 00:10:20.920 align:start position:0%
+syntax like this. We have a for loop
+ 
+
+00:10:20.920 --> 00:10:23.150 align:start position:0%
+syntax like this. We have a for loop
+that<00:10:21.040><c> goes</c><00:10:21.160><c> from</c><00:10:21.440><c> j</c><00:10:21.720><c> is</c><00:10:21.880><c> equal</c><00:10:22.080><c> to</c><00:10:22.160><c> zero</c><00:10:22.880><c> up</c><00:10:23.040><c> to</c>
+
+00:10:23.150 --> 00:10:23.160 align:start position:0%
+that goes from j is equal to zero up to
+ 
+
+00:10:23.160 --> 00:10:24.270 align:start position:0%
+that goes from j is equal to zero up to
+five
+
+00:10:24.270 --> 00:10:24.280 align:start position:0%
+five
+ 
+
+00:10:24.280 --> 00:10:25.990 align:start position:0%
+five
+and<00:10:24.600><c> we</c><00:10:24.720><c> increment</c><00:10:25.080><c> j</c><00:10:25.280><c> on</c><00:10:25.400><c> every</c><00:10:25.600><c> iteration</c><00:10:25.960><c> of</c>
+
+00:10:25.990 --> 00:10:26.000 align:start position:0%
+and we increment j on every iteration of
+ 
+
+00:10:26.000 --> 00:10:28.550 align:start position:0%
+and we increment j on every iteration of
+the<00:10:26.080><c> loop</c><00:10:26.360><c> and</c><00:10:26.480><c> assign</c><00:10:27.280><c> elements</c><00:10:27.680><c> like</c><00:10:27.840><c> that.</c>
+
+00:10:28.550 --> 00:10:28.560 align:start position:0%
+the loop and assign elements like that.
+ 
+
+00:10:28.560 --> 00:10:32.150 align:start position:0%
+the loop and assign elements like that.
+This<00:10:28.840><c> would</c><00:10:29.000><c> result</c><00:10:29.440><c> in</c><00:10:30.040><c> bar</c><00:10:30.880><c> also</c><00:10:31.160><c> being</c><00:10:31.600><c> 1</c><00:10:31.920><c> 2</c>
+
+00:10:32.150 --> 00:10:32.160 align:start position:0%
+This would result in bar also being 1 2
+ 
+
+00:10:32.160 --> 00:10:34.870 align:start position:0%
+This would result in bar also being 1 2
+3<00:10:32.440><c> 4</c><00:10:32.720><c> 5,</c><00:10:33.480><c> but</c><00:10:33.600><c> we</c><00:10:33.720><c> have</c><00:10:33.920><c> to</c><00:10:34.000><c> do</c><00:10:34.120><c> it</c><00:10:34.320><c> this</c><00:10:34.520><c> very</c>
+
+00:10:34.870 --> 00:10:34.880 align:start position:0%
+3 4 5, but we have to do it this very
+ 
+
+00:10:34.880 --> 00:10:37.310 align:start position:0%
+3 4 5, but we have to do it this very
+slow<00:10:35.480><c> element</c><00:10:35.840><c> by</c><00:10:36.000><c> element</c><00:10:36.400><c> way</c><00:10:36.840><c> instead</c><00:10:37.160><c> of</c>
+
+00:10:37.310 --> 00:10:37.320 align:start position:0%
+slow element by element way instead of
+ 
+
+00:10:37.320 --> 00:10:40.150 align:start position:0%
+slow element by element way instead of
+by<00:10:38.160><c> just</c><00:10:38.360><c> copying</c><00:10:38.720><c> the</c><00:10:38.800><c> entire</c><00:10:39.160><c> array.</c>
+
+00:10:40.150 --> 00:10:40.160 align:start position:0%
+by just copying the entire array.
+ 
+
+00:10:40.160 --> 00:10:41.390 align:start position:0%
+by just copying the entire array.
+In<00:10:40.320><c> other</c><00:10:40.480><c> programming</c><00:10:40.840><c> languages,</c><00:10:41.240><c> more</c>
+
+00:10:41.390 --> 00:10:41.400 align:start position:0%
+In other programming languages, more
+ 
+
+00:10:41.400 --> 00:10:43.390 align:start position:0%
+In other programming languages, more
+modern<00:10:41.720><c> ones,</c><00:10:42.160><c> you</c><00:10:42.280><c> can</c><00:10:42.640><c> in</c><00:10:42.760><c> fact</c><00:10:43.080><c> do</c><00:10:43.240><c> this</c>
+
+00:10:43.390 --> 00:10:43.400 align:start position:0%
+modern ones, you can in fact do this
+ 
+
+00:10:43.400 --> 00:10:46.350 align:start position:0%
+modern ones, you can in fact do this
+that<00:10:43.640><c> simple</c><00:10:44.160><c> equals</c><00:10:44.840><c> syntax,</c><00:10:45.720><c> but</c><00:10:45.920><c> C,</c>
+
+00:10:46.350 --> 00:10:46.360 align:start position:0%
+that simple equals syntax, but C,
+ 
+
+00:10:46.360 --> 00:10:47.710 align:start position:0%
+that simple equals syntax, but C,
+unfortunately,<00:10:47.120><c> we're</c><00:10:47.200><c> not</c><00:10:47.320><c> allowed</c><00:10:47.520><c> to</c><00:10:47.600><c> do</c>
+
+00:10:47.710 --> 00:10:47.720 align:start position:0%
+unfortunately, we're not allowed to do
+ 
+
+00:10:47.720 --> 00:10:49.590 align:start position:0%
+unfortunately, we're not allowed to do
+that.
+
+00:10:49.590 --> 00:10:49.600 align:start position:0%
+that.
+ 
+
+00:10:49.600 --> 00:10:50.750 align:start position:0%
+that.
+Now,
+
+00:10:50.750 --> 00:10:50.760 align:start position:0%
+Now,
+ 
+
+00:10:50.760 --> 00:10:51.990 align:start position:0%
+Now,
+there's<00:10:50.960><c> one</c><00:10:51.200><c> other</c><00:10:51.560><c> thing</c><00:10:51.800><c> I</c><00:10:51.840><c> want</c><00:10:51.960><c> to</c>
+
+00:10:51.990 --> 00:10:52.000 align:start position:0%
+there's one other thing I want to
+ 
+
+00:10:52.000 --> 00:10:53.110 align:start position:0%
+there's one other thing I want to
+mention<00:10:52.240><c> about</c><00:10:52.480><c> arrays</c><00:10:52.800><c> that</c><00:10:52.880><c> can</c><00:10:52.960><c> be</c><00:10:53.040><c> a</c>
+
+00:10:53.110 --> 00:10:53.120 align:start position:0%
+mention about arrays that can be a
+ 
+
+00:10:53.120 --> 00:10:54.670 align:start position:0%
+mention about arrays that can be a
+little<00:10:53.320><c> bit</c><00:10:53.480><c> tricky</c><00:10:54.000><c> the</c><00:10:54.080><c> first</c><00:10:54.360><c> time</c><00:10:54.560><c> that</c>
+
+00:10:54.670 --> 00:10:54.680 align:start position:0%
+little bit tricky the first time that
+ 
+
+00:10:54.680 --> 00:10:56.110 align:start position:0%
+little bit tricky the first time that
+you<00:10:54.760><c> work</c><00:10:54.960><c> with</c><00:10:55.080><c> them.</c>
+
+00:10:56.110 --> 00:10:56.120 align:start position:0%
+you work with them.
+ 
+
+00:10:56.120 --> 00:10:58.510 align:start position:0%
+you work with them.
+We<00:10:56.240><c> discussed</c><00:10:57.280><c> uh</c><00:10:57.440><c> in</c><00:10:57.640><c> a</c><00:10:57.760><c> video</c><00:10:58.200><c> about</c>
+
+00:10:58.510 --> 00:10:58.520 align:start position:0%
+We discussed uh in a video about
+ 
+
+00:10:58.520 --> 00:11:01.750 align:start position:0%
+We discussed uh in a video about
+variable<00:10:59.000><c> scope</c><00:10:59.960><c> that</c><00:11:00.160><c> most</c><00:11:00.560><c> variables</c><00:11:01.000><c> in</c><00:11:01.120><c> C,</c>
+
+00:11:01.750 --> 00:11:01.760 align:start position:0%
+variable scope that most variables in C,
+ 
+
+00:11:01.760 --> 00:11:03.150 align:start position:0%
+variable scope that most variables in C,
+when<00:11:01.920><c> you</c><00:11:02.040><c> call</c><00:11:02.320><c> them</c><00:11:02.440><c> in</c><00:11:02.560><c> functions,</c><00:11:03.000><c> are</c>
+
+00:11:03.150 --> 00:11:03.160 align:start position:0%
+when you call them in functions, are
+ 
+
+00:11:03.160 --> 00:11:05.470 align:start position:0%
+when you call them in functions, are
+passed<00:11:03.640><c> by</c><00:11:03.920><c> value.</c><00:11:05.040><c> Do</c><00:11:05.080><c> you</c><00:11:05.160><c> remember</c><00:11:05.320><c> what</c><00:11:05.400><c> it</c>
+
+00:11:05.470 --> 00:11:05.480 align:start position:0%
+passed by value. Do you remember what it
+ 
+
+00:11:05.480 --> 00:11:08.710 align:start position:0%
+passed by value. Do you remember what it
+means<00:11:05.720><c> to</c><00:11:05.839><c> pass</c><00:11:06.120><c> something</c><00:11:06.400><c> by</c><00:11:06.560><c> value?</c>
+
+00:11:08.710 --> 00:11:08.720 align:start position:0%
+means to pass something by value?
+ 
+
+00:11:08.720 --> 00:11:11.070 align:start position:0%
+means to pass something by value?
+It<00:11:08.800><c> means</c><00:11:08.960><c> we're</c><00:11:09.040><c> making</c><00:11:09.240><c> a</c><00:11:09.320><c> copy</c><00:11:10.440><c> of</c><00:11:10.600><c> the</c>
+
+00:11:11.070 --> 00:11:11.080 align:start position:0%
+It means we're making a copy of the
+ 
+
+00:11:11.080 --> 00:11:13.030 align:start position:0%
+It means we're making a copy of the
+variable<00:11:11.440><c> that's</c><00:11:11.640><c> being</c><00:11:11.839><c> passed</c><00:11:12.120><c> in.</c><00:11:12.640><c> The</c>
+
+00:11:13.030 --> 00:11:13.040 align:start position:0%
+variable that's being passed in. The
+ 
+
+00:11:13.040 --> 00:11:15.030 align:start position:0%
+variable that's being passed in. The
+callee<00:11:14.040><c> function,</c><00:11:14.400><c> the</c><00:11:14.480><c> function</c><00:11:14.720><c> that's</c>
+
+00:11:15.030 --> 00:11:15.040 align:start position:0%
+callee function, the function that's
+ 
+
+00:11:15.040 --> 00:11:17.110 align:start position:0%
+callee function, the function that's
+receiving<00:11:15.560><c> the</c><00:11:15.640><c> variable,</c><00:11:16.440><c> doesn't</c><00:11:16.800><c> get</c><00:11:17.000><c> the</c>
+
+00:11:17.110 --> 00:11:17.120 align:start position:0%
+receiving the variable, doesn't get the
+ 
+
+00:11:17.120 --> 00:11:18.910 align:start position:0%
+receiving the variable, doesn't get the
+variable<00:11:17.480><c> itself.</c><00:11:17.839><c> It</c><00:11:17.920><c> gets</c><00:11:18.080><c> its</c><00:11:18.320><c> own</c><00:11:18.560><c> local</c>
+
+00:11:18.910 --> 00:11:18.920 align:start position:0%
+variable itself. It gets its own local
+ 
+
+00:11:18.920 --> 00:11:20.910 align:start position:0%
+variable itself. It gets its own local
+copy<00:11:19.280><c> of</c><00:11:19.400><c> it</c><00:11:19.520><c> to</c><00:11:19.640><c> work</c><00:11:19.800><c> with.</c>
+
+00:11:20.910 --> 00:11:20.920 align:start position:0%
+copy of it to work with.
+ 
+
+00:11:20.920 --> 00:11:23.190 align:start position:0%
+copy of it to work with.
+Arrays,<00:11:21.760><c> of</c><00:11:21.920><c> course,</c><00:11:22.200><c> do</c><00:11:22.320><c> not</c><00:11:22.600><c> follow</c><00:11:22.960><c> this</c>
+
+00:11:23.190 --> 00:11:23.200 align:start position:0%
+Arrays, of course, do not follow this
+ 
+
+00:11:23.200 --> 00:11:24.150 align:start position:0%
+Arrays, of course, do not follow this
+rule.
+
+00:11:24.150 --> 00:11:24.160 align:start position:0%
+rule.
+ 
+
+00:11:24.160 --> 00:11:26.310 align:start position:0%
+rule.
+Rather,<00:11:24.480><c> we</c><00:11:24.720><c> what</c><00:11:24.839><c> we</c><00:11:25.320><c> call</c><00:11:25.560><c> this</c><00:11:25.760><c> is</c><00:11:25.880><c> passing</c>
+
+00:11:26.310 --> 00:11:26.320 align:start position:0%
+Rather, we what we call this is passing
+ 
+
+00:11:26.320 --> 00:11:30.030 align:start position:0%
+Rather, we what we call this is passing
+by<00:11:26.560><c> reference.</c><00:11:27.680><c> The</c><00:11:27.800><c> callee</c><00:11:28.839><c> actually</c><00:11:29.400><c> does</c>
+
+00:11:30.030 --> 00:11:30.040 align:start position:0%
+by reference. The callee actually does
+ 
+
+00:11:30.040 --> 00:11:32.350 align:start position:0%
+by reference. The callee actually does
+receive<00:11:30.520><c> the</c><00:11:30.680><c> array.</c><00:11:31.440><c> It</c><00:11:31.560><c> does</c><00:11:31.720><c> not</c><00:11:31.960><c> receive</c>
+
+00:11:32.350 --> 00:11:32.360 align:start position:0%
+receive the array. It does not receive
+ 
+
+00:11:32.360 --> 00:11:34.910 align:start position:0%
+receive the array. It does not receive
+its<00:11:32.560><c> own</c><00:11:32.839><c> local</c><00:11:33.160><c> copy</c><00:11:33.520><c> of</c><00:11:33.640><c> it.</c><00:11:34.400><c> And</c><00:11:34.760><c> if</c><00:11:34.839><c> you</c>
+
+00:11:34.910 --> 00:11:34.920 align:start position:0%
+its own local copy of it. And if you
+ 
+
+00:11:34.920 --> 00:11:35.910 align:start position:0%
+its own local copy of it. And if you
+think<00:11:35.080><c> about</c><00:11:35.240><c> it,</c><00:11:35.280><c> this</c><00:11:35.400><c> kind</c><00:11:35.600><c> of</c><00:11:35.680><c> makes</c>
+
+00:11:35.910 --> 00:11:35.920 align:start position:0%
+think about it, this kind of makes
+ 
+
+00:11:35.920 --> 00:11:38.270 align:start position:0%
+think about it, this kind of makes
+sense.<00:11:36.160><c> If</c><00:11:36.240><c> arrays</c><00:11:36.600><c> are</c><00:11:36.680><c> really</c><00:11:37.040><c> large,</c><00:11:38.120><c> it</c>
+
+00:11:38.270 --> 00:11:38.280 align:start position:0%
+sense. If arrays are really large, it
+ 
+
+00:11:38.280 --> 00:11:40.150 align:start position:0%
+sense. If arrays are really large, it
+takes<00:11:38.640><c> so</c><00:11:38.800><c> much</c><00:11:39.040><c> time</c><00:11:39.400><c> and</c><00:11:39.560><c> effort</c><00:11:39.839><c> to</c><00:11:39.920><c> make</c><00:11:40.080><c> a</c>
+
+00:11:40.150 --> 00:11:40.160 align:start position:0%
+takes so much time and effort to make a
+ 
+
+00:11:40.160 --> 00:11:42.670 align:start position:0%
+takes so much time and effort to make a
+copy<00:11:40.680><c> of</c><00:11:40.839><c> an</c><00:11:40.920><c> array</c><00:11:41.320><c> of</c><00:11:41.520><c> 100</c><00:11:41.960><c> or</c><00:11:42.080><c> 1,000</c><00:11:42.600><c> or</c>
+
+00:11:42.670 --> 00:11:42.680 align:start position:0%
+copy of an array of 100 or 1,000 or
+ 
+
+00:11:42.680 --> 00:11:46.150 align:start position:0%
+copy of an array of 100 or 1,000 or
+10,000<00:11:43.480><c> elements</c><00:11:44.560><c> that</c><00:11:44.920><c> it's</c><00:11:45.080><c> not</c><00:11:45.480><c> worth</c><00:11:45.760><c> it</c>
+
+00:11:46.150 --> 00:11:46.160 align:start position:0%
+10,000 elements that it's not worth it
+ 
+
+00:11:46.160 --> 00:11:48.350 align:start position:0%
+10,000 elements that it's not worth it
+for<00:11:46.320><c> a</c><00:11:46.360><c> function</c><00:11:46.800><c> to</c><00:11:46.960><c> receive</c><00:11:47.320><c> a</c><00:11:47.360><c> copy</c><00:11:47.720><c> of</c><00:11:47.800><c> it,</c>
+
+00:11:48.350 --> 00:11:48.360 align:start position:0%
+for a function to receive a copy of it,
+ 
+
+00:11:48.360 --> 00:11:50.350 align:start position:0%
+for a function to receive a copy of it,
+do<00:11:48.520><c> some</c><00:11:48.680><c> work</c><00:11:48.880><c> with</c><00:11:49.040><c> it,</c><00:11:49.360><c> and</c><00:11:49.520><c> then</c><00:11:50.000><c> just</c><00:11:50.200><c> kind</c>
+
+00:11:50.350 --> 00:11:50.360 align:start position:0%
+do some work with it, and then just kind
+ 
+
+00:11:50.360 --> 00:11:51.390 align:start position:0%
+do some work with it, and then just kind
+of<00:11:50.440><c> be</c><00:11:50.520><c> done</c><00:11:50.680><c> with</c><00:11:50.800><c> the</c><00:11:50.880><c> copy.</c><00:11:51.160><c> It</c><00:11:51.200><c> doesn't</c>
+
+00:11:51.390 --> 00:11:51.400 align:start position:0%
+of be done with the copy. It doesn't
+ 
+
+00:11:51.400 --> 00:11:53.270 align:start position:0%
+of be done with the copy. It doesn't
+need<00:11:51.560><c> to</c><00:11:51.839><c> have</c><00:11:52.000><c> it</c><00:11:52.080><c> hanging</c><00:11:52.280><c> around</c><00:11:52.520><c> anymore.</c>
+
+00:11:53.270 --> 00:11:53.280 align:start position:0%
+need to have it hanging around anymore.
+ 
+
+00:11:53.280 --> 00:11:54.430 align:start position:0%
+need to have it hanging around anymore.
+Because<00:11:53.560><c> arrays</c><00:11:53.760><c> are</c><00:11:53.839><c> so</c><00:11:54.000><c> bulky</c><00:11:54.360><c> and</c>
+
+00:11:54.430 --> 00:11:54.440 align:start position:0%
+Because arrays are so bulky and
+ 
+
+00:11:54.440 --> 00:11:55.590 align:start position:0%
+Because arrays are so bulky and
+cumbersome,<00:11:54.800><c> we</c><00:11:54.880><c> just</c><00:11:55.080><c> pass</c><00:11:55.320><c> them</c><00:11:55.440><c> by</c>
+
+00:11:55.590 --> 00:11:55.600 align:start position:0%
+cumbersome, we just pass them by
+ 
+
+00:11:55.600 --> 00:11:58.230 align:start position:0%
+cumbersome, we just pass them by
+reference.<00:11:56.040><c> We</c><00:11:56.120><c> just</c><00:11:56.360><c> trust</c><00:11:57.200><c> that</c><00:11:57.440><c> function</c>
+
+00:11:58.230 --> 00:11:58.240 align:start position:0%
+reference. We just trust that function
+ 
+
+00:11:58.240 --> 00:12:00.550 align:start position:0%
+reference. We just trust that function
+to<00:11:58.680><c> don't</c><00:11:59.080><c> don't</c><00:11:59.240><c> break</c><00:11:59.440><c> anything.</c>
+
+00:12:00.550 --> 00:12:00.560 align:start position:0%
+to don't don't break anything.
+ 
+
+00:12:00.560 --> 00:12:01.150 align:start position:0%
+to don't don't break anything.
+Um
+
+00:12:01.150 --> 00:12:01.160 align:start position:0%
+Um
+ 
+
+00:12:01.160 --> 00:12:02.990 align:start position:0%
+Um
+so,<00:12:01.320><c> it</c><00:12:01.480><c> it</c><00:12:01.640><c> does</c><00:12:01.960><c> actually</c><00:12:02.320><c> get</c><00:12:02.560><c> the</c><00:12:02.680><c> array.</c>
+
+00:12:02.990 --> 00:12:03.000 align:start position:0%
+so, it it does actually get the array.
+ 
+
+00:12:03.000 --> 00:12:05.350 align:start position:0%
+so, it it does actually get the array.
+It<00:12:03.080><c> doesn't</c><00:12:03.360><c> get</c><00:12:03.480><c> its</c><00:12:03.680><c> own</c><00:12:03.960><c> local</c><00:12:04.200><c> copy</c><00:12:04.560><c> of</c><00:12:04.680><c> it.</c>
+
+00:12:05.350 --> 00:12:05.360 align:start position:0%
+It doesn't get its own local copy of it.
+ 
+
+00:12:05.360 --> 00:12:06.870 align:start position:0%
+It doesn't get its own local copy of it.
+So,<00:12:05.560><c> what</c><00:12:05.720><c> does</c><00:12:05.839><c> this</c><00:12:06.000><c> mean</c><00:12:06.440><c> then</c><00:12:06.680><c> when</c><00:12:06.800><c> the</c>
+
+00:12:06.870 --> 00:12:06.880 align:start position:0%
+So, what does this mean then when the
+ 
+
+00:12:06.880 --> 00:12:08.550 align:start position:0%
+So, what does this mean then when the
+callee<00:12:07.280><c> manipulates</c><00:12:08.040><c> elements</c><00:12:08.400><c> of</c><00:12:08.440><c> the</c>
+
+00:12:08.550 --> 00:12:08.560 align:start position:0%
+callee manipulates elements of the
+ 
+
+00:12:08.560 --> 00:12:10.910 align:start position:0%
+callee manipulates elements of the
+array?<00:12:09.160><c> What</c><00:12:09.480><c> happens?</c>
+
+00:12:10.910 --> 00:12:10.920 align:start position:0%
+array? What happens?
+ 
+
+00:12:10.920 --> 00:12:13.110 align:start position:0%
+array? What happens?
+For<00:12:11.040><c> now,</c><00:12:11.240><c> we'll</c><00:12:11.360><c> gloss</c><00:12:11.680><c> over</c><00:12:12.000><c> why</c><00:12:12.400><c> exactly</c>
+
+00:12:13.110 --> 00:12:13.120 align:start position:0%
+For now, we'll gloss over why exactly
+ 
+
+00:12:13.120 --> 00:12:14.950 align:start position:0%
+For now, we'll gloss over why exactly
+this<00:12:13.360><c> happens,</c><00:12:13.760><c> why</c><00:12:14.000><c> arrays</c><00:12:14.400><c> are</c><00:12:14.480><c> passed</c><00:12:14.800><c> by</c>
+
+00:12:14.950 --> 00:12:14.960 align:start position:0%
+this happens, why arrays are passed by
+ 
+
+00:12:14.960 --> 00:12:16.430 align:start position:0%
+this happens, why arrays are passed by
+reference<00:12:15.440><c> and</c><00:12:15.520><c> everything</c><00:12:15.800><c> else</c><00:12:16.000><c> is</c><00:12:16.120><c> passed</c>
+
+00:12:16.430 --> 00:12:16.440 align:start position:0%
+reference and everything else is passed
+ 
+
+00:12:16.440 --> 00:12:17.710 align:start position:0%
+reference and everything else is passed
+by<00:12:16.560><c> value,</c>
+
+00:12:17.710 --> 00:12:17.720 align:start position:0%
+by value,
+ 
+
+00:12:17.720 --> 00:12:19.710 align:start position:0%
+by value,
+uh<00:12:17.920><c> but</c><00:12:18.080><c> we</c><00:12:18.320><c> I</c><00:12:18.400><c> promise</c><00:12:18.760><c> you</c><00:12:18.880><c> we</c><00:12:19.040><c> will</c><00:12:19.280><c> return</c>
+
+00:12:19.710 --> 00:12:19.720 align:start position:0%
+uh but we I promise you we will return
+ 
+
+00:12:19.720 --> 00:12:21.150 align:start position:0%
+uh but we I promise you we will return
+and<00:12:19.880><c> give</c><00:12:20.040><c> you</c><00:12:20.160><c> the</c><00:12:20.280><c> answer</c><00:12:20.560><c> to</c><00:12:20.680><c> this</c><00:12:20.920><c> in</c><00:12:21.080><c> a</c>
+
+00:12:21.150 --> 00:12:21.160 align:start position:0%
+and give you the answer to this in a
+ 
+
+00:12:21.160 --> 00:12:23.829 align:start position:0%
+and give you the answer to this in a
+later<00:12:21.480><c> video.</c>
+
+00:12:23.829 --> 00:12:23.839 align:start position:0%
+later video.
+ 
+
+00:12:23.839 --> 00:12:25.710 align:start position:0%
+later video.
+Here's<00:12:24.120><c> one</c><00:12:24.320><c> more</c><00:12:24.560><c> exercise</c><00:12:25.160><c> for</c><00:12:25.320><c> you</c><00:12:25.400><c> before</c>
+
+00:12:25.710 --> 00:12:25.720 align:start position:0%
+Here's one more exercise for you before
+ 
+
+00:12:25.720 --> 00:12:28.110 align:start position:0%
+Here's one more exercise for you before
+we<00:12:25.880><c> wrap</c><00:12:26.120><c> up</c><00:12:26.280><c> things</c><00:12:26.560><c> on</c><00:12:26.680><c> arrays.</c>
+
+00:12:28.110 --> 00:12:28.120 align:start position:0%
+we wrap up things on arrays.
+ 
+
+00:12:28.120 --> 00:12:29.710 align:start position:0%
+we wrap up things on arrays.
+There's<00:12:28.200><c> a</c><00:12:28.280><c> bunch</c><00:12:28.560><c> of</c><00:12:28.640><c> code</c><00:12:28.920><c> here</c><00:12:29.240><c> that's</c><00:12:29.480><c> not</c>
+
+00:12:29.710 --> 00:12:29.720 align:start position:0%
+There's a bunch of code here that's not
+ 
+
+00:12:29.720 --> 00:12:32.750 align:start position:0%
+There's a bunch of code here that's not
+particularly<00:12:30.240><c> good</c><00:12:30.480><c> style.</c><00:12:31.520><c> Just</c><00:12:32.000><c> to</c><00:12:32.080><c> be</c><00:12:32.400><c> I'll</c>
+
+00:12:32.750 --> 00:12:32.760 align:start position:0%
+particularly good style. Just to be I'll
+ 
+
+00:12:32.760 --> 00:12:34.270 align:start position:0%
+particularly good style. Just to be I'll
+make<00:12:32.960><c> that</c><00:12:33.120><c> caveat.</c><00:12:33.480><c> There's</c><00:12:33.640><c> no</c><00:12:33.760><c> comments</c><00:12:34.200><c> in</c>
+
+00:12:34.270 --> 00:12:34.280 align:start position:0%
+make that caveat. There's no comments in
+ 
+
+00:12:34.280 --> 00:12:36.829 align:start position:0%
+make that caveat. There's no comments in
+here,<00:12:35.160><c> uh</c><00:12:35.240><c> which</c><00:12:35.400><c> is</c><00:12:35.560><c> pretty</c><00:12:35.760><c> bad</c><00:12:36.040><c> form,</c><00:12:36.760><c> but</c>
+
+00:12:36.829 --> 00:12:36.839 align:start position:0%
+here, uh which is pretty bad form, but
+ 
+
+00:12:36.839 --> 00:12:38.030 align:start position:0%
+here, uh which is pretty bad form, but
+it's<00:12:36.920><c> only</c><00:12:37.080><c> because</c><00:12:37.320><c> I</c><00:12:37.520><c> wanted</c><00:12:37.720><c> to</c><00:12:37.800><c> be</c><00:12:37.839><c> able</c><00:12:37.960><c> to</c>
+
+00:12:38.030 --> 00:12:38.040 align:start position:0%
+it's only because I wanted to be able to
+ 
+
+00:12:38.040 --> 00:12:39.829 align:start position:0%
+it's only because I wanted to be able to
+fit<00:12:38.280><c> everything</c><00:12:38.640><c> on</c><00:12:38.720><c> the</c><00:12:38.800><c> screen.</c>
+
+00:12:39.829 --> 00:12:39.839 align:start position:0%
+fit everything on the screen.
+ 
+
+00:12:39.839 --> 00:12:41.430 align:start position:0%
+fit everything on the screen.
+At<00:12:39.960><c> the</c><00:12:40.080><c> top,</c><00:12:40.360><c> you</c><00:12:40.440><c> can</c><00:12:40.560><c> see</c><00:12:40.720><c> that</c><00:12:40.839><c> I</c><00:12:40.880><c> have</c><00:12:41.160><c> two</c>
+
+00:12:41.430 --> 00:12:41.440 align:start position:0%
+At the top, you can see that I have two
+ 
+
+00:12:41.440 --> 00:12:44.710 align:start position:0%
+At the top, you can see that I have two
+function<00:12:41.960><c> declarations</c><00:12:43.080><c> for</c><00:12:43.280><c> set</c><00:12:43.680><c> array</c><00:12:44.480><c> and</c>
+
+00:12:44.710 --> 00:12:44.720 align:start position:0%
+function declarations for set array and
+ 
+
+00:12:44.720 --> 00:12:47.070 align:start position:0%
+function declarations for set array and
+set<00:12:45.120><c> int.</c><00:12:45.920><c> Set</c><00:12:46.160><c> array</c><00:12:46.360><c> apparently</c><00:12:46.720><c> takes</c><00:12:47.000><c> an</c>
+
+00:12:47.070 --> 00:12:47.080 align:start position:0%
+set int. Set array apparently takes an
+ 
+
+00:12:47.080 --> 00:12:49.790 align:start position:0%
+set int. Set array apparently takes an
+array<00:12:47.520><c> of</c><00:12:47.680><c> four</c><00:12:47.920><c> integers</c><00:12:48.400><c> as</c><00:12:48.520><c> its</c><00:12:48.640><c> input</c>
+
+00:12:49.790 --> 00:12:49.800 align:start position:0%
+array of four integers as its input
+ 
+
+00:12:49.800 --> 00:12:51.910 align:start position:0%
+array of four integers as its input
+and<00:12:50.320><c> set</c><00:12:50.640><c> int</c><00:12:50.839><c> apparently</c><00:12:51.160><c> takes</c><00:12:51.440><c> a</c><00:12:51.480><c> single</c>
+
+00:12:51.910 --> 00:12:51.920 align:start position:0%
+and set int apparently takes a single
+ 
+
+00:12:51.920 --> 00:12:53.670 align:start position:0%
+and set int apparently takes a single
+integer<00:12:52.280><c> as</c><00:12:52.400><c> its</c><00:12:52.520><c> input,</c><00:12:53.120><c> but</c><00:12:53.240><c> both</c><00:12:53.480><c> of</c><00:12:53.560><c> them</c>
+
+00:12:53.670 --> 00:12:53.680 align:start position:0%
+integer as its input, but both of them
+ 
+
+00:12:53.680 --> 00:12:55.430 align:start position:0%
+integer as its input, but both of them
+don't<00:12:53.880><c> have</c><00:12:54.000><c> an</c><00:12:54.120><c> output.</c><00:12:54.440><c> They</c><00:12:54.560><c> output</c><00:12:55.320><c> the</c>
+
+00:12:55.430 --> 00:12:55.440 align:start position:0%
+don't have an output. They output the
+ 
+
+00:12:55.440 --> 00:12:57.829 align:start position:0%
+don't have an output. They output the
+return<00:12:55.760><c> type</c><00:12:56.000><c> of</c><00:12:56.120><c> each</c><00:12:56.280><c> one</c><00:12:56.440><c> is</c><00:12:56.560><c> void.</c>
+
+00:12:57.829 --> 00:12:57.839 align:start position:0%
+return type of each one is void.
+ 
+
+00:12:57.839 --> 00:12:59.270 align:start position:0%
+return type of each one is void.
+In<00:12:58.000><c> main,</c><00:12:58.280><c> we</c><00:12:58.360><c> have</c><00:12:58.480><c> a</c><00:12:58.520><c> couple</c><00:12:58.800><c> of</c><00:12:58.920><c> lines</c><00:12:59.160><c> of</c>
+
+00:12:59.270 --> 00:12:59.280 align:start position:0%
+In main, we have a couple of lines of
+ 
+
+00:12:59.280 --> 00:13:00.750 align:start position:0%
+In main, we have a couple of lines of
+code.<00:12:59.600><c> We</c><00:12:59.680><c> declare</c><00:13:00.040><c> an</c><00:13:00.160><c> integer</c><00:13:00.440><c> variable</c>
+
+00:13:00.750 --> 00:13:00.760 align:start position:0%
+code. We declare an integer variable
+ 
+
+00:13:00.760 --> 00:13:02.950 align:start position:0%
+code. We declare an integer variable
+called<00:13:01.080><c> A</c><00:13:01.240><c> and</c><00:13:01.360><c> assign</c><00:13:01.560><c> it</c><00:13:01.640><c> the</c><00:13:01.680><c> value</c><00:13:02.000><c> 10.</c><00:13:02.839><c> We</c>
+
+00:13:02.950 --> 00:13:02.960 align:start position:0%
+called A and assign it the value 10. We
+ 
+
+00:13:02.960 --> 00:13:04.710 align:start position:0%
+called A and assign it the value 10. We
+declare<00:13:03.280><c> an</c><00:13:03.360><c> array</c><00:13:03.640><c> of</c><00:13:03.760><c> four</c><00:13:04.000><c> integers</c><00:13:04.400><c> called</c>
+
+00:13:04.710 --> 00:13:04.720 align:start position:0%
+declare an array of four integers called
+ 
+
+00:13:04.720 --> 00:13:07.750 align:start position:0%
+declare an array of four integers called
+B<00:13:05.000><c> and</c><00:13:05.120><c> assign</c><00:13:05.680><c> the</c><00:13:05.920><c> elements</c><00:13:06.440><c> 0</c><00:13:06.839><c> 1</c><00:13:07.160><c> 2</c><00:13:07.400><c> and</c><00:13:07.560><c> 3</c>
+
+00:13:07.750 --> 00:13:07.760 align:start position:0%
+B and assign the elements 0 1 2 and 3
+ 
+
+00:13:07.760 --> 00:13:09.829 align:start position:0%
+B and assign the elements 0 1 2 and 3
+respectively.<00:13:08.800><c> Then</c><00:13:08.920><c> we</c><00:13:09.000><c> have</c><00:13:09.080><c> a</c><00:13:09.120><c> call</c><00:13:09.440><c> to</c><00:13:09.560><c> set</c>
+
+00:13:09.829 --> 00:13:09.839 align:start position:0%
+respectively. Then we have a call to set
+ 
+
+00:13:09.839 --> 00:13:12.270 align:start position:0%
+respectively. Then we have a call to set
+int<00:13:10.160><c> and</c><00:13:10.280><c> a</c><00:13:10.320><c> call</c><00:13:10.600><c> to</c><00:13:10.720><c> set</c><00:13:11.000><c> array.</c>
+
+00:13:12.270 --> 00:13:12.280 align:start position:0%
+int and a call to set array.
+ 
+
+00:13:12.280 --> 00:13:14.310 align:start position:0%
+int and a call to set array.
+The<00:13:12.440><c> definitions</c><00:13:13.040><c> of</c><00:13:13.120><c> set</c><00:13:13.360><c> array</c><00:13:13.640><c> and</c><00:13:13.800><c> set</c><00:13:14.080><c> int</c>
+
+00:13:14.310 --> 00:13:14.320 align:start position:0%
+The definitions of set array and set int
+ 
+
+00:13:14.320 --> 00:13:16.030 align:start position:0%
+The definitions of set array and set int
+are<00:13:14.400><c> down</c><00:13:14.600><c> below</c><00:13:14.800><c> at</c><00:13:14.880><c> the</c><00:13:14.960><c> bottom.</c>
+
+00:13:16.030 --> 00:13:16.040 align:start position:0%
+are down below at the bottom.
+ 
+
+00:13:16.040 --> 00:13:17.829 align:start position:0%
+are down below at the bottom.
+And<00:13:16.160><c> so</c><00:13:16.280><c> again,</c><00:13:16.520><c> I</c><00:13:16.560><c> ask</c><00:13:16.760><c> you</c><00:13:16.800><c> the</c><00:13:16.880><c> question,</c>
+
+00:13:17.829 --> 00:13:17.839 align:start position:0%
+And so again, I ask you the question,
+ 
+
+00:13:17.839 --> 00:13:20.350 align:start position:0%
+And so again, I ask you the question,
+what<00:13:18.040><c> gets</c><00:13:18.280><c> printed</c><00:13:18.680><c> out</c><00:13:18.839><c> here</c><00:13:19.520><c> at</c><00:13:19.640><c> the</c><00:13:19.839><c> end</c><00:13:20.200><c> of</c>
+
+00:13:20.350 --> 00:13:20.360 align:start position:0%
+what gets printed out here at the end of
+ 
+
+00:13:20.360 --> 00:13:22.350 align:start position:0%
+what gets printed out here at the end of
+main?<00:13:21.200><c> There's</c><00:13:21.320><c> a</c><00:13:21.360><c> printf</c><00:13:21.760><c> call</c><00:13:22.000><c> on</c><00:13:22.080><c> printing</c>
+
+00:13:22.350 --> 00:13:22.360 align:start position:0%
+main? There's a printf call on printing
+ 
+
+00:13:22.360 --> 00:13:23.990 align:start position:0%
+main? There's a printf call on printing
+out<00:13:22.520><c> two</c><00:13:22.720><c> integers.</c><00:13:23.080><c> I'm</c><00:13:23.160><c> printing</c><00:13:23.400><c> out</c><00:13:23.520><c> the</c>
+
+00:13:23.990 --> 00:13:24.000 align:start position:0%
+out two integers. I'm printing out the
+ 
+
+00:13:24.000 --> 00:13:26.390 align:start position:0%
+out two integers. I'm printing out the
+contents<00:13:24.360><c> of</c><00:13:24.560><c> A</c><00:13:25.280><c> and</c><00:13:25.400><c> the</c><00:13:25.480><c> contents</c><00:13:25.839><c> of</c><00:13:26.040><c> B</c>
+
+00:13:26.390 --> 00:13:26.400 align:start position:0%
+contents of A and the contents of B
+ 
+
+00:13:26.400 --> 00:13:28.150 align:start position:0%
+contents of A and the contents of B
+square<00:13:26.640><c> bracket</c><00:13:26.920><c> zero.</c>
+
+00:13:28.150 --> 00:13:28.160 align:start position:0%
+square bracket zero.
+ 
+
+00:13:28.160 --> 00:13:29.950 align:start position:0%
+square bracket zero.
+Pause<00:13:28.440><c> the</c><00:13:28.520><c> video</c><00:13:28.760><c> here</c><00:13:28.920><c> and</c><00:13:29.040><c> take</c><00:13:29.240><c> a</c><00:13:29.280><c> minute.</c>
+
+00:13:29.950 --> 00:13:29.960 align:start position:0%
+Pause the video here and take a minute.
+ 
+
+00:13:29.960 --> 00:13:31.550 align:start position:0%
+Pause the video here and take a minute.
+Can<00:13:30.160><c> you</c><00:13:30.320><c> figure</c><00:13:30.600><c> out</c><00:13:30.760><c> what</c><00:13:30.960><c> this</c><00:13:31.160><c> function</c>
+
+00:13:31.550 --> 00:13:31.560 align:start position:0%
+Can you figure out what this function
+ 
+
+00:13:31.560 --> 00:13:35.590 align:start position:0%
+Can you figure out what this function
+will<00:13:31.720><c> print</c><00:13:32.440><c> at</c><00:13:32.520><c> the</c><00:13:32.720><c> end?</c>
+
+00:13:35.590 --> 00:13:35.600 align:start position:0%
+ 
+ 
+
+00:13:35.600 --> 00:13:36.470 align:start position:0%
+ 
+Hopefully,<00:13:35.920><c> if</c><00:13:36.000><c> you</c><00:13:36.080><c> recalled</c><00:13:36.440><c> the</c>
+
+00:13:36.470 --> 00:13:36.480 align:start position:0%
+Hopefully, if you recalled the
+ 
+
+00:13:36.480 --> 00:13:38.390 align:start position:0%
+Hopefully, if you recalled the
+distinction<00:13:36.960><c> between</c><00:13:37.200><c> passing</c><00:13:37.560><c> by</c><00:13:37.720><c> value</c><00:13:38.280><c> and</c>
+
+00:13:38.390 --> 00:13:38.400 align:start position:0%
+distinction between passing by value and
+ 
+
+00:13:38.400 --> 00:13:40.030 align:start position:0%
+distinction between passing by value and
+passing<00:13:38.720><c> by</c><00:13:38.839><c> reference,</c><00:13:39.520><c> this</c><00:13:39.680><c> problem</c>
+
+00:13:40.030 --> 00:13:40.040 align:start position:0%
+passing by reference, this problem
+ 
+
+00:13:40.040 --> 00:13:41.990 align:start position:0%
+passing by reference, this problem
+wasn't<00:13:40.360><c> too</c><00:13:40.560><c> tricky</c><00:13:40.880><c> for</c><00:13:41.120><c> you.</c><00:13:41.760><c> And</c><00:13:41.880><c> the</c>
+
+00:13:41.990 --> 00:13:42.000 align:start position:0%
+wasn't too tricky for you. And the
+ 
+
+00:13:42.000 --> 00:13:44.350 align:start position:0%
+wasn't too tricky for you. And the
+answer<00:13:42.240><c> you</c><00:13:42.360><c> would</c><00:13:42.440><c> have</c><00:13:42.560><c> found</c><00:13:43.120><c> is</c><00:13:43.280><c> this.</c><00:13:44.240><c> If</c>
+
+00:13:44.350 --> 00:13:44.360 align:start position:0%
+answer you would have found is this. If
+ 
+
+00:13:44.360 --> 00:13:45.750 align:start position:0%
+answer you would have found is this. If
+you're<00:13:44.440><c> not</c><00:13:44.600><c> really</c><00:13:44.760><c> sure</c><00:13:45.000><c> as</c><00:13:45.120><c> to</c><00:13:45.280><c> why</c><00:13:45.520><c> that's</c>
+
+00:13:45.750 --> 00:13:45.760 align:start position:0%
+you're not really sure as to why that's
+ 
+
+00:13:45.760 --> 00:13:47.870 align:start position:0%
+you're not really sure as to why that's
+the<00:13:45.839><c> case,</c><00:13:46.560><c> take</c><00:13:46.720><c> a</c><00:13:46.760><c> step</c><00:13:47.240><c> take</c><00:13:47.400><c> a</c><00:13:47.440><c> second,</c><00:13:47.760><c> go</c>
+
+00:13:47.870 --> 00:13:47.880 align:start position:0%
+the case, take a step take a second, go
+ 
+
+00:13:47.880 --> 00:13:49.829 align:start position:0%
+the case, take a step take a second, go
+back,<00:13:48.520><c> review</c><00:13:48.839><c> what</c><00:13:48.960><c> I</c><00:13:49.040><c> was</c><00:13:49.240><c> just</c><00:13:49.400><c> discussing</c>
+
+00:13:49.829 --> 00:13:49.839 align:start position:0%
+back, review what I was just discussing
+ 
+
+00:13:49.839 --> 00:13:51.750 align:start position:0%
+back, review what I was just discussing
+about<00:13:50.040><c> passing</c><00:13:50.360><c> arrays</c><00:13:50.720><c> by</c><00:13:50.839><c> reference</c><00:13:51.440><c> versus</c>
+
+00:13:51.750 --> 00:13:51.760 align:start position:0%
+about passing arrays by reference versus
+ 
+
+00:13:51.760 --> 00:13:53.710 align:start position:0%
+about passing arrays by reference versus
+passing<00:13:52.120><c> other</c><00:13:52.360><c> variables</c><00:13:52.760><c> by</c><00:13:52.880><c> value,</c><00:13:53.560><c> and</c>
+
+00:13:53.710 --> 00:13:53.720 align:start position:0%
+passing other variables by value, and
+ 
+
+00:13:53.720 --> 00:13:54.990 align:start position:0%
+passing other variables by value, and
+hopefully<00:13:54.040><c> it'll</c><00:13:54.160><c> make</c><00:13:54.320><c> a</c><00:13:54.400><c> little</c><00:13:54.680><c> bit</c><00:13:54.800><c> more</c>
+
+00:13:54.990 --> 00:13:55.000 align:start position:0%
+hopefully it'll make a little bit more
+ 
+
+00:13:55.000 --> 00:13:56.790 align:start position:0%
+hopefully it'll make a little bit more
+sense.
+
+00:13:56.790 --> 00:13:56.800 align:start position:0%
+sense.
+ 
+
+00:13:56.800 --> 00:14:01.040 align:start position:0%
+sense.
+I'm<00:13:57.000><c> Doug</c><00:13:57.240><c> Lloyd,</c><00:13:57.600><c> and</c><00:13:57.800><c> this</c><00:13:58.200><c> is</c><00:13:58.320><c> CS50.</c>
+

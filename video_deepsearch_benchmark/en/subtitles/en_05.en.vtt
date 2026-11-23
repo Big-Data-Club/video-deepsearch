@@ -1,0 +1,824 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.030 --> 00:00:07.140
+All right we are back all right so today what&nbsp;
+we're going to do is we're going to go over our&nbsp;&nbsp;
+
+00:00:07.140 --> 00:00:12.750
+binary tree fundamentals and yes I know maybe&nbsp;
+you're already familiar with this but my goal&nbsp;&nbsp;
+
+00:00:12.750 --> 00:00:18.180
+is to make this channel one of the world's largest&nbsp;
+resources for software engineering interviews and&nbsp;&nbsp;
+
+00:00:18.180 --> 00:00:22.950
+this kind of preparation so the key is we have&nbsp;
+to go through our fundamentals and get them very&nbsp;&nbsp;
+
+00:00:22.950 --> 00:00:28.380
+solid before we can build on top of them and&nbsp;
+do other topics so if you haven't subscribed&nbsp;&nbsp;
+
+00:00:28.380 --> 00:00:32.880
+to the channel subscribe to the channel and like&nbsp;
+this video what we're going to do today is we're&nbsp;&nbsp;
+
+00:00:32.880 --> 00:00:38.490
+going to talk about our fundamental traversals of&nbsp;
+binary structures binary tree structures and we're&nbsp;&nbsp;
+
+00:00:38.490 --> 00:00:43.560
+going to talk about the types of trees we're just&nbsp;
+going to go over our very basic concepts so that&nbsp;&nbsp;
+
+00:00:43.560 --> 00:00:51.450
+we have them very sound so let's go over three of&nbsp;
+the key kinds of trees or three terms we can use&nbsp;&nbsp;
+
+00:00:51.450 --> 00:01:00.510
+to describe a tree if we have a tree where leaf&nbsp;
+nodes have no children or a node has two children&nbsp;&nbsp;
+
+00:01:00.510 --> 00:01:07.800
+it is a full tree notice this is a leaf it has no&nbsp;
+children this is a leaf it has no children this&nbsp;&nbsp;
+
+00:01:07.800 --> 00:01:12.630
+is a leaf it has no children and that is the&nbsp;
+leaf it has no children but the nodes that do&nbsp;&nbsp;
+
+00:01:12.630 --> 00:01:19.620
+have children have two children they cannot have&nbsp;
+one chip child they have to have two children so&nbsp;&nbsp;
+
+00:01:19.620 --> 00:01:26.310
+this tree is full every time we decide to have&nbsp;
+a descendant we have to have two descendants we&nbsp;&nbsp;
+
+00:01:26.310 --> 00:01:30.690
+can't just have one so this node decided I'm&nbsp;
+going to have descendants I need to have to&nbsp;&nbsp;
+
+00:01:30.690 --> 00:01:36.750
+this node said I'll have no descendants it has no&nbsp;
+descendants no children that is a full tree and&nbsp;&nbsp;
+
+00:01:36.750 --> 00:01:43.440
+you can tell by what it looks like so this is a&nbsp;
+complete binary tree complete binary trees are our&nbsp;&nbsp;
+
+00:01:43.440 --> 00:01:50.670
+binary heaps we make binary heaps complete trees&nbsp;
+so what does complete mean all it means simply is&nbsp;&nbsp;
+
+00:01:50.670 --> 00:01:58.230
+when we fill out the nodes we go top to bottom we&nbsp;
+go left to right do you see how we go and fill it&nbsp;&nbsp;
+
+00:01:58.230 --> 00:02:03.210
+out like this do you see how we go top to bottom&nbsp;
+and do you see how we go from left to right and if&nbsp;&nbsp;
+
+00:02:03.210 --> 00:02:07.950
+I just put a node right here just out of the blue&nbsp;
+I stuck a note in there this tree is no longer&nbsp;&nbsp;
+
+00:02:07.950 --> 00:02:13.710
+complete because because I just missed putting a&nbsp;
+note there so this is a complete by an area and&nbsp;&nbsp;
+
+00:02:13.710 --> 00:02:20.190
+then finally we have our perfect binary tree so a&nbsp;
+perfect binary tree is where all the leaves are on&nbsp;&nbsp;
+
+00:02:20.190 --> 00:02:25.800
+the same level and all of the nodes that decide&nbsp;
+to have descendants have exactly two children a&nbsp;&nbsp;
+
+00:02:25.800 --> 00:02:32.220
+perfect binary tree is both complete and it is&nbsp;
+also full you see how the notes that decided to&nbsp;&nbsp;
+
+00:02:32.220 --> 00:02:37.080
+have children decided to have descendants they&nbsp;
+only can have two children they can't just have&nbsp;&nbsp;
+
+00:02:37.080 --> 00:02:42.690
+one child but the ones that did not decide have no&nbsp;
+children and notice how all of the ones that did&nbsp;&nbsp;
+
+00:02:42.690 --> 00:02:49.890
+not decide what we call leaves are all on the same&nbsp;
+level this is a perfect binary tree so now that we&nbsp;&nbsp;
+
+00:02:49.890 --> 00:02:55.770
+understand our terminology very soundly what we&nbsp;
+need to do is let's look at the traversals and&nbsp;&nbsp;
+
+00:02:55.770 --> 00:03:01.320
+yes these are going to be the rock reversals you&nbsp;
+can do on a tree but it's very key to understand&nbsp;&nbsp;
+
+00:03:01.320 --> 00:03:07.680
+these traversals so we can adapt them to other&nbsp;
+problems if we were very flexible with traversing&nbsp;&nbsp;
+
+00:03:07.680 --> 00:03:14.370
+a binary structure it becomes much easier to solve&nbsp;
+problems recursively or iteratively with a stack&nbsp;&nbsp;
+
+00:03:14.370 --> 00:03:21.060
+so let's look at our traversal now okay so what&nbsp;
+we're going to do is we're going to do a traversal&nbsp;&nbsp;
+
+00:03:21.060 --> 00:03:27.660
+of this tree and there are three fundamental ways&nbsp;
+to traverse a binary tree you can do it other ways&nbsp;&nbsp;
+
+00:03:27.660 --> 00:03:34.170
+but these are the three key ways there's your&nbsp;
+pre-order traversal your inorder traversal and&nbsp;&nbsp;
+
+00:03:34.170 --> 00:03:39.930
+your post order traversal and I don't want you&nbsp;
+to worry about the part in the word where it&nbsp;&nbsp;
+
+00:03:39.930 --> 00:03:45.090
+says order I only want you to notice the first&nbsp;
+part of the word notice how it says pre notice&nbsp;&nbsp;
+
+00:03:45.090 --> 00:03:53.070
+how it says in notice how it says post that prefix&nbsp;
+the prefix to the name of the traversal tells us&nbsp;&nbsp;
+
+00:03:53.070 --> 00:04:00.540
+when we visit the node we're sitting at so what&nbsp;
+I want you to see is in a pre order traversal in&nbsp;&nbsp;
+
+00:04:00.540 --> 00:04:07.920
+a pre order traversal we visit the node we visit&nbsp;
+the left subtree we visit the right subtree do you&nbsp;&nbsp;
+
+00:04:07.920 --> 00:04:14.220
+see how it's called pre order do you see how the&nbsp;
+N is the first visited you see how it's pre before&nbsp;&nbsp;
+
+00:04:14.220 --> 00:04:21.360
+the left and right so for inorder think of it as&nbsp;
+in so left subtree visit the node and then visit&nbsp;&nbsp;
+
+00:04:21.360 --> 00:04:26.300
+the right subtree so it's you see how it's in do&nbsp;
+you see how it's in the that's how you remember&nbsp;&nbsp;
+
+00:04:26.300 --> 00:04:33.080
+in order traversal and then we have our post order&nbsp;
+traversal we go left sub-tree we go right subtree&nbsp;&nbsp;
+
+00:04:33.080 --> 00:04:39.800
+we visit the node so do you see how it's post it's&nbsp;
+after the left and right so the left and right&nbsp;&nbsp;
+
+00:04:39.800 --> 00:04:47.690
+stay in sequence left and rights and sequence&nbsp;
+but the the prefix tells us when we visit the&nbsp;&nbsp;
+
+00:04:47.690 --> 00:04:52.640
+node before the sub trees the sub trees will be&nbsp;
+left to right but when do we visit the node that's&nbsp;&nbsp;
+
+00:04:52.640 --> 00:04:56.930
+what the prefix tells us so what we're gonna&nbsp;
+do is we'll do a pre-order we'll do an inorder&nbsp;&nbsp;
+
+00:04:56.930 --> 00:05:02.510
+and then we'll do a post order traversal here so&nbsp;
+this is what I want you to think about when we're&nbsp;&nbsp;
+
+00:05:02.510 --> 00:05:07.520
+traversing a tree I'm going to write something&nbsp;
+that's going to help you so I want you to think of&nbsp;&nbsp;
+
+00:05:07.520 --> 00:05:14.360
+recursion think of recursion as a certain policy&nbsp;
+we have to execute at each node think of the&nbsp;&nbsp;
+
+00:05:14.360 --> 00:05:21.590
+recursion as the tasks we need to do at a node and&nbsp;
+the state this state stays on the call stack this&nbsp;&nbsp;
+
+00:05:21.590 --> 00:05:28.130
+is the key with recursion so do you see how I just&nbsp;
+put node left to right this is our pre-order we're&nbsp;&nbsp;
+
+00:05:28.130 --> 00:05:34.070
+doing pre-order right now and what we want to do&nbsp;
+is we want to execute the policy at each node so&nbsp;&nbsp;
+
+00:05:34.070 --> 00:05:40.130
+what we do is we start at the 10 I see I have&nbsp;
+to do a node visit I have to do a left subtree&nbsp;&nbsp;
+
+00:05:40.130 --> 00:05:44.690
+visit I have to do a right subtree visit so what&nbsp;
+I'm gonna do is I'm gonna do the node visit I'm&nbsp;&nbsp;
+
+00:05:44.690 --> 00:05:50.540
+gonna just output 10 and what I'm gonna do is I'm&nbsp;
+gonna erase the end so I'm just familiarizing you&nbsp;&nbsp;
+
+00:05:50.540 --> 00:05:55.160
+with the example that we're walking through and&nbsp;
+notice we don't just have to print a node we can&nbsp;&nbsp;
+
+00:05:55.160 --> 00:06:02.750
+do any form of work the whole point is visitation&nbsp;
+we want to get our fundamentals down for visiting&nbsp;&nbsp;
+
+00:06:02.750 --> 00:06:08.030
+a node right now so what we're going to do is&nbsp;
+we're going to execute our policy at this stack&nbsp;&nbsp;
+
+00:06:08.030 --> 00:06:14.180
+frame we're going to say I need to visit my left&nbsp;
+so this stack frame says I need to visit the left&nbsp;&nbsp;
+
+00:06:14.180 --> 00:06:19.700
+subtree so we're going to circle the left okay so&nbsp;
+now we recurse and now we just circled the left&nbsp;&nbsp;
+
+00:06:19.700 --> 00:06:25.760
+and now we're gonna come down and we'll come to&nbsp;
+the 7 what is the policy at 7 7 says ok what do&nbsp;&nbsp;
+
+00:06:25.760 --> 00:06:33.800
+I need to do here in my stack frame so what we&nbsp;
+see is we see that 7 has 2 we see that 7 has to&nbsp;&nbsp;
+
+00:06:33.800 --> 00:06:40.850
+do we see that 7 has to do a node visitation so&nbsp;
+what we're going to do is we're going to visit&nbsp;&nbsp;
+
+00:06:40.850 --> 00:06:47.000
+seven and notice the next step in sevens policy in&nbsp;
+this stack frame is to visit the left subtree so&nbsp;&nbsp;
+
+00:06:47.000 --> 00:06:53.870
+let's do it so we visit the left subtree and now&nbsp;
+what we need to do is we need to do this policy&nbsp;&nbsp;
+
+00:06:53.870 --> 00:06:58.850
+at this stack frame so do you see how recursion&nbsp;
+is we're executing the same policy at each node&nbsp;&nbsp;
+
+00:06:58.850 --> 00:07:04.280
+but it's going to give us the behavior we desire&nbsp;
+because of the way we're ordering the visitations&nbsp;&nbsp;
+
+00:07:04.280 --> 00:07:09.680
+right so what we're going to do is we'll visit the&nbsp;
+six and then we're going to recurse and then we're&nbsp;&nbsp;
+
+00:07:09.680 --> 00:07:13.670
+going to come to the one we're going to visit&nbsp;
+the one and then one says I need a visit my left&nbsp;&nbsp;
+
+00:07:13.670 --> 00:07:19.280
+subtree we hit a base case nothing we come back&nbsp;
+one says okay I finished my left so I can erase&nbsp;&nbsp;
+
+00:07:19.280 --> 00:07:25.190
+that I'm done and then what is one's policy what&nbsp;
+is the policy at this stack frame what is left for&nbsp;&nbsp;
+
+00:07:25.190 --> 00:07:30.560
+this recursion in this stack frame to finish and&nbsp;
+we see all that's left is visit the right subtree&nbsp;&nbsp;
+
+00:07:30.560 --> 00:07:35.180
+let's visit the right subtree and then we see that&nbsp;
+there's nothing so we come back and now one has&nbsp;&nbsp;
+
+00:07:35.180 --> 00:07:41.120
+nothing to do so now we return to our call and now&nbsp;
+6 says okay thank you left subtree you're finished&nbsp;&nbsp;
+
+00:07:41.120 --> 00:07:47.570
+now what is next in sixes stack frame and like&nbsp;
+again I say stack frames but the thing is we don't&nbsp;&nbsp;
+
+00:07:47.570 --> 00:07:53.420
+have to use the call stack we could make our own&nbsp;
+stack we can make our own stack and then we could&nbsp;&nbsp;
+
+00:07:53.420 --> 00:07:58.970
+execute the traversal that way so it just depends&nbsp;
+on the traversal and what implementation you want&nbsp;&nbsp;
+
+00:07:58.970 --> 00:08:05.390
+to do so this says I need to visit my right so the&nbsp;
+six visits is right there's nothing there so six&nbsp;&nbsp;
+
+00:08:05.390 --> 00:08:11.720
+comes back so now six has nothing to do it returns&nbsp;
+to its caller seven in sevens stack frame in its&nbsp;&nbsp;
+
+00:08:11.720 --> 00:08:17.480
+policy its stack frame it says I visited my left&nbsp;
+and now all seven has to do is visit its right&nbsp;&nbsp;
+
+00:08:17.480 --> 00:08:22.670
+subtree there's stuff to do over here so let's do&nbsp;
+that so now eight says what do I need to do what&nbsp;&nbsp;
+
+00:08:22.670 --> 00:08:27.290
+does eight need to do it needs to visit itself it&nbsp;
+needs to visit its its own node and then it needs&nbsp;&nbsp;
+
+00:08:27.290 --> 00:08:33.200
+to go left we see there's no left and then eight&nbsp;
+says okay I need to go right now so we recurse on&nbsp;&nbsp;
+
+00:08:33.200 --> 00:08:38.810
+the right subtree and now we're at nine what is&nbsp;
+nines policy what is nines job and I want you to&nbsp;&nbsp;
+
+00:08:38.810 --> 00:08:42.920
+drill this in your brain because this is how we&nbsp;
+really understand recursion this is how we really&nbsp;&nbsp;
+
+00:08:42.920 --> 00:08:48.590
+see that recursion expresses our decisions at each&nbsp;
+node it's different for each node each node has a&nbsp;&nbsp;
+
+00:08:48.590 --> 00:08:54.640
+different state do you see how states differs this&nbsp;
+is recursion fundamental I want you to internalize&nbsp;&nbsp;
+
+00:08:54.640 --> 00:09:00.100
+so we see nine so what we need to do is we need&nbsp;
+to print nine we see it has to print itself and&nbsp;&nbsp;
+
+00:09:00.100 --> 00:09:05.830
+so nine needs to visit its left nothing nine needs&nbsp;
+to visit its right nothing so it has nothing left&nbsp;&nbsp;
+
+00:09:05.830 --> 00:09:10.900
+if we return to the eighth the eighth finished&nbsp;
+its right subtree nothing left it has nothing to&nbsp;&nbsp;
+
+00:09:10.900 --> 00:09:16.600
+do left and now we come back to seven seven was&nbsp;
+just visiting its right subtree seven says okay&nbsp;&nbsp;
+
+00:09:16.600 --> 00:09:22.330
+unfinished seven is finished and now we return&nbsp;
+to ten and do you see how this all was the left&nbsp;&nbsp;
+
+00:09:22.330 --> 00:09:28.600
+subtree of ten do you see how our next task is&nbsp;
+to explore the right subtree of ten so all the&nbsp;&nbsp;
+
+00:09:28.600 --> 00:09:33.640
+traversals do is they change how we traverse this&nbsp;
+tree they change when we visit nose what we do is&nbsp;&nbsp;
+
+00:09:33.640 --> 00:09:38.860
+we check the right subtree and then what we need&nbsp;
+to do is we need to print 11 because 11 has that&nbsp;&nbsp;
+
+00:09:38.860 --> 00:09:45.460
+task to do and so 11 has to visit its left there's&nbsp;
+nothing here so we come back to 11 and so 11 has&nbsp;&nbsp;
+
+00:09:45.460 --> 00:09:51.550
+to visit its right and so 11 visits its right and&nbsp;
+now 20 comes to itself and 20 says what do I need&nbsp;&nbsp;
+
+00:09:51.550 --> 00:09:56.740
+to do here I need to print myself go left and&nbsp;
+right so 20 will print itself so 20 now needs to&nbsp;&nbsp;
+
+00:09:56.740 --> 00:10:03.880
+go left so it comes to 1440 needs to print itself&nbsp;
+and now 14 will go to the left so 14 finds nothing&nbsp;&nbsp;
+
+00:10:03.880 --> 00:10:09.310
+it'll go to the right as well it'll find nothing&nbsp;
+and now back to 20 what was 20 just doing it was&nbsp;&nbsp;
+
+00:10:09.310 --> 00:10:14.320
+looking to its left so what we're going to do is&nbsp;
+we're going to finish that what is the next state&nbsp;&nbsp;
+
+00:10:14.320 --> 00:10:21.100
+in 20 stack frame well we need to go to the right&nbsp;
+we come to the right and we see 22 so we see 22&nbsp;&nbsp;
+
+00:10:21.100 --> 00:10:25.810
+and 22 s job and well it hasn't printed itself&nbsp;
+it hasn't gone left hasn't gone right it needs&nbsp;&nbsp;
+
+00:10:25.810 --> 00:10:30.820
+to do its job so we're going to print 22 and then&nbsp;
+it will go left there's nothing and then we'll go&nbsp;&nbsp;
+
+00:10:30.820 --> 00:10:36.040
+right there's nothing 22 is finished it returns&nbsp;
+to 20 and then 20 has explored it's right LLL&nbsp;&nbsp;
+
+00:10:36.040 --> 00:10:42.430
+finish 20 has nothing left to do LLL return to 11&nbsp;
+11 has finished this right so 11 has nothing to&nbsp;&nbsp;
+
+00:10:42.430 --> 00:10:48.580
+do it's going to return to 10 10 has finished it's&nbsp;
+right and 10 stack frame the top level stack frame&nbsp;&nbsp;
+
+00:10:48.580 --> 00:10:53.260
+that drove us into the recursion is finished we're&nbsp;
+going to return to our caller whatever we returned&nbsp;&nbsp;
+
+00:10:53.260 --> 00:10:58.450
+whether it's the count of the nodes or something&nbsp;
+and that is finished that is the traversal of the&nbsp;&nbsp;
+
+00:10:58.450 --> 00:11:03.430
+tree this is what the pre-order traversal looks&nbsp;
+like the key is you don't really need to memorize&nbsp;&nbsp;
+
+00:11:03.430 --> 00:11:09.250
+these traversals you literally get the hint of&nbsp;
+what they are from the name anyway I think you&nbsp;&nbsp;
+
+00:11:09.250 --> 00:11:14.770
+get the idea now let's go through the in order&nbsp;
+and post-order and see how those work out they're&nbsp;&nbsp;
+
+00:11:14.770 --> 00:11:19.840
+basically the same thing so now what we're going&nbsp;
+to do is we're going to do an inorder traversal&nbsp;&nbsp;
+
+00:11:19.840 --> 00:11:25.930
+and all that changes is we're going to do a&nbsp;
+different policy at each node so let's define&nbsp;&nbsp;
+
+00:11:25.930 --> 00:11:33.760
+that policy okay so now all we did was define a&nbsp;
+different policy so we're going to go left we're&nbsp;&nbsp;
+
+00:11:33.760 --> 00:11:38.410
+going to visit the node we're sitting at and then&nbsp;
+we're going to go right that is all that we're&nbsp;&nbsp;
+
+00:11:38.410 --> 00:11:44.140
+going to do different so what we're going to do&nbsp;
+is we're going to start at the 10 the 10 will be&nbsp;&nbsp;
+
+00:11:44.140 --> 00:11:48.880
+called by an external caller and we're going to&nbsp;
+kick off our recursion what we're going to do is&nbsp;&nbsp;
+
+00:11:48.880 --> 00:11:54.040
+we're going to execute the policy at 10 and when&nbsp;
+you really do internalize this that recursion at&nbsp;&nbsp;
+
+00:11:54.040 --> 00:11:59.380
+each frame every frame has a different state&nbsp;
+although every frame has the same policy every&nbsp;&nbsp;
+
+00:11:59.380 --> 00:12:03.460
+frame will have a different state at different&nbsp;
+points in the recursion so we're going to go left&nbsp;&nbsp;
+
+00:12:03.460 --> 00:12:09.970
+in 10 and then we come to 7 what does 7 need to&nbsp;
+do 7 needs to go left what will 6 do 6 needs to&nbsp;&nbsp;
+
+00:12:09.970 --> 00:12:16.360
+go left what will one do one needs to go left and&nbsp;
+one is going to go left there's nothing there it&nbsp;&nbsp;
+
+00:12:16.360 --> 00:12:22.210
+comes back and so what does one need to do one&nbsp;
+needs to print itself so one printed itself and&nbsp;&nbsp;
+
+00:12:22.210 --> 00:12:27.760
+after a prints itself it needs to go right there's&nbsp;
+nothing there and now what we need to do is come&nbsp;&nbsp;
+
+00:12:27.760 --> 00:12:33.460
+back we come back to 6 because 1 is finished we&nbsp;
+come back to 6 so 6 just finished up going left&nbsp;&nbsp;
+
+00:12:33.460 --> 00:12:39.490
+so now 6 needs to print itself so now 6 needs to&nbsp;
+go right we see that there is nothing - 6 is right&nbsp;&nbsp;
+
+00:12:39.490 --> 00:12:46.150
+so what we're going to do is we're going to just&nbsp;
+return to 7 we have nothing else to do at 6 so 7&nbsp;&nbsp;
+
+00:12:46.150 --> 00:12:53.620
+just finished going left so 7 its next job in its&nbsp;
+stack frame is to print itself so now 7 needs to&nbsp;&nbsp;
+
+00:12:53.620 --> 00:12:59.560
+go right and now 8 needs to go left we see in its&nbsp;
+stack frame that's his first job and then it goes&nbsp;&nbsp;
+
+00:12:59.560 --> 00:13:05.290
+left it finds nothing and then 8 needs to print&nbsp;
+itself and then 18 needs to go right and then&nbsp;&nbsp;
+
+00:13:05.290 --> 00:13:10.900
+it goes right and then we see 9 needs to go left&nbsp;
+there's nothing there 9 needs to print itself and&nbsp;&nbsp;
+
+00:13:10.900 --> 00:13:17.020
+then 9 needs to go right there's nothing there&nbsp;
+9 has nothing to do it returns to 8 and 8 has&nbsp;&nbsp;
+
+00:13:17.020 --> 00:13:22.790
+finished its right subtree a has nothing to do&nbsp;
+left so eight returns to seven seven is finished&nbsp;&nbsp;
+
+00:13:22.790 --> 00:13:28.640
+is right sub-tree so seven returns to ten ten has&nbsp;
+finished its left subtree all that work we were&nbsp;&nbsp;
+
+00:13:28.640 --> 00:13:34.580
+doing was on the left subtree so now ten needs to&nbsp;
+print itself and now ten needs to go to its right&nbsp;&nbsp;
+
+00:13:34.580 --> 00:13:39.470
+and now eleven needs to go to its left there's&nbsp;
+nothing to eleventh left it needs to come back&nbsp;&nbsp;
+
+00:13:39.470 --> 00:13:45.260
+to itself and now eleven needs to visit itself and&nbsp;
+then eleven goes to the right twenty what does it&nbsp;&nbsp;
+
+00:13:45.260 --> 00:13:49.880
+need to do it needs to go to the left fourteen&nbsp;
+needs to go to the left there's nothing there&nbsp;&nbsp;
+
+00:13:49.880 --> 00:13:54.710
+fourteen needs to visit itself and then we see&nbsp;
+fourteen needs to go right there's nothing there&nbsp;&nbsp;
+
+00:13:54.710 --> 00:13:59.780
+so fourteen returns to whoever called in which was&nbsp;
+twenty twenty is done going left twenty needs to&nbsp;&nbsp;
+
+00:13:59.780 --> 00:14:04.640
+visit itself nest and then twenty needs to go to&nbsp;
+the right and then we reach twenty-two twenty-two&nbsp;&nbsp;
+
+00:14:04.640 --> 00:14:10.370
+needs to go left to visit itself and go right so&nbsp;
+it goes left there's nothing comes back it needs&nbsp;&nbsp;
+
+00:14:10.370 --> 00:14:15.290
+to print itself and now twenty-two needs to go&nbsp;
+right there's nothing there we return to 20 20 is&nbsp;&nbsp;
+
+00:14:15.290 --> 00:14:21.770
+finished twenty returns to its caller its caller&nbsp;
+has finished its right subtree 11 returns to its&nbsp;&nbsp;
+
+00:14:21.770 --> 00:14:26.420
+caller ten ten has finished its right subtree and&nbsp;
+we are finished printing it and I wouldn't even&nbsp;&nbsp;
+
+00:14:26.420 --> 00:14:30.290
+notice there's something special about this what&nbsp;
+we just did there's something special right here&nbsp;&nbsp;
+
+00:14:30.290 --> 00:14:35.300
+because do you notice how these are in increasing&nbsp;
+order this tree is a special kind of tree called&nbsp;&nbsp;
+
+00:14:35.300 --> 00:14:42.140
+a binary search tree so the nature of the way&nbsp;
+these notes are oriented is this node is in the&nbsp;&nbsp;
+
+00:14:42.140 --> 00:14:47.690
+middle of all of these guys and all of these guys&nbsp;
+so if we go to the left we go lesser in value we&nbsp;&nbsp;
+
+00:14:47.690 --> 00:14:51.710
+go less than ten everything in the left subtree&nbsp;
+is less than ten everything in the right subtree&nbsp;&nbsp;
+
+00:14:51.710 --> 00:14:56.960
+is greater than ten so this is a special kind of&nbsp;
+tree again a binary search tree you're probably&nbsp;&nbsp;
+
+00:14:56.960 --> 00:15:02.270
+already familiar with this if you are watching&nbsp;
+this but anyway so now I think you really get&nbsp;&nbsp;
+
+00:15:02.270 --> 00:15:08.450
+the idea but just to drill it in let's do the post&nbsp;
+order traversal okay so now we're going to do the&nbsp;&nbsp;
+
+00:15:08.450 --> 00:15:16.220
+post order traversal and nothing changes nothing&nbsp;
+changes except our policy at each node the way we&nbsp;&nbsp;
+
+00:15:16.220 --> 00:15:20.750
+visit the nodes so let's just go straight through&nbsp;
+this and you should be pretty rapid with this now&nbsp;&nbsp;
+
+00:15:20.750 --> 00:15:26.210
+so what we're going to do is we're going to go&nbsp;
+to the left first for Ted we'll go left first and&nbsp;&nbsp;
+
+00:15:26.210 --> 00:15:31.860
+then seven we'll go left six we'll go left this&nbsp;
+is starting to look like the in order traversal&nbsp;&nbsp;
+
+00:15:31.860 --> 00:15:38.760
+but let's continue so one go to the left we go to&nbsp;
+the left and we see that we don't find anything&nbsp;&nbsp;
+
+00:15:38.760 --> 00:15:45.000
+so we come back and this is the way this differs&nbsp;
+from our in order traversal instead of visiting&nbsp;&nbsp;
+
+00:15:45.000 --> 00:15:51.750
+ourselves next the next task is to visit our right&nbsp;
+subtree remember this is a post order traversal we&nbsp;&nbsp;
+
+00:15:51.750 --> 00:15:57.930
+visit ourselves a post last right so what we're&nbsp;
+going to do is visit our right there's nothing&nbsp;&nbsp;
+
+00:15:57.930 --> 00:16:01.950
+there and then we'll visit ourselves and what&nbsp;
+we're going to do is Prince ourselves there's&nbsp;&nbsp;
+
+00:16:01.950 --> 00:16:06.870
+nothing left to do it one so what we'll do is&nbsp;
+return to our collar six so six needs to go to the&nbsp;&nbsp;
+
+00:16:06.870 --> 00:16:12.870
+right there's nothing there so we come back and so&nbsp;
+six needs to visit itself so we print six six is&nbsp;&nbsp;
+
+00:16:12.870 --> 00:16:19.050
+finished so six returns to its collar we see its&nbsp;
+collar was seven seven just finished up its left&nbsp;&nbsp;
+
+00:16:19.050 --> 00:16:24.270
+subtree so now seven goes to the right seven goes&nbsp;
+to the right and we come to eight what does eight&nbsp;&nbsp;
+
+00:16:24.270 --> 00:16:31.260
+need to do it needs to go to the left to the right&nbsp;
+and to itself so we go left there's nothing here&nbsp;&nbsp;
+
+00:16:31.260 --> 00:16:36.600
+so we come back to eight so eight now needs to&nbsp;
+explore it's right and so now eight is exploring&nbsp;&nbsp;
+
+00:16:36.600 --> 00:16:41.940
+is right we come to the nine so nine needs to&nbsp;
+explore its left there's nothing there so now&nbsp;&nbsp;
+
+00:16:41.940 --> 00:16:48.000
+ninety needs to explore its right there's nothing&nbsp;
+there so now nine only needs to print itself nine&nbsp;&nbsp;
+
+00:16:48.000 --> 00:16:53.400
+returns to its caller eight eight realizes it's&nbsp;
+finished its right subtree and now eight needs to&nbsp;&nbsp;
+
+00:16:53.400 --> 00:16:59.010
+print itself it has nothing left to do it returns&nbsp;
+to seven seven all it needs to do is prints itself&nbsp;&nbsp;
+
+00:16:59.010 --> 00:17:04.470
+seven has nothing left to do it returns to its&nbsp;
+caller ten ten finished its left subtree all it&nbsp;&nbsp;
+
+00:17:04.470 --> 00:17:09.960
+has to do is go right and now we come to eleven&nbsp;
+eleven needs to go to the left eleven does not&nbsp;&nbsp;
+
+00:17:09.960 --> 00:17:15.630
+have anything on its left so 11 goes right we&nbsp;
+come to twenty twenty needs to go left to right&nbsp;&nbsp;
+
+00:17:15.630 --> 00:17:20.640
+and visit itself we go to the left we come to&nbsp;
+fourteen we go to the left there's nothing we&nbsp;&nbsp;
+
+00:17:20.640 --> 00:17:25.560
+go to the right there's nothing we visit the node&nbsp;
+fourteen that's the last task in our stack frame&nbsp;&nbsp;
+
+00:17:25.560 --> 00:17:31.920
+we visit 14 we come back to 20 20 is exhausted its&nbsp;
+left subtree so twenties next task is to go to the&nbsp;&nbsp;
+
+00:17:31.920 --> 00:17:38.670
+right so now we're going to go to the right we&nbsp;
+see 22 22 s job is not to print itself it's to&nbsp;&nbsp;
+
+00:17:38.670 --> 00:17:44.400
+go left to go right and then print itself so now&nbsp;
+22 is going left so there's no from there it needs&nbsp;&nbsp;
+
+00:17:44.400 --> 00:17:48.960
+to go right there's nothing there it needs to&nbsp;
+print itself now we come back to our caller&nbsp;&nbsp;
+
+00:17:48.960 --> 00:17:54.960
+20 it's finished exploring its right subtree now&nbsp;
+20 needs to print itself 20 is finished with its&nbsp;&nbsp;
+
+00:17:54.960 --> 00:18:00.870
+tasks so it comes back to 11 again Levin realizes&nbsp;
+I'm done with my right subtree 11 needs to print&nbsp;&nbsp;
+
+00:18:00.870 --> 00:18:06.810
+itself now and now 11 has nothing to do we return&nbsp;
+to our caller and now we have 10 10 realizes I'm&nbsp;&nbsp;
+
+00:18:06.810 --> 00:18:12.120
+done with my right subtree and now finally 10&nbsp;
+prints itself 10 realizes it has nothing left&nbsp;&nbsp;
+
+00:18:12.120 --> 00:18:17.940
+to do and we've completed our traversal that is&nbsp;
+our post order traversal that is basically how&nbsp;&nbsp;
+
+00:18:17.940 --> 00:18:23.850
+you do it see the thing is you don't always have&nbsp;
+to do this recursively but what we're going to do&nbsp;&nbsp;
+
+00:18:23.850 --> 00:18:28.530
+is there's a certain way we need to visit these&nbsp;
+nodes and however we structure our recursion how&nbsp;&nbsp;
+
+00:18:28.530 --> 00:18:33.990
+every structure our are stacked what items we&nbsp;
+push and in what order is going to change how&nbsp;&nbsp;
+
+00:18:33.990 --> 00:18:39.210
+we visit these nodes it's not that scary to deal&nbsp;
+with binary structures binary tree structures&nbsp;&nbsp;
+
+00:18:39.210 --> 00:18:44.940
+because as long as we know our fundamentals as&nbsp;
+long as we know how to visit nodes we can be&nbsp;&nbsp;
+
+00:18:44.940 --> 00:18:49.860
+very flexible in how we deal with these structures&nbsp;
+I haven't even gotten into breadth-first traversal&nbsp;&nbsp;
+
+00:18:49.860 --> 00:18:55.710
+we can do a zigzag traversal we would use a queue&nbsp;
+for that but that's for another video but I just&nbsp;&nbsp;
+
+00:18:55.710 --> 00:18:59.340
+want to introduce this concept you're probably&nbsp;
+already familiar with this if we are thinking&nbsp;&nbsp;
+
+00:18:59.340 --> 00:19:03.480
+about complexities if we think about any of these&nbsp;
+traversals where we're touching all of the nodes&nbsp;&nbsp;
+
+00:19:03.480 --> 00:19:09.780
+if n is the number of nodes then the upper bound&nbsp;
+we can set on the time we're taking is going to&nbsp;&nbsp;
+
+00:19:09.780 --> 00:19:15.180
+be linear time we're going to scale in a linear&nbsp;
+fashion as our tree gets bigger if we're touching&nbsp;&nbsp;
+
+00:19:15.180 --> 00:19:19.590
+all of the nodes anyway we're going to get more&nbsp;
+familiar with tree complexities and all that it&nbsp;&nbsp;
+
+00:19:19.590 --> 00:19:23.550
+gets fairly straightforward as you do more&nbsp;
+problems but that is all for this video if&nbsp;&nbsp;
+
+00:19:23.550 --> 00:19:28.050
+you liked this video hit the like button subscribe&nbsp;
+to the channel this was a very basic fundamental&nbsp;&nbsp;
+
+00:19:28.050 --> 00:19:32.070
+one of course we have a table of contents so&nbsp;
+you could skip through this I would do not&nbsp;&nbsp;
+
+00:19:32.070 --> 00:19:38.040
+expect anyone to watch all of this but that&nbsp;
+is all for this video and what I'm gonna do.
+

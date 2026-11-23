@@ -9,6 +9,7 @@ venv/
 build/
 dist/
 data/
+/video_deepsearch_benchmark/*/videos/
 models/*
 !models/MODEL_MANIFEST.txt
 Chat/report.md

@@ -312,9 +312,9 @@ async def transcribe_batches(batches, groq_key, progress=print):
 
 def process_video(video_id, groq_key, transcript_source=None, progress=print,
                   download_bar=None, local_video_path=None, visual_enabled=False,
-                  visual_interval=2.0, visual_ocr=True):
+                  visual_interval=2.0, visual_ocr=True, *, job_root=None):
     """Build a searchable job from transcript evidence and optional visual evidence."""
-    folder = DATA_DIR / video_id
+    folder = (DATA_DIR if job_root is None else Path(job_root)) / video_id
     folder.mkdir(parents=True, exist_ok=True)
 
     is_local = video_id.startswith("local_")
@@ -589,9 +589,9 @@ def hybrid_search(query, video, top_k=5):
     return top_five, timings
 
 
-def combined_search(query, video, mode="combined", top_k=5):
+def combined_search(query, video, mode="combined", top_k=5, *, trace=False):
     return search_multimodal(query, video, mode, top_k, get_retrieval,
-                             hybrid_search, bm25_search, reciprocal_rank_fusion)
+                             hybrid_search, bm25_search, reciprocal_rank_fusion, trace=trace)
 
 
 # 5. Summary: the same local OpenAI-compatible provider used in main.py

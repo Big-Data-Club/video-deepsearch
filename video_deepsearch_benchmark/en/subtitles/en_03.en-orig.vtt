@@ -1,0 +1,3288 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:01.990 align:start position:0%
+ 
+Welcome<00:00:00.440><c> back</c><00:00:00.680><c> to</c><00:00:00.800><c> discrete</c><00:00:01.120><c> mathematics.</c>
+
+00:00:01.990 --> 00:00:02.000 align:start position:0%
+Welcome back to discrete mathematics.
+ 
+
+00:00:02.000 --> 00:00:04.590 align:start position:0%
+Welcome back to discrete mathematics.
+Today,<00:00:02.560><c> we're</c><00:00:02.680><c> going</c><00:00:02.800><c> to</c><00:00:02.880><c> take</c><00:00:03.040><c> a</c><00:00:03.080><c> look</c><00:00:03.400><c> at</c>
+
+00:00:04.590 --> 00:00:04.600 align:start position:0%
+Today, we're going to take a look at
+ 
+
+00:00:04.600 --> 00:00:08.710 align:start position:0%
+Today, we're going to take a look at
+isomorphisms<00:00:06.040><c> and</c><00:00:06.560><c> bipartite</c><00:00:07.240><c> graphs.</c><00:00:07.920><c> So,</c>
+
+00:00:08.710 --> 00:00:08.720 align:start position:0%
+isomorphisms and bipartite graphs. So,
+ 
+
+00:00:08.720 --> 00:00:11.150 align:start position:0%
+isomorphisms and bipartite graphs. So,
+here<00:00:09.440><c> is</c><00:00:09.600><c> a</c><00:00:09.640><c> nice</c><00:00:10.000><c> fancy</c><00:00:10.360><c> definition</c><00:00:10.880><c> of</c>
+
+00:00:11.150 --> 00:00:11.160 align:start position:0%
+here is a nice fancy definition of
+ 
+
+00:00:11.160 --> 00:00:13.670 align:start position:0%
+here is a nice fancy definition of
+isomorphisms.<00:00:12.600><c> So,</c>
+
+00:00:13.670 --> 00:00:13.680 align:start position:0%
+isomorphisms. So,
+ 
+
+00:00:13.680 --> 00:00:18.110 align:start position:0%
+isomorphisms. So,
+we<00:00:13.880><c> said</c><00:00:14.120><c> G1</c><00:00:14.600><c> is</c><00:00:14.720><c> equal</c><00:00:15.000><c> to</c><00:00:15.120><c> V1E1,</c><00:00:16.240><c> G2</c><00:00:16.640><c> is</c><00:00:16.800><c> V2E2,</c>
+
+00:00:18.110 --> 00:00:18.120 align:start position:0%
+we said G1 is equal to V1E1, G2 is V2E2,
+ 
+
+00:00:18.120 --> 00:00:21.630 align:start position:0%
+we said G1 is equal to V1E1, G2 is V2E2,
+and<00:00:18.240><c> we</c><00:00:18.320><c> say</c><00:00:18.440><c> that</c><00:00:18.640><c> G1</c><00:00:19.280><c> is</c><00:00:19.760><c> isomorphic</c>
+
+00:00:21.630 --> 00:00:21.640 align:start position:0%
+and we say that G1 is isomorphic
+ 
+
+00:00:21.640 --> 00:00:23.590 align:start position:0%
+and we say that G1 is isomorphic
+to<00:00:21.840><c> G2.</c><00:00:22.800><c> That's</c><00:00:23.000><c> the</c><00:00:23.120><c> symbol</c><00:00:23.400><c> for</c><00:00:23.520><c> an</c>
+
+00:00:23.590 --> 00:00:23.600 align:start position:0%
+to G2. That's the symbol for an
+ 
+
+00:00:23.600 --> 00:00:25.150 align:start position:0%
+to G2. That's the symbol for an
+isomorphism.
+
+00:00:25.150 --> 00:00:25.160 align:start position:0%
+isomorphism.
+ 
+
+00:00:25.160 --> 00:00:31.550 align:start position:0%
+isomorphism.
+If<00:00:25.560><c> we</c><00:00:25.680><c> have</c><00:00:25.840><c> a</c><00:00:25.920><c> function</c><00:00:27.120><c> F</c><00:00:28.040><c> from</c><00:00:29.000><c> V1</c><00:00:30.000><c> to</c><00:00:30.160><c> V2</c>
+
+00:00:31.550 --> 00:00:31.560 align:start position:0%
+If we have a function F from V1 to V2
+ 
+
+00:00:31.560 --> 00:00:34.990 align:start position:0%
+If we have a function F from V1 to V2
+where<00:00:32.439><c> F</c><00:00:32.680><c> is</c><00:00:32.800><c> a</c><00:00:32.880><c> bijection</c><00:00:33.800><c> and</c>
+
+00:00:34.990 --> 00:00:35.000 align:start position:0%
+where F is a bijection and
+ 
+
+00:00:35.000 --> 00:00:40.270 align:start position:0%
+where F is a bijection and
+essentially<00:00:36.400><c> for</c><00:00:36.640><c> all</c><00:00:36.920><c> the</c><00:00:37.120><c> edges</c><00:00:37.800><c> in</c><00:00:38.040><c> E1</c>
+
+00:00:40.270 --> 00:00:40.280 align:start position:0%
+essentially for all the edges in E1
+ 
+
+00:00:40.280 --> 00:00:44.110 align:start position:0%
+essentially for all the edges in E1
+they<00:00:40.600><c> exist</c><00:00:41.120><c> in</c><00:00:41.280><c> E1</c><00:00:41.760><c> only</c><00:00:42.160><c> if</c><00:00:42.960><c> F</c><00:00:43.200><c> of</c><00:00:43.360><c> A</c><00:00:43.520><c> F</c><00:00:43.720><c> of</c><00:00:43.840><c> B</c>
+
+00:00:44.110 --> 00:00:44.120 align:start position:0%
+they exist in E1 only if F of A F of B
+ 
+
+00:00:44.120 --> 00:00:47.110 align:start position:0%
+they exist in E1 only if F of A F of B
+is<00:00:44.280><c> in</c><00:00:44.480><c> E2.</c><00:00:45.040><c> So,</c><00:00:45.240><c> if</c><00:00:45.400><c> AB</c><00:00:45.720><c> is</c><00:00:45.840><c> in</c><00:00:45.960><c> E1,</c><00:00:46.640><c> then</c><00:00:46.800><c> F</c><00:00:47.000><c> of</c>
+
+00:00:47.110 --> 00:00:47.120 align:start position:0%
+is in E2. So, if AB is in E1, then F of
+ 
+
+00:00:47.120 --> 00:00:50.030 align:start position:0%
+is in E2. So, if AB is in E1, then F of
+A<00:00:47.240><c> F</c><00:00:47.480><c> of</c><00:00:47.600><c> B</c><00:00:47.800><c> is</c><00:00:47.960><c> in</c><00:00:48.080><c> E2.</c><00:00:48.800><c> And</c><00:00:48.920><c> you're</c><00:00:49.000><c> saying,</c>
+
+00:00:50.030 --> 00:00:50.040 align:start position:0%
+A F of B is in E2. And you're saying,
+ 
+
+00:00:50.040 --> 00:00:51.790 align:start position:0%
+A F of B is in E2. And you're saying,
+"What<00:00:50.280><c> does</c><00:00:50.400><c> all</c><00:00:50.520><c> of</c><00:00:50.600><c> this</c><00:00:50.760><c> mean?</c><00:00:51.360><c> What</c><00:00:51.560><c> is</c><00:00:51.680><c> an</c>
+
+00:00:51.790 --> 00:00:51.800 align:start position:0%
+"What does all of this mean? What is an
+ 
+
+00:00:51.800 --> 00:00:53.430 align:start position:0%
+"What does all of this mean? What is an
+isomorphism?"<00:00:52.800><c> Okay,</c><00:00:53.000><c> there's</c><00:00:53.360><c> the</c>
+
+00:00:53.430 --> 00:00:53.440 align:start position:0%
+isomorphism?" Okay, there's the
+ 
+
+00:00:53.440 --> 00:00:55.790 align:start position:0%
+isomorphism?" Okay, there's the
+definition.<00:00:54.320><c> Know</c><00:00:54.560><c> the</c><00:00:54.680><c> definition,</c><00:00:55.680><c> but</c>
+
+00:00:55.790 --> 00:00:55.800 align:start position:0%
+definition. Know the definition, but
+ 
+
+00:00:55.800 --> 00:00:57.390 align:start position:0%
+definition. Know the definition, but
+come<00:00:55.960><c> back</c><00:00:56.200><c> to</c><00:00:56.320><c> it</c><00:00:56.440><c> after</c><00:00:56.880><c> I</c><00:00:56.960><c> show</c><00:00:57.200><c> you</c><00:00:57.320><c> an</c>
+
+00:00:57.390 --> 00:00:57.400 align:start position:0%
+come back to it after I show you an
+ 
+
+00:00:57.400 --> 00:00:59.230 align:start position:0%
+come back to it after I show you an
+example.
+
+00:00:59.230 --> 00:00:59.240 align:start position:0%
+example.
+ 
+
+00:00:59.240 --> 00:01:01.590 align:start position:0%
+example.
+Isomorphisms<00:01:00.680><c> are</c><00:01:00.840><c> a</c><00:01:00.920><c> way</c><00:01:01.080><c> of</c><00:01:01.200><c> saying</c><00:01:01.440><c> that</c>
+
+00:01:01.590 --> 00:01:01.600 align:start position:0%
+Isomorphisms are a way of saying that
+ 
+
+00:01:01.600 --> 00:01:04.229 align:start position:0%
+Isomorphisms are a way of saying that
+two<00:01:01.800><c> graphs</c><00:01:02.640><c> have</c><00:01:02.880><c> the</c><00:01:03.040><c> exact</c><00:01:03.680><c> same</c>
+
+00:01:04.229 --> 00:01:04.239 align:start position:0%
+two graphs have the exact same
+ 
+
+00:01:04.239 --> 00:01:06.230 align:start position:0%
+two graphs have the exact same
+properties.<00:01:05.280><c> So,</c>
+
+00:01:06.230 --> 00:01:06.240 align:start position:0%
+properties. So,
+ 
+
+00:01:06.240 --> 00:01:07.910 align:start position:0%
+properties. So,
+here<00:01:06.520><c> I</c><00:01:06.560><c> have</c><00:01:06.760><c> two</c><00:01:06.880><c> graphs.</c>
+
+00:01:07.910 --> 00:01:07.920 align:start position:0%
+here I have two graphs.
+ 
+
+00:01:07.920 --> 00:01:13.030 align:start position:0%
+here I have two graphs.
+I<00:01:08.120><c> have</c><00:01:08.360><c> G1</c><00:01:08.920><c> and</c><00:01:09.080><c> G2,</c><00:01:09.840><c> ABCD,</c><00:01:11.040><c> XYZ,</c><00:01:11.800><c> and</c><00:01:11.960><c> W.</c>
+
+00:01:13.030 --> 00:01:13.040 align:start position:0%
+I have G1 and G2, ABCD, XYZ, and W.
+ 
+
+00:01:13.040 --> 00:01:15.430 align:start position:0%
+I have G1 and G2, ABCD, XYZ, and W.
+These<00:01:13.520><c> are</c><00:01:13.800><c> the</c><00:01:14.000><c> same</c><00:01:14.320><c> graphs.</c>
+
+00:01:15.430 --> 00:01:15.440 align:start position:0%
+These are the same graphs.
+ 
+
+00:01:15.440 --> 00:01:16.790 align:start position:0%
+These are the same graphs.
+So,<00:01:15.720><c> how</c><00:01:15.840><c> do</c><00:01:15.960><c> we</c><00:01:16.080><c> know</c><00:01:16.280><c> they're</c><00:01:16.400><c> the</c><00:01:16.480><c> same</c>
+
+00:01:16.790 --> 00:01:16.800 align:start position:0%
+So, how do we know they're the same
+ 
+
+00:01:16.800 --> 00:01:18.830 align:start position:0%
+So, how do we know they're the same
+graphs?<00:01:17.280><c> Well,</c><00:01:18.080><c> we</c><00:01:18.160><c> can</c><00:01:18.320><c> take</c><00:01:18.520><c> a</c><00:01:18.560><c> look</c><00:01:18.760><c> at</c>
+
+00:01:18.830 --> 00:01:18.840 align:start position:0%
+graphs? Well, we can take a look at
+ 
+
+00:01:18.840 --> 00:01:20.270 align:start position:0%
+graphs? Well, we can take a look at
+their<00:01:19.000><c> edges.</c>
+
+00:01:20.270 --> 00:01:20.280 align:start position:0%
+their edges.
+ 
+
+00:01:20.280 --> 00:01:22.590 align:start position:0%
+their edges.
+So,<00:01:20.720><c> we</c><00:01:20.840><c> can</c><00:01:21.000><c> take</c><00:01:21.200><c> this</c><00:01:21.480><c> edge</c>
+
+00:01:22.590 --> 00:01:22.600 align:start position:0%
+So, we can take this edge
+ 
+
+00:01:22.600 --> 00:01:24.110 align:start position:0%
+So, we can take this edge
+AD
+
+00:01:24.110 --> 00:01:24.120 align:start position:0%
+AD
+ 
+
+00:01:24.120 --> 00:01:26.310 align:start position:0%
+AD
+and<00:01:24.360><c> we</c><00:01:24.440><c> can</c><00:01:24.600><c> say,</c><00:01:25.160><c> "Where</c><00:01:25.400><c> do</c><00:01:25.520><c> we</c><00:01:25.640><c> have</c><00:01:26.000><c> this</c>
+
+00:01:26.310 --> 00:01:26.320 align:start position:0%
+and we can say, "Where do we have this
+ 
+
+00:01:26.320 --> 00:01:27.710 align:start position:0%
+and we can say, "Where do we have this
+edge
+
+00:01:27.710 --> 00:01:27.720 align:start position:0%
+edge
+ 
+
+00:01:27.720 --> 00:01:31.710 align:start position:0%
+edge
+which<00:01:28.000><c> we'll</c><00:01:28.080><c> call</c><00:01:28.920><c> E1</c><00:01:30.120><c> in</c><00:01:30.440><c> G2?"</c>
+
+00:01:31.710 --> 00:01:31.720 align:start position:0%
+which we'll call E1 in G2?"
+ 
+
+00:01:31.720 --> 00:01:33.950 align:start position:0%
+which we'll call E1 in G2?"
+Well,<00:01:32.680><c> it</c><00:01:32.720><c> kind</c><00:01:32.880><c> of</c><00:01:32.960><c> looks</c><00:01:33.160><c> like</c><00:01:33.280><c> this</c><00:01:33.480><c> edge</c>
+
+00:01:33.950 --> 00:01:33.960 align:start position:0%
+Well, it kind of looks like this edge
+ 
+
+00:01:33.960 --> 00:01:36.270 align:start position:0%
+Well, it kind of looks like this edge
+right<00:01:34.280><c> here.</c>
+
+00:01:36.270 --> 00:01:36.280 align:start position:0%
+right here.
+ 
+
+00:01:36.280 --> 00:01:38.310 align:start position:0%
+right here.
+from<00:01:36.600><c> XW</c>
+
+00:01:38.310 --> 00:01:38.320 align:start position:0%
+from XW
+ 
+
+00:01:38.320 --> 00:01:40.310 align:start position:0%
+from XW
+Because<00:01:39.000><c> when</c><00:01:39.160><c> you</c><00:01:39.240><c> think</c><00:01:39.440><c> about</c><00:01:39.720><c> it,</c><00:01:40.040><c> if</c><00:01:40.200><c> we</c>
+
+00:01:40.310 --> 00:01:40.320 align:start position:0%
+Because when you think about it, if we
+ 
+
+00:01:40.320 --> 00:01:43.950 align:start position:0%
+Because when you think about it, if we
+just<00:01:40.560><c> move</c><00:01:40.880><c> this</c><00:01:41.160><c> D</c><00:01:42.120><c> in</c><00:01:42.320><c> here</c>
+
+00:01:43.950 --> 00:01:43.960 align:start position:0%
+just move this D in here
+ 
+
+00:01:43.960 --> 00:01:46.470 align:start position:0%
+just move this D in here
+then<00:01:44.240><c> we'd</c><00:01:44.400><c> have</c><00:01:44.560><c> the</c><00:01:44.680><c> exact</c><00:01:45.040><c> same</c><00:01:45.200><c> graph.</c>
+
+00:01:46.470 --> 00:01:46.480 align:start position:0%
+then we'd have the exact same graph.
+ 
+
+00:01:46.480 --> 00:01:48.710 align:start position:0%
+then we'd have the exact same graph.
+So,<00:01:46.760><c> an</c><00:01:46.880><c> isomorphism</c><00:01:47.760><c> says,</c><00:01:48.120><c> "Well,</c><00:01:48.480><c> look,</c>
+
+00:01:48.710 --> 00:01:48.720 align:start position:0%
+So, an isomorphism says, "Well, look,
+ 
+
+00:01:48.720 --> 00:01:51.430 align:start position:0%
+So, an isomorphism says, "Well, look,
+these<00:01:49.000><c> graphs</c><00:01:49.440><c> aren't</c>
+
+00:01:51.430 --> 00:01:51.440 align:start position:0%
+these graphs aren't
+ 
+
+00:01:51.440 --> 00:01:53.270 align:start position:0%
+these graphs aren't
+exactly<00:01:52.120><c> the</c><00:01:52.240><c> same</c><00:01:52.720><c> because</c><00:01:53.000><c> we</c><00:01:53.080><c> have</c>
+
+00:01:53.270 --> 00:01:53.280 align:start position:0%
+exactly the same because we have
+ 
+
+00:01:53.280 --> 00:01:55.470 align:start position:0%
+exactly the same because we have
+different<00:01:53.640><c> labels</c><00:01:54.040><c> on</c><00:01:54.160><c> the</c><00:01:54.240><c> nodes</c><00:01:55.200><c> and</c><00:01:55.360><c> we</c>
+
+00:01:55.470 --> 00:01:55.480 align:start position:0%
+different labels on the nodes and we
+ 
+
+00:01:55.480 --> 00:01:57.750 align:start position:0%
+different labels on the nodes and we
+have<00:01:55.800><c> different</c><00:01:56.080><c> positions</c><00:01:56.600><c> for</c><00:01:56.760><c> the</c><00:01:56.880><c> nodes,</c>
+
+00:01:57.750 --> 00:01:57.760 align:start position:0%
+have different positions for the nodes,
+ 
+
+00:01:57.760 --> 00:01:59.270 align:start position:0%
+have different positions for the nodes,
+but<00:01:57.960><c> structurally</c>
+
+00:01:59.270 --> 00:01:59.280 align:start position:0%
+but structurally
+ 
+
+00:01:59.280 --> 00:02:01.030 align:start position:0%
+but structurally
+they<00:01:59.440><c> have</c><00:01:59.680><c> the</c><00:01:59.800><c> same</c><00:02:00.200><c> sort</c><00:02:00.480><c> of</c><00:02:00.720><c> edge</c>
+
+00:02:01.030 --> 00:02:01.040 align:start position:0%
+they have the same sort of edge
+ 
+
+00:02:01.040 --> 00:02:02.750 align:start position:0%
+they have the same sort of edge
+structure,<00:02:01.600><c> they</c><00:02:01.720><c> have</c><00:02:01.840><c> the</c><00:02:01.920><c> same</c><00:02:02.200><c> vertex</c>
+
+00:02:02.750 --> 00:02:02.760 align:start position:0%
+structure, they have the same vertex
+ 
+
+00:02:02.760 --> 00:02:05.750 align:start position:0%
+structure, they have the same vertex
+structure.<00:02:03.800><c> So,</c><00:02:04.760><c> maybe</c><00:02:05.040><c> these</c><00:02:05.280><c> graphs</c><00:02:05.600><c> have</c>
+
+00:02:05.750 --> 00:02:05.760 align:start position:0%
+structure. So, maybe these graphs have
+ 
+
+00:02:05.760 --> 00:02:08.029 align:start position:0%
+structure. So, maybe these graphs have
+the<00:02:05.880><c> exact</c><00:02:06.320><c> same</c><00:02:06.560><c> properties.</c><00:02:07.720><c> So,</c><00:02:07.840><c> if</c><00:02:07.960><c> I</c>
+
+00:02:08.029 --> 00:02:08.039 align:start position:0%
+the exact same properties. So, if I
+ 
+
+00:02:08.039 --> 00:02:09.510 align:start position:0%
+the exact same properties. So, if I
+figure<00:02:08.320><c> out</c><00:02:08.440><c> one</c><00:02:08.560><c> thing</c><00:02:08.759><c> about</c><00:02:09.000><c> one</c><00:02:09.160><c> graph,</c><00:02:09.479><c> I</c>
+
+00:02:09.510 --> 00:02:09.520 align:start position:0%
+figure out one thing about one graph, I
+ 
+
+00:02:09.520 --> 00:02:10.749 align:start position:0%
+figure out one thing about one graph, I
+can<00:02:09.679><c> say,</c><00:02:09.880><c> "Look,</c><00:02:10.119><c> it's</c><00:02:10.280><c> the</c><00:02:10.360><c> same</c><00:02:10.600><c> in</c><00:02:10.679><c> the</c>
+
+00:02:10.749 --> 00:02:10.759 align:start position:0%
+can say, "Look, it's the same in the
+ 
+
+00:02:10.759 --> 00:02:13.030 align:start position:0%
+can say, "Look, it's the same in the
+other<00:02:10.920><c> graph."</c><00:02:11.760><c> So,</c>
+
+00:02:13.030 --> 00:02:13.040 align:start position:0%
+other graph." So,
+ 
+
+00:02:13.040 --> 00:02:15.150 align:start position:0%
+other graph." So,
+essentially<00:02:13.640><c> G1</c><00:02:14.040><c> and</c><00:02:14.120><c> G2</c><00:02:14.440><c> are</c><00:02:14.560><c> isomorphic</c>
+
+00:02:15.150 --> 00:02:15.160 align:start position:0%
+essentially G1 and G2 are isomorphic
+ 
+
+00:02:15.160 --> 00:02:17.310 align:start position:0%
+essentially G1 and G2 are isomorphic
+because<00:02:15.440><c> they</c><00:02:15.560><c> have</c><00:02:15.800><c> the</c><00:02:15.959><c> same</c><00:02:16.600><c> structural</c>
+
+00:02:17.310 --> 00:02:17.320 align:start position:0%
+because they have the same structural
+ 
+
+00:02:17.320 --> 00:02:21.230 align:start position:0%
+because they have the same structural
+properties.<00:02:18.520><c> So,</c><00:02:19.200><c> let's</c><00:02:19.520><c> map</c>
+
+00:02:21.230 --> 00:02:21.240 align:start position:0%
+properties. So, let's map
+ 
+
+00:02:21.240 --> 00:02:24.230 align:start position:0%
+properties. So, let's map
+our<00:02:21.600><c> vertices</c><00:02:22.160><c> from</c><00:02:22.320><c> G1</c><00:02:22.720><c> onto</c><00:02:22.959><c> G2.</c><00:02:23.880><c> So,</c><00:02:24.040><c> this</c>
+
+00:02:24.230 --> 00:02:24.240 align:start position:0%
+our vertices from G1 onto G2. So, this
+ 
+
+00:02:24.240 --> 00:02:26.870 align:start position:0%
+our vertices from G1 onto G2. So, this
+function<00:02:24.600><c> takes</c><00:02:25.000><c> A</c><00:02:25.600><c> and</c><00:02:25.720><c> it</c><00:02:25.840><c> says,</c>
+
+00:02:26.870 --> 00:02:26.880 align:start position:0%
+function takes A and it says,
+ 
+
+00:02:26.880 --> 00:02:29.470 align:start position:0%
+function takes A and it says,
+"Okay,<00:02:27.720><c> which</c><00:02:28.000><c> vertex</c><00:02:28.520><c> does</c><00:02:28.760><c> A</c><00:02:28.920><c> represent</c><00:02:29.400><c> in</c>
+
+00:02:29.470 --> 00:02:29.480 align:start position:0%
+"Okay, which vertex does A represent in
+ 
+
+00:02:29.480 --> 00:02:32.310 align:start position:0%
+"Okay, which vertex does A represent in
+G2?"<00:02:30.320><c> And</c><00:02:30.680><c> that's</c><00:02:30.880><c> going</c><00:02:31.000><c> to</c><00:02:31.080><c> be</c><00:02:31.240><c> X.</c>
+
+00:02:32.310 --> 00:02:32.320 align:start position:0%
+G2?" And that's going to be X.
+ 
+
+00:02:32.320 --> 00:02:35.270 align:start position:0%
+G2?" And that's going to be X.
+Okay,<00:02:32.760><c> what</c><00:02:32.920><c> about</c><00:02:33.160><c> D?</c><00:02:34.000><c> Well,</c><00:02:34.320><c> D</c><00:02:34.720><c> is</c><00:02:35.000><c> sort</c><00:02:35.200><c> of</c>
+
+00:02:35.270 --> 00:02:35.280 align:start position:0%
+Okay, what about D? Well, D is sort of
+ 
+
+00:02:35.280 --> 00:02:40.470 align:start position:0%
+Okay, what about D? Well, D is sort of
+the<00:02:35.360><c> same</c><00:02:35.640><c> thing</c><00:02:35.840><c> as</c><00:02:35.959><c> W,</c><00:02:36.400><c> so</c><00:02:36.640><c> F</c><00:02:36.920><c> maps</c><00:02:37.280><c> D</c><00:02:38.160><c> to</c><00:02:38.440><c> W.</c><00:02:39.560><c> C</c>
+
+00:02:40.470 --> 00:02:40.480 align:start position:0%
+the same thing as W, so F maps D to W. C
+ 
+
+00:02:40.480 --> 00:02:42.750 align:start position:0%
+the same thing as W, so F maps D to W. C
+goes<00:02:40.840><c> to</c><00:02:41.720><c> Z</c>
+
+00:02:42.750 --> 00:02:42.760 align:start position:0%
+goes to Z
+ 
+
+00:02:42.760 --> 00:02:46.150 align:start position:0%
+goes to Z
+and<00:02:43.240><c> B</c><00:02:44.120><c> goes</c><00:02:44.560><c> to</c><00:02:44.720><c> Y.</c>
+
+00:02:46.150 --> 00:02:46.160 align:start position:0%
+and B goes to Y.
+ 
+
+00:02:46.160 --> 00:02:49.110 align:start position:0%
+and B goes to Y.
+So,<00:02:46.959><c> this</c><00:02:47.160><c> is</c><00:02:47.280><c> our</c><00:02:47.480><c> isomorphism</c><00:02:48.280><c> here.</c><00:02:48.880><c> And</c><00:02:49.000><c> we</c>
+
+00:02:49.110 --> 00:02:49.120 align:start position:0%
+So, this is our isomorphism here. And we
+ 
+
+00:02:49.120 --> 00:02:51.070 align:start position:0%
+So, this is our isomorphism here. And we
+can<00:02:49.280><c> check</c><00:02:49.680><c> to</c><00:02:49.800><c> make</c><00:02:50.000><c> sure</c><00:02:50.200><c> the</c><00:02:50.400><c> edges</c><00:02:50.800><c> are</c><00:02:50.959><c> the</c>
+
+00:02:51.070 --> 00:02:51.080 align:start position:0%
+can check to make sure the edges are the
+ 
+
+00:02:51.080 --> 00:02:55.350 align:start position:0%
+can check to make sure the edges are the
+same.<00:02:51.959><c> So,</c><00:02:52.200><c> in</c><00:02:52.360><c> G1,</c><00:02:53.160><c> we</c><00:02:53.320><c> have</c><00:02:53.600><c> edges</c><00:02:54.120><c> AD,</c>
+
+00:02:55.350 --> 00:02:55.360 align:start position:0%
+same. So, in G1, we have edges AD,
+ 
+
+00:02:55.360 --> 00:03:00.910 align:start position:0%
+same. So, in G1, we have edges AD,
+AB,<00:02:56.680><c> AC,</c><00:02:57.920><c> and</c><00:02:58.320><c> B</c><00:02:59.160><c> C.</c>
+
+00:03:00.910 --> 00:03:00.920 align:start position:0%
+AB, AC, and B C.
+ 
+
+00:03:00.920 --> 00:03:02.190 align:start position:0%
+AB, AC, and B C.
+So,
+
+00:03:02.190 --> 00:03:02.200 align:start position:0%
+So,
+ 
+
+00:03:02.200 --> 00:03:05.030 align:start position:0%
+So,
+all<00:03:02.480><c> of</c><00:03:02.560><c> our</c><00:03:02.800><c> A's</c><00:03:03.440><c> have</c><00:03:03.600><c> turned</c><00:03:03.840><c> to</c><00:03:03.959><c> X's.</c><00:03:04.920><c> So,</c>
+
+00:03:05.030 --> 00:03:05.040 align:start position:0%
+all of our A's have turned to X's. So,
+ 
+
+00:03:05.040 --> 00:03:07.830 align:start position:0%
+all of our A's have turned to X's. So,
+we<00:03:05.160><c> have</c><00:03:05.480><c> XXX.</c>
+
+00:03:07.830 --> 00:03:07.840 align:start position:0%
+we have XXX.
+ 
+
+00:03:07.840 --> 00:03:10.949 align:start position:0%
+we have XXX.
+All<00:03:08.080><c> of</c><00:03:08.200><c> our</c><00:03:08.320><c> B's</c><00:03:08.760><c> turn</c><00:03:09.040><c> to</c><00:03:09.239><c> Y.</c>
+
+00:03:10.949 --> 00:03:10.959 align:start position:0%
+All of our B's turn to Y.
+ 
+
+00:03:10.959 --> 00:03:14.710 align:start position:0%
+All of our B's turn to Y.
+All<00:03:11.239><c> of</c><00:03:11.320><c> our</c><00:03:11.440><c> C's</c><00:03:12.000><c> turn</c><00:03:12.360><c> to</c><00:03:13.080><c> Z's.</c>
+
+00:03:14.710 --> 00:03:14.720 align:start position:0%
+All of our C's turn to Z's.
+ 
+
+00:03:14.720 --> 00:03:18.830 align:start position:0%
+All of our C's turn to Z's.
+And<00:03:15.080><c> all</c><00:03:15.280><c> of</c><00:03:15.400><c> our</c><00:03:15.519><c> D's</c><00:03:16.360><c> turn</c><00:03:16.680><c> to</c><00:03:16.840><c> W's.</c><00:03:17.880><c> So,</c><00:03:18.680><c> we</c>
+
+00:03:18.830 --> 00:03:18.840 align:start position:0%
+And all of our D's turn to W's. So, we
+ 
+
+00:03:18.840 --> 00:03:22.870 align:start position:0%
+And all of our D's turn to W's. So, we
+have<00:03:19.160><c> AD</c><00:03:19.720><c> in</c><00:03:19.880><c> G1,</c><00:03:21.200><c> so</c><00:03:21.400><c> we</c><00:03:21.519><c> should</c><00:03:21.720><c> have</c><00:03:22.000><c> XW</c><00:03:22.760><c> in</c>
+
+00:03:22.870 --> 00:03:22.880 align:start position:0%
+have AD in G1, so we should have XW in
+ 
+
+00:03:22.880 --> 00:03:27.710 align:start position:0%
+have AD in G1, so we should have XW in
+G2.<00:03:23.640><c> Okay,</c><00:03:23.880><c> that's</c><00:03:24.080><c> good.</c><00:03:25.000><c> We</c><00:03:25.239><c> have</c><00:03:25.600><c> AB</c><00:03:26.840><c> in</c><00:03:27.000><c> G1,</c>
+
+00:03:27.710 --> 00:03:27.720 align:start position:0%
+G2. Okay, that's good. We have AB in G1,
+ 
+
+00:03:27.720 --> 00:03:30.070 align:start position:0%
+G2. Okay, that's good. We have AB in G1,
+so<00:03:27.840><c> we</c><00:03:27.920><c> should</c><00:03:28.080><c> have</c><00:03:28.320><c> XY</c><00:03:28.920><c> in</c><00:03:29.040><c> G2.</c><00:03:29.680><c> Okay,</c><00:03:29.840><c> that's</c>
+
+00:03:30.070 --> 00:03:30.080 align:start position:0%
+so we should have XY in G2. Okay, that's
+ 
+
+00:03:30.080 --> 00:03:34.509 align:start position:0%
+so we should have XY in G2. Okay, that's
+good.<00:03:30.920><c> We</c><00:03:31.080><c> have</c><00:03:31.959><c> AC</c><00:03:32.920><c> in</c><00:03:33.080><c> G1,</c><00:03:34.120><c> so</c><00:03:34.239><c> we</c><00:03:34.360><c> should</c>
+
+00:03:34.509 --> 00:03:34.519 align:start position:0%
+good. We have AC in G1, so we should
+ 
+
+00:03:34.519 --> 00:03:37.229 align:start position:0%
+good. We have AC in G1, so we should
+have<00:03:34.760><c> XZ</c><00:03:35.200><c> in</c><00:03:35.320><c> G2.</c><00:03:36.080><c> That's</c><00:03:36.280><c> good.</c>
+
+00:03:37.229 --> 00:03:37.239 align:start position:0%
+have XZ in G2. That's good.
+ 
+
+00:03:37.239 --> 00:03:39.270 align:start position:0%
+have XZ in G2. That's good.
+And<00:03:37.519><c> we</c><00:03:37.640><c> have</c><00:03:37.880><c> BC</c>
+
+00:03:39.270 --> 00:03:39.280 align:start position:0%
+And we have BC
+ 
+
+00:03:39.280 --> 00:03:44.509 align:start position:0%
+And we have BC
+in<00:03:39.480><c> G1,</c><00:03:40.519><c> so</c><00:03:40.640><c> we</c><00:03:40.760><c> should</c><00:03:40.920><c> have</c><00:03:41.200><c> YZ</c><00:03:42.360><c> in</c><00:03:42.560><c> G2.</c>
+
+00:03:44.509 --> 00:03:44.519 align:start position:0%
+in G1, so we should have YZ in G2.
+ 
+
+00:03:44.519 --> 00:03:45.670 align:start position:0%
+in G1, so we should have YZ in G2.
+Okay.
+
+00:03:45.670 --> 00:03:45.680 align:start position:0%
+Okay.
+ 
+
+00:03:45.680 --> 00:03:48.350 align:start position:0%
+Okay.
+So,<00:03:45.920><c> now</c><00:03:46.080><c> that</c><00:03:46.200><c> we've</c><00:03:46.440><c> seen</c><00:03:47.160><c> with</c><00:03:47.320><c> the</c><00:03:47.440><c> graph</c>
+
+00:03:48.350 --> 00:03:48.360 align:start position:0%
+So, now that we've seen with the graph
+ 
+
+00:03:48.360 --> 00:03:50.830 align:start position:0%
+So, now that we've seen with the graph
+how<00:03:48.560><c> isomorphisms</c><00:03:49.400><c> work,</c><00:03:50.160><c> let's</c><00:03:50.320><c> go</c><00:03:50.480><c> back</c><00:03:50.720><c> to</c>
+
+00:03:50.830 --> 00:03:50.840 align:start position:0%
+how isomorphisms work, let's go back to
+ 
+
+00:03:50.840 --> 00:03:52.470 align:start position:0%
+how isomorphisms work, let's go back to
+the<00:03:51.000><c> definition.</c>
+
+00:03:52.470 --> 00:03:52.480 align:start position:0%
+the definition.
+ 
+
+00:03:52.480 --> 00:03:55.230 align:start position:0%
+the definition.
+Okay.<00:03:53.400><c> So,</c><00:03:53.600><c> there's</c><00:03:53.760><c> a</c><00:03:53.840><c> function</c>
+
+00:03:55.230 --> 00:03:55.240 align:start position:0%
+Okay. So, there's a function
+ 
+
+00:03:55.240 --> 00:03:58.710 align:start position:0%
+Okay. So, there's a function
+from<00:03:55.520><c> V1</c><00:03:56.440><c> to</c><00:03:56.600><c> V2.</c><00:03:57.520><c> What</c><00:03:57.680><c> does</c><00:03:57.800><c> that</c><00:03:57.960><c> mean?</c><00:03:58.600><c> That</c>
+
+00:03:58.710 --> 00:03:58.720 align:start position:0%
+from V1 to V2. What does that mean? That
+ 
+
+00:03:58.720 --> 00:04:01.510 align:start position:0%
+from V1 to V2. What does that mean? That
+means<00:03:58.920><c> that</c><00:03:59.040><c> the</c><00:03:59.160><c> nodes</c><00:04:00.160><c> in</c><00:04:00.280><c> G1,</c><00:04:01.280><c> these</c>
+
+00:04:01.510 --> 00:04:01.520 align:start position:0%
+means that the nodes in G1, these
+ 
+
+00:04:01.520 --> 00:04:03.950 align:start position:0%
+means that the nodes in G1, these
+letters,<00:04:02.480><c> they</c><00:04:02.760><c> map</c>
+
+00:04:03.950 --> 00:04:03.960 align:start position:0%
+letters, they map
+ 
+
+00:04:03.960 --> 00:04:11.150 align:start position:0%
+letters, they map
+on<00:04:04.760><c> to</c><00:04:05.200><c> nodes</c><00:04:06.280><c> in</c><00:04:07.200><c> the</c><00:04:07.760><c> second</c><00:04:09.000><c> graph.</c>
+
+00:04:11.150 --> 00:04:11.160 align:start position:0%
+on to nodes in the second graph.
+ 
+
+00:04:11.160 --> 00:04:13.430 align:start position:0%
+on to nodes in the second graph.
+So,<00:04:11.400><c> that's</c><00:04:11.680><c> the</c><00:04:11.800><c> function.</c>
+
+00:04:13.430 --> 00:04:13.440 align:start position:0%
+So, that's the function.
+ 
+
+00:04:13.440 --> 00:04:15.670 align:start position:0%
+So, that's the function.
+It<00:04:13.680><c> goes</c><00:04:13.920><c> from</c><00:04:14.080><c> the</c><00:04:14.160><c> set</c><00:04:14.400><c> of</c><00:04:14.520><c> V1</c><00:04:15.120><c> to</c><00:04:15.280><c> the</c><00:04:15.400><c> set</c><00:04:15.560><c> of</c>
+
+00:04:15.670 --> 00:04:15.680 align:start position:0%
+It goes from the set of V1 to the set of
+ 
+
+00:04:15.680 --> 00:04:19.030 align:start position:0%
+It goes from the set of V1 to the set of
+V2.<00:04:16.480><c> So,</c><00:04:16.640><c> F</c><00:04:16.840><c> is</c><00:04:16.959><c> bijective,</c><00:04:17.920><c> which</c><00:04:18.120><c> means</c><00:04:18.359><c> that</c>
+
+00:04:19.030 --> 00:04:19.040 align:start position:0%
+V2. So, F is bijective, which means that
+ 
+
+00:04:19.040 --> 00:04:21.150 align:start position:0%
+V2. So, F is bijective, which means that
+all<00:04:19.280><c> nodes</c><00:04:19.640><c> have</c><00:04:19.799><c> a</c><00:04:19.880><c> corresponding</c><00:04:20.519><c> node</c><00:04:21.040><c> in</c>
+
+00:04:21.150 --> 00:04:21.160 align:start position:0%
+all nodes have a corresponding node in
+ 
+
+00:04:21.160 --> 00:04:23.909 align:start position:0%
+all nodes have a corresponding node in
+the<00:04:21.239><c> previous</c><00:04:21.640><c> graph.</c><00:04:22.480><c> And</c><00:04:23.360><c> each</c><00:04:23.600><c> node</c><00:04:23.760><c> in</c><00:04:23.840><c> the</c>
+
+00:04:23.909 --> 00:04:23.919 align:start position:0%
+the previous graph. And each node in the
+ 
+
+00:04:23.919 --> 00:04:26.430 align:start position:0%
+the previous graph. And each node in the
+first<00:04:24.200><c> graph</c><00:04:24.640><c> goes</c><00:04:24.880><c> to</c><00:04:25.000><c> exactly</c><00:04:25.680><c> one</c><00:04:25.880><c> node</c><00:04:26.240><c> in</c>
+
+00:04:26.430 --> 00:04:26.440 align:start position:0%
+first graph goes to exactly one node in
+ 
+
+00:04:26.440 --> 00:04:27.790 align:start position:0%
+first graph goes to exactly one node in
+the<00:04:26.520><c> second</c><00:04:26.800><c> graph.</c>
+
+00:04:27.790 --> 00:04:27.800 align:start position:0%
+the second graph.
+ 
+
+00:04:27.800 --> 00:04:28.990 align:start position:0%
+the second graph.
+Okay.
+
+00:04:28.990 --> 00:04:29.000 align:start position:0%
+Okay.
+ 
+
+00:04:29.000 --> 00:04:30.230 align:start position:0%
+Okay.
+And
+
+00:04:30.230 --> 00:04:30.240 align:start position:0%
+And
+ 
+
+00:04:30.240 --> 00:04:32.310 align:start position:0%
+And
+if<00:04:30.480><c> there's</c><00:04:30.640><c> an</c><00:04:30.760><c> edge</c><00:04:31.080><c> in</c><00:04:31.560><c> the</c><00:04:31.680><c> first</c><00:04:31.919><c> graph,</c>
+
+00:04:32.310 --> 00:04:32.320 align:start position:0%
+if there's an edge in the first graph,
+ 
+
+00:04:32.320 --> 00:04:33.590 align:start position:0%
+if there's an edge in the first graph,
+that<00:04:32.560><c> edge</c><00:04:32.760><c> is</c><00:04:32.840><c> going</c><00:04:33.000><c> to</c><00:04:33.080><c> be</c><00:04:33.160><c> in</c><00:04:33.200><c> the</c><00:04:33.280><c> second</c>
+
+00:04:33.590 --> 00:04:33.600 align:start position:0%
+that edge is going to be in the second
+ 
+
+00:04:33.600 --> 00:04:34.710 align:start position:0%
+that edge is going to be in the second
+graph.
+
+00:04:34.710 --> 00:04:34.720 align:start position:0%
+graph.
+ 
+
+00:04:34.720 --> 00:04:36.790 align:start position:0%
+graph.
+So,<00:04:34.960><c> this</c><00:04:35.120><c> part</c><00:04:35.400><c> two</c><00:04:35.680><c> here,</c>
+
+00:04:36.790 --> 00:04:36.800 align:start position:0%
+So, this part two here,
+ 
+
+00:04:36.800 --> 00:04:38.190 align:start position:0%
+So, this part two here,
+we<00:04:37.000><c> showed</c>
+
+00:04:38.190 --> 00:04:38.200 align:start position:0%
+we showed
+ 
+
+00:04:38.200 --> 00:04:41.630 align:start position:0%
+we showed
+down<00:04:38.600><c> below</c><00:04:39.640><c> with</c><00:04:39.919><c> our</c><00:04:40.240><c> edge</c><00:04:40.440><c> mappings.</c>
+
+00:04:41.630 --> 00:04:41.640 align:start position:0%
+down below with our edge mappings.
+ 
+
+00:04:41.640 --> 00:04:43.190 align:start position:0%
+down below with our edge mappings.
+So,
+
+00:04:43.190 --> 00:04:43.200 align:start position:0%
+So,
+ 
+
+00:04:43.200 --> 00:04:46.230 align:start position:0%
+So,
+this<00:04:43.600><c> is</c><00:04:43.840><c> essentially</c><00:04:44.960><c> part</c><00:04:45.280><c> one,</c>
+
+00:04:46.230 --> 00:04:46.240 align:start position:0%
+this is essentially part one,
+ 
+
+00:04:46.240 --> 00:04:49.270 align:start position:0%
+this is essentially part one,
+and<00:04:46.600><c> this</c><00:04:46.760><c> is</c><00:04:46.880><c> part</c><00:04:47.120><c> two</c><00:04:47.280><c> of</c><00:04:47.400><c> our</c><00:04:47.480><c> definition.</c>
+
+00:04:49.270 --> 00:04:49.280 align:start position:0%
+and this is part two of our definition.
+ 
+
+00:04:49.280 --> 00:04:52.870 align:start position:0%
+and this is part two of our definition.
+So,<00:04:49.480><c> that's</c><00:04:49.720><c> an</c><00:04:49.800><c> isomorphism.</c>
+
+00:04:52.870 --> 00:04:52.880 align:start position:0%
+ 
+ 
+
+00:04:52.880 --> 00:04:54.310 align:start position:0%
+ 
+So,<00:04:53.160><c> here's</c>
+
+00:04:54.310 --> 00:04:54.320 align:start position:0%
+So, here's
+ 
+
+00:04:54.320 --> 00:04:56.630 align:start position:0%
+So, here's
+another<00:04:54.720><c> example.</c>
+
+00:04:56.630 --> 00:04:56.640 align:start position:0%
+another example.
+ 
+
+00:04:56.640 --> 00:04:59.830 align:start position:0%
+another example.
+We<00:04:56.880><c> have</c><00:04:57.800><c> this</c><00:04:58.040><c> graph</c><00:04:58.280><c> on</c><00:04:58.400><c> the</c><00:04:58.480><c> left</c><00:04:58.720><c> G1</c><00:04:59.680><c> and</c>
+
+00:04:59.830 --> 00:04:59.840 align:start position:0%
+We have this graph on the left G1 and
+ 
+
+00:04:59.840 --> 00:05:02.950 align:start position:0%
+We have this graph on the left G1 and
+this<00:04:59.960><c> graph</c><00:05:00.240><c> on</c><00:05:00.320><c> the</c><00:05:00.400><c> right</c><00:05:00.640><c> G2.</c><00:05:01.760><c> And</c><00:05:02.720><c> to</c><00:05:02.840><c> be</c>
+
+00:05:02.950 --> 00:05:02.960 align:start position:0%
+this graph on the right G2. And to be
+ 
+
+00:05:02.960 --> 00:05:05.350 align:start position:0%
+this graph on the right G2. And to be
+nice,<00:05:03.800><c> I've</c><00:05:04.120><c> given</c><00:05:04.400><c> them</c><00:05:04.600><c> the</c><00:05:04.720><c> exact</c><00:05:05.160><c> same</c>
+
+00:05:05.350 --> 00:05:05.360 align:start position:0%
+nice, I've given them the exact same
+ 
+
+00:05:05.360 --> 00:05:10.790 align:start position:0%
+nice, I've given them the exact same
+labels.<00:05:06.200><c> So,</c><00:05:07.160><c> f</c><00:05:07.440><c> of</c><00:05:07.640><c> 1</c><00:05:08.480><c> is</c><00:05:08.640><c> equal</c><00:05:08.880><c> to</c><00:05:09.000><c> 1,</c><00:05:10.040><c> f</c><00:05:10.280><c> of</c><00:05:10.440><c> 2</c>
+
+00:05:10.790 --> 00:05:10.800 align:start position:0%
+labels. So, f of 1 is equal to 1, f of 2
+ 
+
+00:05:10.800 --> 00:05:13.470 align:start position:0%
+labels. So, f of 1 is equal to 1, f of 2
+is<00:05:10.960><c> equal</c><00:05:11.200><c> to</c><00:05:11.360><c> 2,</c><00:05:12.200><c> all</c><00:05:12.360><c> the</c><00:05:12.440><c> way</c><00:05:12.600><c> down</c><00:05:12.919><c> to</c><00:05:13.120><c> f</c><00:05:13.320><c> of</c>
+
+00:05:13.470 --> 00:05:13.480 align:start position:0%
+is equal to 2, all the way down to f of
+ 
+
+00:05:13.480 --> 00:05:16.630 align:start position:0%
+is equal to 2, all the way down to f of
+10<00:05:14.240><c> is</c><00:05:14.480><c> equal</c><00:05:14.720><c> to</c><00:05:14.840><c> 10.</c>
+
+00:05:16.630 --> 00:05:16.640 align:start position:0%
+10 is equal to 10.
+ 
+
+00:05:16.640 --> 00:05:20.870 align:start position:0%
+10 is equal to 10.
+So,<00:05:17.720><c> I</c><00:05:17.880><c> arranged</c><00:05:18.280><c> sort</c><00:05:18.440><c> of</c><00:05:18.520><c> a</c><00:05:18.600><c> grid</c><00:05:19.160><c> in</c><00:05:19.320><c> G1.</c><00:05:20.560><c> And</c>
+
+00:05:20.870 --> 00:05:20.880 align:start position:0%
+So, I arranged sort of a grid in G1. And
+ 
+
+00:05:20.880 --> 00:05:23.390 align:start position:0%
+So, I arranged sort of a grid in G1. And
+for<00:05:21.040><c> G2,</c><00:05:21.840><c> I</c><00:05:21.960><c> arranged</c><00:05:22.520><c> this</c><00:05:23.040><c> sort</c><00:05:23.280><c> of</c>
+
+00:05:23.390 --> 00:05:23.400 align:start position:0%
+for G2, I arranged this sort of
+ 
+
+00:05:23.400 --> 00:05:26.270 align:start position:0%
+for G2, I arranged this sort of
+interesting-looking<00:05:24.160><c> step</c><00:05:24.600><c> ladder.</c>
+
+00:05:26.270 --> 00:05:26.280 align:start position:0%
+interesting-looking step ladder.
+ 
+
+00:05:26.280 --> 00:05:29.230 align:start position:0%
+interesting-looking step ladder.
+And<00:05:26.760><c> these</c><00:05:26.960><c> are</c><00:05:27.040><c> the</c><00:05:27.160><c> exact</c><00:05:27.600><c> same</c><00:05:27.800><c> graph.</c>
+
+00:05:29.230 --> 00:05:29.240 align:start position:0%
+And these are the exact same graph.
+ 
+
+00:05:29.240 --> 00:05:33.190 align:start position:0%
+And these are the exact same graph.
+G1<00:05:29.880><c> is</c><00:05:30.120><c> G2.</c><00:05:30.560><c> G1</c><00:05:30.919><c> is</c><00:05:31.120><c> isomorphic</c><00:05:31.800><c> to</c><00:05:31.919><c> G2.</c><00:05:32.960><c> So,</c><00:05:33.080><c> we</c>
+
+00:05:33.190 --> 00:05:33.200 align:start position:0%
+G1 is G2. G1 is isomorphic to G2. So, we
+ 
+
+00:05:33.200 --> 00:05:34.870 align:start position:0%
+G1 is G2. G1 is isomorphic to G2. So, we
+can<00:05:33.360><c> do</c><00:05:33.480><c> our</c><00:05:33.560><c> little</c><00:05:33.800><c> squiggly</c><00:05:34.280><c> equal</c><00:05:34.600><c> sign</c>
+
+00:05:34.870 --> 00:05:34.880 align:start position:0%
+can do our little squiggly equal sign
+ 
+
+00:05:34.880 --> 00:05:37.909 align:start position:0%
+can do our little squiggly equal sign
+here<00:05:35.200><c> to</c><00:05:35.320><c> say</c><00:05:35.480><c> they're</c><00:05:35.640><c> isomorphisms.</c>
+
+00:05:37.909 --> 00:05:37.919 align:start position:0%
+here to say they're isomorphisms.
+ 
+
+00:05:37.919 --> 00:05:39.310 align:start position:0%
+here to say they're isomorphisms.
+But,<00:05:38.120><c> what's</c><00:05:38.360><c> interesting</c><00:05:38.919><c> about</c><00:05:39.120><c> this</c>
+
+00:05:39.310 --> 00:05:39.320 align:start position:0%
+But, what's interesting about this
+ 
+
+00:05:39.320 --> 00:05:41.270 align:start position:0%
+But, what's interesting about this
+isomorphism?
+
+00:05:41.270 --> 00:05:41.280 align:start position:0%
+isomorphism?
+ 
+
+00:05:41.280 --> 00:05:43.750 align:start position:0%
+isomorphism?
+What's<00:05:41.640><c> interesting</c><00:05:42.080><c> is</c><00:05:42.200><c> if</c><00:05:42.320><c> you</c><00:05:42.440><c> notice</c>
+
+00:05:43.750 --> 00:05:43.760 align:start position:0%
+What's interesting is if you notice
+ 
+
+00:05:43.760 --> 00:05:46.030 align:start position:0%
+What's interesting is if you notice
+on<00:05:44.000><c> the</c><00:05:44.080><c> left</c><00:05:44.360><c> and</c><00:05:44.440><c> right</c><00:05:44.640><c> side,</c>
+
+00:05:46.030 --> 00:05:46.040 align:start position:0%
+on the left and right side,
+ 
+
+00:05:46.040 --> 00:05:48.270 align:start position:0%
+on the left and right side,
+we<00:05:46.280><c> never</c><00:05:46.680><c> have</c><00:05:47.000><c> maps</c>
+
+00:05:48.270 --> 00:05:48.280 align:start position:0%
+we never have maps
+ 
+
+00:05:48.280 --> 00:05:50.630 align:start position:0%
+we never have maps
+from<00:05:49.160><c> anything</c><00:05:49.560><c> on</c><00:05:49.680><c> the</c><00:05:49.760><c> left</c><00:05:50.040><c> to</c><00:05:50.200><c> anything</c><00:05:50.560><c> on</c>
+
+00:05:50.630 --> 00:05:50.640 align:start position:0%
+from anything on the left to anything on
+ 
+
+00:05:50.640 --> 00:05:52.830 align:start position:0%
+from anything on the left to anything on
+the<00:05:50.760><c> left.</c><00:05:51.560><c> We</c><00:05:51.680><c> don't</c><00:05:51.880><c> have</c><00:05:52.080><c> anything</c><00:05:52.560><c> on</c><00:05:52.720><c> the</c>
+
+00:05:52.830 --> 00:05:52.840 align:start position:0%
+the left. We don't have anything on the
+ 
+
+00:05:52.840 --> 00:05:54.510 align:start position:0%
+the left. We don't have anything on the
+right
+
+00:05:54.510 --> 00:05:54.520 align:start position:0%
+right
+ 
+
+00:05:54.520 --> 00:05:55.830 align:start position:0%
+right
+connected<00:05:54.920><c> with</c><00:05:55.080><c> anything</c><00:05:55.440><c> else</c><00:05:55.680><c> on</c><00:05:55.760><c> the</c>
+
+00:05:55.830 --> 00:05:55.840 align:start position:0%
+connected with anything else on the
+ 
+
+00:05:55.840 --> 00:05:56.990 align:start position:0%
+connected with anything else on the
+right.
+
+00:05:56.990 --> 00:05:57.000 align:start position:0%
+right.
+ 
+
+00:05:57.000 --> 00:05:59.710 align:start position:0%
+right.
+So,<00:05:57.160><c> they</c><00:05:57.360><c> only</c>
+
+00:05:59.710 --> 00:05:59.720 align:start position:0%
+So, they only
+ 
+
+00:05:59.720 --> 00:06:01.350 align:start position:0%
+So, they only
+have<00:06:00.000><c> edges</c>
+
+00:06:01.350 --> 00:06:01.360 align:start position:0%
+have edges
+ 
+
+00:06:01.360 --> 00:06:05.350 align:start position:0%
+have edges
+with<00:06:01.680><c> the</c><00:06:01.760><c> vertices</c><00:06:02.360><c> across</c><00:06:02.920><c> from</c><00:06:03.080><c> them.</c>
+
+00:06:05.350 --> 00:06:05.360 align:start position:0%
+with the vertices across from them.
+ 
+
+00:06:05.360 --> 00:06:07.350 align:start position:0%
+with the vertices across from them.
+So,<00:06:05.880><c> that's</c><00:06:06.120><c> sort</c><00:06:06.280><c> of</c><00:06:06.360><c> interesting.</c><00:06:07.080><c> In</c><00:06:07.160><c> fact,</c>
+
+00:06:07.350 --> 00:06:07.360 align:start position:0%
+So, that's sort of interesting. In fact,
+ 
+
+00:06:07.360 --> 00:06:09.590 align:start position:0%
+So, that's sort of interesting. In fact,
+there's<00:06:07.520><c> a</c><00:06:07.600><c> very</c><00:06:07.840><c> special</c><00:06:08.200><c> type</c><00:06:08.440><c> of</c><00:06:09.040><c> name</c><00:06:09.480><c> for</c>
+
+00:06:09.590 --> 00:06:09.600 align:start position:0%
+there's a very special type of name for
+ 
+
+00:06:09.600 --> 00:06:10.830 align:start position:0%
+there's a very special type of name for
+this<00:06:09.800><c> graph.</c>
+
+00:06:10.830 --> 00:06:10.840 align:start position:0%
+this graph.
+ 
+
+00:06:10.840 --> 00:06:13.750 align:start position:0%
+this graph.
+This<00:06:11.000><c> is</c><00:06:11.080><c> called</c><00:06:11.440><c> a</c><00:06:11.520><c> bipartite</c><00:06:12.320><c> graph.</c>
+
+00:06:13.750 --> 00:06:13.760 align:start position:0%
+This is called a bipartite graph.
+ 
+
+00:06:13.760 --> 00:06:15.630 align:start position:0%
+This is called a bipartite graph.
+Essentially,<00:06:14.160><c> what</c><00:06:14.280><c> this</c><00:06:14.440><c> says</c><00:06:15.360><c> is</c><00:06:15.480><c> that</c><00:06:15.600><c> a</c>
+
+00:06:15.630 --> 00:06:15.640 align:start position:0%
+Essentially, what this says is that a
+ 
+
+00:06:15.640 --> 00:06:17.630 align:start position:0%
+Essentially, what this says is that a
+graph<00:06:15.960><c> is</c><00:06:16.120><c> bipartite</c><00:06:16.760><c> if</c><00:06:16.920><c> we</c><00:06:17.000><c> can</c><00:06:17.160><c> split</c><00:06:17.560><c> the</c>
+
+00:06:17.630 --> 00:06:17.640 align:start position:0%
+graph is bipartite if we can split the
+ 
+
+00:06:17.640 --> 00:06:20.430 align:start position:0%
+graph is bipartite if we can split the
+set<00:06:17.880><c> of</c><00:06:18.000><c> vertices</c><00:06:19.240><c> into</c><00:06:19.600><c> two</c><00:06:19.960><c> smaller</c>
+
+00:06:20.430 --> 00:06:20.440 align:start position:0%
+set of vertices into two smaller
+ 
+
+00:06:20.440 --> 00:06:24.750 align:start position:0%
+set of vertices into two smaller
+subsets.<00:06:21.320><c> So,</c><00:06:21.480><c> we</c><00:06:21.600><c> call</c><00:06:21.760><c> this</c><00:06:22.000><c> VA</c><00:06:23.000><c> and</c><00:06:23.240><c> VB.</c>
+
+00:06:24.750 --> 00:06:24.760 align:start position:0%
+subsets. So, we call this VA and VB.
+ 
+
+00:06:24.760 --> 00:06:27.150 align:start position:0%
+subsets. So, we call this VA and VB.
+And<00:06:25.080><c> each</c><00:06:25.440><c> edge</c><00:06:25.760><c> in</c><00:06:26.040><c> E</c>
+
+00:06:27.150 --> 00:06:27.160 align:start position:0%
+And each edge in E
+ 
+
+00:06:27.160 --> 00:06:29.230 align:start position:0%
+And each edge in E
+so,<00:06:27.360><c> each</c><00:06:27.560><c> of</c><00:06:27.640><c> the</c><00:06:27.760><c> edges</c><00:06:28.040><c> in</c><00:06:28.160><c> the</c><00:06:28.240><c> graph</c>
+
+00:06:29.230 --> 00:06:29.240 align:start position:0%
+so, each of the edges in the graph
+ 
+
+00:06:29.240 --> 00:06:32.750 align:start position:0%
+so, each of the edges in the graph
+has<00:06:30.080><c> one</c><00:06:30.440><c> vertex</c><00:06:30.880><c> from</c><00:06:31.040><c> VA</c><00:06:31.840><c> and</c><00:06:32.080><c> one</c><00:06:32.280><c> vertex</c>
+
+00:06:32.750 --> 00:06:32.760 align:start position:0%
+has one vertex from VA and one vertex
+ 
+
+00:06:32.760 --> 00:06:34.270 align:start position:0%
+has one vertex from VA and one vertex
+from<00:06:32.960><c> VB.</c>
+
+00:06:34.270 --> 00:06:34.280 align:start position:0%
+from VB.
+ 
+
+00:06:34.280 --> 00:06:35.270 align:start position:0%
+from VB.
+So,
+
+00:06:35.270 --> 00:06:35.280 align:start position:0%
+So,
+ 
+
+00:06:35.280 --> 00:06:37.590 align:start position:0%
+So,
+what<00:06:35.400><c> this</c><00:06:35.600><c> means</c><00:06:36.080><c> is</c><00:06:36.200><c> that</c><00:06:36.480><c> we</c><00:06:36.600><c> can't</c><00:06:37.000><c> have</c><00:06:37.360><c> X</c>
+
+00:06:37.590 --> 00:06:37.600 align:start position:0%
+what this means is that we can't have X
+ 
+
+00:06:37.600 --> 00:06:40.190 align:start position:0%
+what this means is that we can't have X
+going<00:06:37.880><c> to</c><00:06:38.040><c> Z</c><00:06:38.320><c> in</c><00:06:38.720><c> our</c><00:06:38.919><c> edge</c><00:06:39.160><c> set.</c>
+
+00:06:40.190 --> 00:06:40.200 align:start position:0%
+going to Z in our edge set.
+ 
+
+00:06:40.200 --> 00:06:42.630 align:start position:0%
+going to Z in our edge set.
+We<00:06:40.280><c> have</c><00:06:40.440><c> to</c><00:06:40.560><c> pick</c><00:06:40.880><c> one</c><00:06:41.160><c> from</c><00:06:41.320><c> the</c><00:06:41.440><c> left</c><00:06:41.680><c> side</c>
+
+00:06:42.630 --> 00:06:42.640 align:start position:0%
+We have to pick one from the left side
+ 
+
+00:06:42.640 --> 00:06:44.270 align:start position:0%
+We have to pick one from the left side
+and<00:06:42.840><c> that</c><00:06:42.960><c> connects</c><00:06:43.280><c> with</c><00:06:43.560><c> one</c><00:06:44.000><c> from</c><00:06:44.200><c> the</c>
+
+00:06:44.270 --> 00:06:44.280 align:start position:0%
+and that connects with one from the
+ 
+
+00:06:44.280 --> 00:06:46.190 align:start position:0%
+and that connects with one from the
+right<00:06:44.520><c> side.</c><00:06:45.240><c> And</c><00:06:45.360><c> that's</c><00:06:45.560><c> for</c><00:06:45.760><c> all</c><00:06:46.000><c> of</c><00:06:46.040><c> the</c>
+
+00:06:46.190 --> 00:06:46.200 align:start position:0%
+right side. And that's for all of the
+ 
+
+00:06:46.200 --> 00:06:48.230 align:start position:0%
+right side. And that's for all of the
+edges.<00:06:47.160><c> So,</c><00:06:47.320><c> all</c><00:06:47.480><c> of</c><00:06:47.560><c> our</c><00:06:47.680><c> edges</c><00:06:47.960><c> is</c><00:06:48.040><c> going</c><00:06:48.160><c> to</c>
+
+00:06:48.230 --> 00:06:48.240 align:start position:0%
+edges. So, all of our edges is going to
+ 
+
+00:06:48.240 --> 00:06:51.310 align:start position:0%
+edges. So, all of our edges is going to
+have<00:06:48.400><c> one</c><00:06:48.600><c> from</c><00:06:48.720><c> the</c><00:06:48.840><c> left</c><00:06:49.800><c> with</c><00:06:50.120><c> one</c><00:06:51.040><c> from</c><00:06:51.200><c> the</c>
+
+00:06:51.310 --> 00:06:51.320 align:start position:0%
+have one from the left with one from the
+ 
+
+00:06:51.320 --> 00:06:55.070 align:start position:0%
+have one from the left with one from the
+right.<00:06:52.080><c> And</c><00:06:52.240><c> that</c><00:06:52.400><c> is</c><00:06:52.560><c> a</c><00:06:53.200><c> bipartite</c>
+
+00:06:55.070 --> 00:06:55.080 align:start position:0%
+right. And that is a bipartite
+ 
+
+00:06:55.080 --> 00:06:56.710 align:start position:0%
+right. And that is a bipartite
+graph.
+
+00:06:56.710 --> 00:06:56.720 align:start position:0%
+graph.
+ 
+
+00:06:56.720 --> 00:06:59.190 align:start position:0%
+graph.
+It's<00:06:56.919><c> bipartite</c><00:06:58.120><c> because</c>
+
+00:06:59.190 --> 00:06:59.200 align:start position:0%
+It's bipartite because
+ 
+
+00:06:59.200 --> 00:07:04.030 align:start position:0%
+It's bipartite because
+bi<00:06:59.640><c> means</c><00:07:00.080><c> two</c><00:07:00.960><c> and</c><00:07:02.080><c> partite</c><00:07:03.160><c> is</c><00:07:03.400><c> just</c>
+
+00:07:04.030 --> 00:07:04.040 align:start position:0%
+bi means two and partite is just
+ 
+
+00:07:04.040 --> 00:07:06.830 align:start position:0%
+bi means two and partite is just
+partitions.<00:07:05.280><c> So,</c><00:07:05.440><c> that</c><00:07:05.600><c> means</c><00:07:06.440><c> that</c><00:07:06.640><c> we've</c>
+
+00:07:06.830 --> 00:07:06.840 align:start position:0%
+partitions. So, that means that we've
+ 
+
+00:07:06.840 --> 00:07:09.350 align:start position:0%
+partitions. So, that means that we've
+done<00:07:07.160><c> a</c><00:07:07.320><c> two</c><00:07:07.680><c> partition</c><00:07:08.240><c> graph.</c><00:07:08.720><c> We</c><00:07:08.840><c> can</c><00:07:09.000><c> split</c>
+
+00:07:09.350 --> 00:07:09.360 align:start position:0%
+done a two partition graph. We can split
+ 
+
+00:07:09.360 --> 00:07:11.230 align:start position:0%
+done a two partition graph. We can split
+the<00:07:09.440><c> graph</c><00:07:09.760><c> right</c><00:07:09.960><c> down</c><00:07:10.160><c> the</c><00:07:10.240><c> middle</c><00:07:10.880><c> and</c><00:07:11.040><c> then</c>
+
+00:07:11.230 --> 00:07:11.240 align:start position:0%
+the graph right down the middle and then
+ 
+
+00:07:11.240 --> 00:07:12.750 align:start position:0%
+the graph right down the middle and then
+nothing<00:07:11.600><c> will</c><00:07:11.760><c> connect</c><00:07:12.080><c> with</c><00:07:12.200><c> each</c><00:07:12.360><c> other</c><00:07:12.600><c> if</c>
+
+00:07:12.750 --> 00:07:12.760 align:start position:0%
+nothing will connect with each other if
+ 
+
+00:07:12.760 --> 00:07:14.830 align:start position:0%
+nothing will connect with each other if
+we<00:07:12.880><c> split</c><00:07:13.120><c> those</c><00:07:13.360><c> two.</c>
+
+00:07:14.830 --> 00:07:14.840 align:start position:0%
+we split those two.
+ 
+
+00:07:14.840 --> 00:07:16.270 align:start position:0%
+we split those two.
+So,<00:07:15.000><c> essentially,</c>
+
+00:07:16.270 --> 00:07:16.280 align:start position:0%
+So, essentially,
+ 
+
+00:07:16.280 --> 00:07:18.230 align:start position:0%
+So, essentially,
+if<00:07:16.440><c> we</c><00:07:16.560><c> do</c><00:07:16.760><c> put</c><00:07:16.960><c> this</c><00:07:17.120><c> line</c>
+
+00:07:18.230 --> 00:07:18.240 align:start position:0%
+if we do put this line
+ 
+
+00:07:18.240 --> 00:07:20.030 align:start position:0%
+if we do put this line
+right<00:07:18.440><c> down</c><00:07:18.640><c> the</c><00:07:18.680><c> middle</c><00:07:18.919><c> here,</c>
+
+00:07:20.030 --> 00:07:20.040 align:start position:0%
+right down the middle here,
+ 
+
+00:07:20.040 --> 00:07:22.350 align:start position:0%
+right down the middle here,
+there<00:07:20.280><c> will</c><00:07:20.440><c> be</c><00:07:21.120><c> no</c><00:07:21.480><c> edges</c><00:07:21.840><c> remaining</c><00:07:22.200><c> in</c><00:07:22.280><c> the</c>
+
+00:07:22.350 --> 00:07:22.360 align:start position:0%
+there will be no edges remaining in the
+ 
+
+00:07:22.360 --> 00:07:23.830 align:start position:0%
+there will be no edges remaining in the
+graph.
+
+00:07:23.830 --> 00:07:23.840 align:start position:0%
+graph.
+ 
+
+00:07:23.840 --> 00:07:28.630 align:start position:0%
+graph.
+So,<00:07:23.960><c> that</c><00:07:24.240><c> is</c><00:07:24.600><c> what</c><00:07:24.800><c> a</c><00:07:24.880><c> bipartite</c><00:07:25.440><c> graph</c><00:07:25.760><c> is.</c>
+
+00:07:28.630 --> 00:07:28.640 align:start position:0%
+ 
+ 
+
+00:07:28.640 --> 00:07:30.030 align:start position:0%
+ 
+So,<00:07:28.720><c> before</c><00:07:29.000><c> we</c><00:07:29.080><c> talked</c><00:07:29.240><c> about</c><00:07:29.440><c> complete</c>
+
+00:07:30.030 --> 00:07:30.040 align:start position:0%
+So, before we talked about complete
+ 
+
+00:07:30.040 --> 00:07:33.070 align:start position:0%
+So, before we talked about complete
+graphs,<00:07:31.120><c> we</c><00:07:31.240><c> also</c><00:07:31.520><c> have</c><00:07:31.760><c> complete</c><00:07:32.440><c> bipartite</c>
+
+00:07:33.070 --> 00:07:33.080 align:start position:0%
+graphs, we also have complete bipartite
+ 
+
+00:07:33.080 --> 00:07:35.990 align:start position:0%
+graphs, we also have complete bipartite
+graphs.<00:07:33.840><c> So,</c>
+
+00:07:35.990 --> 00:07:36.000 align:start position:0%
+graphs. So,
+ 
+
+00:07:36.000 --> 00:07:38.310 align:start position:0%
+graphs. So,
+let's<00:07:36.200><c> do</c><00:07:36.680><c> let's</c><00:07:36.840><c> not</c><00:07:37.040><c> do</c><00:07:37.200><c> red.</c>
+
+00:07:38.310 --> 00:07:38.320 align:start position:0%
+let's do let's not do red.
+ 
+
+00:07:38.320 --> 00:07:39.870 align:start position:0%
+let's do let's not do red.
+Let's<00:07:38.520><c> take</c>
+
+00:07:39.870 --> 00:07:39.880 align:start position:0%
+Let's take
+ 
+
+00:07:39.880 --> 00:07:41.470 align:start position:0%
+Let's take
+K23.
+
+00:07:41.470 --> 00:07:41.480 align:start position:0%
+K23.
+ 
+
+00:07:41.480 --> 00:07:42.990 align:start position:0%
+K23.
+What<00:07:41.600><c> this</c><00:07:41.760><c> means</c><00:07:42.440><c> is</c><00:07:42.520><c> that</c><00:07:42.640><c> there's</c><00:07:42.840><c> going</c><00:07:42.960><c> to</c>
+
+00:07:42.990 --> 00:07:43.000 align:start position:0%
+What this means is that there's going to
+ 
+
+00:07:43.000 --> 00:07:45.550 align:start position:0%
+What this means is that there's going to
+be<00:07:43.120><c> two</c><00:07:43.520><c> on</c><00:07:43.760><c> one</c><00:07:43.960><c> side,</c><00:07:44.520><c> two</c><00:07:44.680><c> vertices</c><00:07:45.240><c> on</c><00:07:45.360><c> one</c>
+
+00:07:45.550 --> 00:07:45.560 align:start position:0%
+be two on one side, two vertices on one
+ 
+
+00:07:45.560 --> 00:07:46.550 align:start position:0%
+be two on one side, two vertices on one
+side.
+
+00:07:46.550 --> 00:07:46.560 align:start position:0%
+side.
+ 
+
+00:07:46.560 --> 00:07:48.030 align:start position:0%
+side.
+There's<00:07:46.640><c> going</c><00:07:46.760><c> to</c><00:07:46.800><c> be</c><00:07:46.880><c> three</c><00:07:47.200><c> vertices</c><00:07:47.880><c> on</c>
+
+00:07:48.030 --> 00:07:48.040 align:start position:0%
+There's going to be three vertices on
+ 
+
+00:07:48.040 --> 00:07:49.870 align:start position:0%
+There's going to be three vertices on
+the<00:07:48.120><c> other</c><00:07:48.320><c> side.</c>
+
+00:07:49.870 --> 00:07:49.880 align:start position:0%
+the other side.
+ 
+
+00:07:49.880 --> 00:07:53.190 align:start position:0%
+the other side.
+And<00:07:50.000><c> what</c><00:07:50.120><c> that</c><00:07:50.280><c> means</c><00:07:50.560><c> is</c><00:07:50.640><c> that</c><00:07:50.920><c> each</c><00:07:51.480><c> vertex</c>
+
+00:07:53.190 --> 00:07:53.200 align:start position:0%
+And what that means is that each vertex
+ 
+
+00:07:53.200 --> 00:07:55.710 align:start position:0%
+And what that means is that each vertex
+on<00:07:53.520><c> the</c><00:07:53.640><c> left</c><00:07:53.880><c> side</c><00:07:54.480><c> is</c><00:07:54.600><c> going</c><00:07:54.720><c> to</c><00:07:54.800><c> go</c><00:07:54.920><c> to</c><00:07:55.200><c> each</c>
+
+00:07:55.710 --> 00:07:55.720 align:start position:0%
+on the left side is going to go to each
+ 
+
+00:07:55.720 --> 00:07:58.150 align:start position:0%
+on the left side is going to go to each
+of<00:07:55.840><c> the</c><00:07:55.920><c> vertices</c><00:07:56.600><c> on</c><00:07:56.760><c> the</c><00:07:56.880><c> right</c><00:07:57.080><c> side.</c><00:07:58.000><c> So,</c>
+
+00:07:58.150 --> 00:07:58.160 align:start position:0%
+of the vertices on the right side. So,
+ 
+
+00:07:58.160 --> 00:07:59.630 align:start position:0%
+of the vertices on the right side. So,
+we<00:07:58.320><c> have</c>
+
+00:07:59.630 --> 00:07:59.640 align:start position:0%
+we have
+ 
+
+00:07:59.640 --> 00:08:03.350 align:start position:0%
+we have
+number<00:07:59.960><c> one</c><00:08:00.920><c> going</c><00:08:01.280><c> to</c><00:08:02.080><c> all</c><00:08:02.360><c> of</c>
+
+00:08:03.350 --> 00:08:03.360 align:start position:0%
+number one going to all of
+ 
+
+00:08:03.360 --> 00:08:04.990 align:start position:0%
+number one going to all of
+the<00:08:03.440><c> vertices</c><00:08:03.880><c> on</c><00:08:04.000><c> the</c><00:08:04.080><c> right.</c>
+
+00:08:04.990 --> 00:08:05.000 align:start position:0%
+the vertices on the right.
+ 
+
+00:08:05.000 --> 00:08:06.630 align:start position:0%
+the vertices on the right.
+And<00:08:05.080><c> we</c><00:08:05.200><c> have</c><00:08:05.320><c> number</c><00:08:05.600><c> two</c>
+
+00:08:06.630 --> 00:08:06.640 align:start position:0%
+And we have number two
+ 
+
+00:08:06.640 --> 00:08:08.550 align:start position:0%
+And we have number two
+going<00:08:06.880><c> to</c><00:08:07.000><c> all</c><00:08:07.160><c> the</c><00:08:07.240><c> vertices</c><00:08:07.640><c> on</c><00:08:07.760><c> the</c><00:08:07.840><c> right.</c>
+
+00:08:08.550 --> 00:08:08.560 align:start position:0%
+going to all the vertices on the right.
+ 
+
+00:08:08.560 --> 00:08:11.470 align:start position:0%
+going to all the vertices on the right.
+So,<00:08:08.720><c> this</c><00:08:08.880><c> is</c><00:08:09.000><c> the</c><00:08:09.120><c> complete</c><00:08:09.480><c> graph</c><00:08:09.880><c> 2</c><00:08:10.080><c> 3.</c>
+
+00:08:11.470 --> 00:08:11.480 align:start position:0%
+So, this is the complete graph 2 3.
+ 
+
+00:08:11.480 --> 00:08:14.390 align:start position:0%
+So, this is the complete graph 2 3.
+So,<00:08:11.640><c> what</c><00:08:11.800><c> is</c><00:08:11.960><c> KMN?</c><00:08:13.200><c> Well,</c>
+
+00:08:14.390 --> 00:08:14.400 align:start position:0%
+So, what is KMN? Well,
+ 
+
+00:08:14.400 --> 00:08:15.909 align:start position:0%
+So, what is KMN? Well,
+if<00:08:14.440><c> we</c><00:08:14.520><c> have</c><00:08:14.720><c> a</c><00:08:14.800><c> bunch</c><00:08:15.160><c> of</c>
+
+00:08:15.909 --> 00:08:15.919 align:start position:0%
+if we have a bunch of
+ 
+
+00:08:15.919 --> 00:08:17.550 align:start position:0%
+if we have a bunch of
+vertices,
+
+00:08:17.550 --> 00:08:17.560 align:start position:0%
+vertices,
+ 
+
+00:08:17.560 --> 00:08:20.350 align:start position:0%
+vertices,
+which<00:08:17.760><c> we'll</c><00:08:17.880><c> say</c><00:08:18.440><c> these</c><00:08:18.600><c> are</c><00:08:18.800><c> M</c><00:08:19.000><c> vertices,</c>
+
+00:08:20.350 --> 00:08:20.360 align:start position:0%
+which we'll say these are M vertices,
+ 
+
+00:08:20.360 --> 00:08:22.310 align:start position:0%
+which we'll say these are M vertices,
+and<00:08:20.400><c> then</c><00:08:20.480><c> we</c><00:08:20.600><c> have</c><00:08:20.720><c> a</c><00:08:20.760><c> bunch</c><00:08:21.080><c> of</c>
+
+00:08:22.310 --> 00:08:22.320 align:start position:0%
+and then we have a bunch of
+ 
+
+00:08:22.320 --> 00:08:25.350 align:start position:0%
+and then we have a bunch of
+vertices<00:08:23.120><c> that</c><00:08:23.320><c> happen</c><00:08:23.560><c> to</c><00:08:23.640><c> be</c><00:08:23.840><c> N</c><00:08:24.040><c> vertices,</c>
+
+00:08:25.350 --> 00:08:25.360 align:start position:0%
+vertices that happen to be N vertices,
+ 
+
+00:08:25.360 --> 00:08:28.150 align:start position:0%
+vertices that happen to be N vertices,
+then<00:08:25.520><c> essentially</c><00:08:26.080><c> what</c><00:08:26.200><c> this</c><00:08:26.400><c> means</c><00:08:26.680><c> is</c><00:08:26.800><c> that</c>
+
+00:08:28.150 --> 00:08:28.160 align:start position:0%
+then essentially what this means is that
+ 
+
+00:08:28.160 --> 00:08:31.750 align:start position:0%
+then essentially what this means is that
+each<00:08:28.480><c> vertex</c><00:08:29.000><c> on</c><00:08:29.240><c> the</c><00:08:29.320><c> left</c><00:08:30.080><c> goes</c><00:08:30.520><c> to</c>
+
+00:08:31.750 --> 00:08:31.760 align:start position:0%
+each vertex on the left goes to
+ 
+
+00:08:31.760 --> 00:08:35.070 align:start position:0%
+each vertex on the left goes to
+each<00:08:32.159><c> vertex</c><00:08:32.800><c> on</c><00:08:33.000><c> the</c><00:08:33.120><c> right,</c><00:08:33.919><c> and</c><00:08:34.240><c> we</c><00:08:34.360><c> get</c><00:08:35.000><c> a</c>
+
+00:08:35.070 --> 00:08:35.080 align:start position:0%
+each vertex on the right, and we get a
+ 
+
+00:08:35.080 --> 00:08:36.750 align:start position:0%
+each vertex on the right, and we get a
+nice-looking
+
+00:08:36.750 --> 00:08:36.760 align:start position:0%
+nice-looking
+ 
+
+00:08:36.760 --> 00:08:38.670 align:start position:0%
+nice-looking
+step<00:08:37.159><c> ladder.</c><00:08:37.919><c> Well,</c><00:08:38.039><c> not</c><00:08:38.159><c> really</c><00:08:38.320><c> a</c><00:08:38.400><c> step</c>
+
+00:08:38.670 --> 00:08:38.680 align:start position:0%
+step ladder. Well, not really a step
+ 
+
+00:08:38.680 --> 00:08:40.029 align:start position:0%
+step ladder. Well, not really a step
+ladder.<00:08:38.880><c> Now,</c><00:08:39.039><c> it</c><00:08:39.120><c> just</c><00:08:39.400><c> looks</c><00:08:39.680><c> sort</c><00:08:39.840><c> of</c><00:08:40.000><c> a</c>
+
+00:08:40.029 --> 00:08:40.039 align:start position:0%
+ladder. Now, it just looks sort of a
+ 
+
+00:08:40.039 --> 00:08:42.430 align:start position:0%
+ladder. Now, it just looks sort of a
+mess.<00:08:40.640><c> So,</c><00:08:41.520><c> what's</c><00:08:41.719><c> interesting</c><00:08:42.039><c> about</c><00:08:42.240><c> this?</c>
+
+00:08:42.430 --> 00:08:42.440 align:start position:0%
+mess. So, what's interesting about this?
+ 
+
+00:08:42.440 --> 00:08:44.430 align:start position:0%
+mess. So, what's interesting about this?
+How<00:08:42.560><c> many</c><00:08:42.880><c> edges</c><00:08:43.240><c> are</c><00:08:43.360><c> there</c><00:08:43.520><c> in</c><00:08:43.640><c> a</c><00:08:43.680><c> complete</c>
+
+00:08:44.430 --> 00:08:44.440 align:start position:0%
+How many edges are there in a complete
+ 
+
+00:08:44.440 --> 00:08:47.630 align:start position:0%
+How many edges are there in a complete
+bipartite<00:08:45.400><c> bipartite</c><00:08:46.000><c> graph?</c>
+
+00:08:47.630 --> 00:08:47.640 align:start position:0%
+bipartite bipartite graph?
+ 
+
+00:08:47.640 --> 00:08:49.190 align:start position:0%
+bipartite bipartite graph?
+Well,
+
+00:08:49.190 --> 00:08:49.200 align:start position:0%
+Well,
+ 
+
+00:08:49.200 --> 00:08:51.829 align:start position:0%
+Well,
+let's<00:08:49.240><c> take</c><00:08:49.320><c> a</c><00:08:49.360><c> look</c><00:08:49.520><c> on</c><00:08:49.600><c> the</c><00:08:49.680><c> left</c><00:08:49.920><c> here.</c>
+
+00:08:51.829 --> 00:08:51.839 align:start position:0%
+let's take a look on the left here.
+ 
+
+00:08:51.839 --> 00:08:53.110 align:start position:0%
+let's take a look on the left here.
+This<00:08:51.960><c> first</c>
+
+00:08:53.110 --> 00:08:53.120 align:start position:0%
+This first
+ 
+
+00:08:53.120 --> 00:08:54.190 align:start position:0%
+This first
+vertex
+
+00:08:54.190 --> 00:08:54.200 align:start position:0%
+vertex
+ 
+
+00:08:54.200 --> 00:08:56.590 align:start position:0%
+vertex
+goes<00:08:54.440><c> to</c><00:08:54.560><c> three.</c><00:08:55.320><c> The</c><00:08:55.400><c> second</c><00:08:55.760><c> vertex</c><00:08:56.240><c> goes</c><00:08:56.480><c> to</c>
+
+00:08:56.590 --> 00:08:56.600 align:start position:0%
+goes to three. The second vertex goes to
+ 
+
+00:08:56.600 --> 00:08:57.590 align:start position:0%
+goes to three. The second vertex goes to
+three.
+
+00:08:57.590 --> 00:08:57.600 align:start position:0%
+three.
+ 
+
+00:08:57.600 --> 00:08:58.870 align:start position:0%
+three.
+So,<00:08:57.640><c> that</c><00:08:57.800><c> is</c><00:08:57.920><c> three</c>
+
+00:08:58.870 --> 00:08:58.880 align:start position:0%
+So, that is three
+ 
+
+00:08:58.880 --> 00:09:01.990 align:start position:0%
+So, that is three
+times<00:08:59.560><c> Oops,</c><00:08:59.680><c> sorry.</c><00:09:00.400><c> That</c><00:09:00.480><c> is</c><00:09:00.600><c> three</c><00:09:01.360><c> plus</c>
+
+00:09:01.990 --> 00:09:02.000 align:start position:0%
+times Oops, sorry. That is three plus
+ 
+
+00:09:02.000 --> 00:09:06.110 align:start position:0%
+times Oops, sorry. That is three plus
+three<00:09:02.200><c> edges,</c><00:09:03.040><c> which</c><00:09:03.240><c> is</c><00:09:03.720><c> six.</c>
+
+00:09:06.110 --> 00:09:06.120 align:start position:0%
+three edges, which is six.
+ 
+
+00:09:06.120 --> 00:09:07.310 align:start position:0%
+three edges, which is six.
+Okay.
+
+00:09:07.310 --> 00:09:07.320 align:start position:0%
+Okay.
+ 
+
+00:09:07.320 --> 00:09:08.829 align:start position:0%
+Okay.
+What<00:09:07.400><c> if</c><00:09:07.480><c> there's</c><00:09:07.839><c> M?</c>
+
+00:09:08.829 --> 00:09:08.839 align:start position:0%
+What if there's M?
+ 
+
+00:09:08.839 --> 00:09:11.950 align:start position:0%
+What if there's M?
+Well,<00:09:09.240><c> this</c><00:09:09.480><c> first</c><00:09:09.839><c> one</c><00:09:10.280><c> goes</c><00:09:10.520><c> to</c><00:09:10.640><c> N</c><00:09:10.839><c> edges.</c>
+
+00:09:11.950 --> 00:09:11.960 align:start position:0%
+Well, this first one goes to N edges.
+ 
+
+00:09:11.960 --> 00:09:14.870 align:start position:0%
+Well, this first one goes to N edges.
+The<00:09:12.040><c> second</c><00:09:12.400><c> one</c><00:09:13.120><c> goes</c><00:09:13.400><c> to</c><00:09:13.800><c> N</c>
+
+00:09:14.870 --> 00:09:14.880 align:start position:0%
+The second one goes to N
+ 
+
+00:09:14.880 --> 00:09:18.150 align:start position:0%
+The second one goes to N
+vertices,<00:09:15.440><c> so</c><00:09:15.560><c> there's</c><00:09:16.000><c> N</c><00:09:16.160><c> more</c><00:09:16.400><c> edges.</c>
+
+00:09:18.150 --> 00:09:18.160 align:start position:0%
+vertices, so there's N more edges.
+ 
+
+00:09:18.160 --> 00:09:20.790 align:start position:0%
+vertices, so there's N more edges.
+This<00:09:18.400><c> third</c><00:09:18.680><c> one</c><00:09:19.120><c> has</c><00:09:19.360><c> N</c><00:09:19.480><c> more</c><00:09:19.680><c> edges.</c>
+
+00:09:20.790 --> 00:09:20.800 align:start position:0%
+This third one has N more edges.
+ 
+
+00:09:20.800 --> 00:09:24.750 align:start position:0%
+This third one has N more edges.
+So,<00:09:21.360><c> essentially</c><00:09:21.880><c> this</c><00:09:22.040><c> is</c><00:09:22.240><c> N</c><00:09:22.880><c> plus</c><00:09:23.160><c> N</c><00:09:23.640><c> plus</c><00:09:23.960><c> N</c>
+
+00:09:24.750 --> 00:09:24.760 align:start position:0%
+So, essentially this is N plus N plus N
+ 
+
+00:09:24.760 --> 00:09:26.670 align:start position:0%
+So, essentially this is N plus N plus N
+all<00:09:24.880><c> the</c><00:09:24.960><c> way</c><00:09:25.080><c> up</c><00:09:25.200><c> to</c><00:09:25.320><c> plus</c><00:09:25.560><c> N,</c><00:09:26.360><c> and</c><00:09:26.520><c> this</c>
+
+00:09:26.670 --> 00:09:26.680 align:start position:0%
+all the way up to plus N, and this
+ 
+
+00:09:26.680 --> 00:09:29.470 align:start position:0%
+all the way up to plus N, and this
+happens<00:09:27.560><c> M</c><00:09:27.800><c> times.</c><00:09:28.920><c> So,</c><00:09:29.040><c> there's</c><00:09:29.240><c> always</c>
+
+00:09:29.470 --> 00:09:29.480 align:start position:0%
+happens M times. So, there's always
+ 
+
+00:09:29.480 --> 00:09:32.750 align:start position:0%
+happens M times. So, there's always
+going<00:09:29.600><c> to</c><00:09:29.680><c> be</c><00:09:29.920><c> M</c><00:09:30.560><c> times</c><00:09:31.200><c> N</c><00:09:31.560><c> edges.</c><00:09:32.400><c> So,</c><00:09:32.600><c> in</c><00:09:32.680><c> our</c>
+
+00:09:32.750 --> 00:09:32.760 align:start position:0%
+going to be M times N edges. So, in our
+ 
+
+00:09:32.760 --> 00:09:34.150 align:start position:0%
+going to be M times N edges. So, in our
+left<00:09:33.000><c> case</c><00:09:33.240><c> here,</c>
+
+00:09:34.150 --> 00:09:34.160 align:start position:0%
+left case here,
+ 
+
+00:09:34.160 --> 00:09:38.630 align:start position:0%
+left case here,
+there's<00:09:34.480><c> 2</c><00:09:35.200><c> *</c><00:09:35.560><c> 3</c><00:09:36.240><c> =</c><00:09:36.680><c> 6</c><00:09:37.000><c> edges.</c>
+
+00:09:38.630 --> 00:09:38.640 align:start position:0%
+there's 2 * 3 = 6 edges.
+ 
+
+00:09:38.640 --> 00:09:41.510 align:start position:0%
+there's 2 * 3 = 6 edges.
+So,<00:09:39.240><c> a</c><00:09:39.400><c> complete</c><00:09:40.280><c> bipartite</c><00:09:40.760><c> graph</c><00:09:41.280><c> of</c><00:09:41.440><c> the</c>
+
+00:09:41.510 --> 00:09:41.520 align:start position:0%
+So, a complete bipartite graph of the
+ 
+
+00:09:41.520 --> 00:09:46.230 align:start position:0%
+So, a complete bipartite graph of the
+form<00:09:41.800><c> KMN</c><00:09:42.960><c> will</c><00:09:43.120><c> always</c><00:09:43.440><c> have</c><00:09:43.760><c> m</c><00:09:44.040><c> *</c><00:09:44.640><c> *</c><00:09:45.120><c> n</c><00:09:45.400><c> edges,</c>
+
+00:09:46.230 --> 00:09:46.240 align:start position:0%
+form KMN will always have m * * n edges,
+ 
+
+00:09:46.240 --> 00:09:49.350 align:start position:0%
+form KMN will always have m * * n edges,
+and<00:09:46.360><c> there</c><00:09:46.480><c> will</c><00:09:46.560><c> be</c><00:09:46.720><c> m</c><00:09:46.960><c> +</c><00:09:47.400><c> n</c><00:09:47.640><c> vertices.</c>
+
+00:09:49.350 --> 00:09:49.360 align:start position:0%
+and there will be m + n vertices.
+ 
+
+00:09:49.360 --> 00:09:52.350 align:start position:0%
+and there will be m + n vertices.
+So,<00:09:50.080><c> we're</c><00:09:50.200><c> going</c><00:09:50.320><c> to</c><00:09:50.400><c> use</c><00:09:50.720><c> that</c><00:09:50.960><c> later</c>
+
+00:09:52.350 --> 00:09:52.360 align:start position:0%
+So, we're going to use that later
+ 
+
+00:09:52.360 --> 00:09:55.390 align:start position:0%
+So, we're going to use that later
+for<00:09:52.640><c> a</c><00:09:52.680><c> theorem</c><00:09:53.000><c> when</c><00:09:53.080><c> we</c><00:09:53.200><c> get</c><00:09:53.360><c> to</c><00:09:53.480><c> planarity.</c>
+
+00:09:55.390 --> 00:09:55.400 align:start position:0%
+for a theorem when we get to planarity.
+ 
+
+00:09:55.400 --> 00:09:58.070 align:start position:0%
+for a theorem when we get to planarity.
+But,<00:09:55.640><c> that</c><00:09:55.800><c> won't</c><00:09:55.920><c> be</c><00:09:56.040><c> covered</c><00:09:56.320><c> yet.</c><00:09:57.000><c> So,</c>
+
+00:09:58.070 --> 00:09:58.080 align:start position:0%
+But, that won't be covered yet. So,
+ 
+
+00:09:58.080 --> 00:10:00.390 align:start position:0%
+But, that won't be covered yet. So,
+I<00:09:58.320><c> just</c><00:09:58.880><c> answered</c><00:09:59.200><c> this</c><00:09:59.360><c> question.</c><00:09:59.880><c> I</c><00:09:59.960><c> totally</c>
+
+00:10:00.390 --> 00:10:00.400 align:start position:0%
+I just answered this question. I totally
+ 
+
+00:10:00.400 --> 00:10:02.710 align:start position:0%
+I just answered this question. I totally
+forgot<00:10:00.640><c> I</c><00:10:00.680><c> had</c><00:10:00.840><c> a</c><00:10:00.880><c> new</c><00:10:01.040><c> slide</c><00:10:01.360><c> for</c><00:10:01.520><c> it,</c><00:10:02.160><c> but</c><00:10:02.600><c> the</c>
+
+00:10:02.710 --> 00:10:02.720 align:start position:0%
+forgot I had a new slide for it, but the
+ 
+
+00:10:02.720 --> 00:10:08.550 align:start position:0%
+forgot I had a new slide for it, but the
+answer<00:10:03.080><c> is</c><00:10:03.320><c> just</c><00:10:04.160><c> m</c><00:10:05.080><c> times</c><00:10:05.880><c> n.</c><00:10:06.600><c> So,</c><00:10:06.880><c> m</c><00:10:07.280><c> times</c><00:10:07.760><c> n</c>
+
+00:10:08.550 --> 00:10:08.560 align:start position:0%
+answer is just m times n. So, m times n
+ 
+
+00:10:08.560 --> 00:10:09.830 align:start position:0%
+answer is just m times n. So, m times n
+edges.
+
+00:10:09.830 --> 00:10:09.840 align:start position:0%
+edges.
+ 
+
+00:10:09.840 --> 00:10:11.150 align:start position:0%
+edges.
+Uh<00:10:10.040><c> here's</c><00:10:10.240><c> a</c><00:10:10.280><c> question</c><00:10:10.600><c> about</c><00:10:10.760><c> complete</c>
+
+00:10:11.150 --> 00:10:11.160 align:start position:0%
+Uh here's a question about complete
+ 
+
+00:10:11.160 --> 00:10:12.470 align:start position:0%
+Uh here's a question about complete
+graphs.
+
+00:10:12.470 --> 00:10:12.480 align:start position:0%
+graphs.
+ 
+
+00:10:12.480 --> 00:10:15.110 align:start position:0%
+graphs.
+How<00:10:12.680><c> many</c><00:10:12.920><c> edges</c><00:10:13.400><c> are</c><00:10:13.680><c> in</c>
+
+00:10:15.110 --> 00:10:15.120 align:start position:0%
+How many edges are in
+ 
+
+00:10:15.120 --> 00:10:16.790 align:start position:0%
+How many edges are in
+say
+
+00:10:16.790 --> 00:10:16.800 align:start position:0%
+say
+ 
+
+00:10:16.800 --> 00:10:20.030 align:start position:0%
+say
+K5?
+
+00:10:20.030 --> 00:10:20.040 align:start position:0%
+ 
+ 
+
+00:10:20.040 --> 00:10:23.270 align:start position:0%
+ 
+Let's<00:10:20.280><c> talk</c><00:10:20.480><c> about</c><00:10:20.720><c> a</c><00:10:20.800><c> complete</c><00:10:21.240><c> graph</c>
+
+00:10:23.270 --> 00:10:23.280 align:start position:0%
+Let's talk about a complete graph
+ 
+
+00:10:23.280 --> 00:10:25.430 align:start position:0%
+Let's talk about a complete graph
+to<00:10:23.480><c> make</c><00:10:23.680><c> up</c><00:10:23.840><c> for</c><00:10:23.960><c> this.</c>
+
+00:10:25.430 --> 00:10:25.440 align:start position:0%
+to make up for this.
+ 
+
+00:10:25.440 --> 00:10:30.470 align:start position:0%
+to make up for this.
+So,<00:10:25.760><c> we</c><00:10:25.880><c> pick</c><00:10:26.120><c> one,</c><00:10:26.960><c> and</c><00:10:27.160><c> we</c><00:10:27.320><c> have</c><00:10:27.600><c> 1</c><00:10:27.840><c> 2</c><00:10:28.080><c> 3</c><00:10:28.840><c> 4</c>
+
+00:10:30.470 --> 00:10:30.480 align:start position:0%
+So, we pick one, and we have 1 2 3 4
+ 
+
+00:10:30.480 --> 00:10:32.590 align:start position:0%
+So, we pick one, and we have 1 2 3 4
+edges.<00:10:31.360><c> So,</c><00:10:31.560><c> this</c><00:10:31.800><c> one's</c><00:10:31.920><c> going</c><00:10:32.080><c> to</c><00:10:32.120><c> be</c><00:10:32.280><c> plus</c>
+
+00:10:32.590 --> 00:10:32.600 align:start position:0%
+edges. So, this one's going to be plus
+ 
+
+00:10:32.600 --> 00:10:35.670 align:start position:0%
+edges. So, this one's going to be plus
+four.<00:10:33.360><c> We</c><00:10:33.480><c> go</c><00:10:33.560><c> to</c><00:10:33.680><c> our</c><00:10:33.760><c> next</c><00:10:34.240><c> vertex,</c><00:10:35.360><c> and</c><00:10:35.560><c> then</c>
+
+00:10:35.670 --> 00:10:35.680 align:start position:0%
+four. We go to our next vertex, and then
+ 
+
+00:10:35.680 --> 00:10:38.510 align:start position:0%
+four. We go to our next vertex, and then
+we're<00:10:35.800><c> going</c><00:10:35.920><c> to</c><00:10:35.960><c> get</c><00:10:36.800><c> plus</c><00:10:37.280><c> three</c><00:10:37.520><c> edges.</c>
+
+00:10:38.510 --> 00:10:38.520 align:start position:0%
+we're going to get plus three edges.
+ 
+
+00:10:38.520 --> 00:10:40.710 align:start position:0%
+we're going to get plus three edges.
+We<00:10:38.720><c> go</c><00:10:38.840><c> to</c><00:10:38.920><c> our</c><00:10:39.000><c> next</c><00:10:39.320><c> one,</c><00:10:39.440><c> we</c><00:10:39.480><c> get</c><00:10:39.640><c> plus</c><00:10:39.920><c> two.</c>
+
+00:10:40.710 --> 00:10:40.720 align:start position:0%
+We go to our next one, we get plus two.
+ 
+
+00:10:40.720 --> 00:10:42.390 align:start position:0%
+We go to our next one, we get plus two.
+We<00:10:40.839><c> go</c><00:10:40.920><c> to</c><00:10:41.000><c> our</c><00:10:41.080><c> last</c><00:10:41.360><c> one,</c><00:10:41.480><c> we</c><00:10:41.560><c> get</c><00:10:41.720><c> plus</c><00:10:41.960><c> one,</c>
+
+00:10:42.390 --> 00:10:42.400 align:start position:0%
+We go to our last one, we get plus one,
+ 
+
+00:10:42.400 --> 00:10:45.150 align:start position:0%
+We go to our last one, we get plus one,
+and<00:10:42.520><c> then</c><00:10:42.640><c> plus</c><00:10:42.880><c> zero.</c><00:10:43.720><c> So,</c>
+
+00:10:45.150 --> 00:10:45.160 align:start position:0%
+and then plus zero. So,
+ 
+
+00:10:45.160 --> 00:10:49.270 align:start position:0%
+and then plus zero. So,
+KM<00:10:46.600><c> is</c><00:10:46.839><c> going</c><00:10:47.080><c> to</c><00:10:47.200><c> have</c><00:10:47.839><c> the</c><00:10:48.040><c> sum</c>
+
+00:10:49.270 --> 00:10:49.280 align:start position:0%
+KM is going to have the sum
+ 
+
+00:10:49.280 --> 00:10:53.110 align:start position:0%
+KM is going to have the sum
+of<00:10:49.720><c> I</c><00:10:50.360><c> from</c><00:10:50.680><c> I</c><00:10:50.839><c> equals</c><00:10:51.200><c> zero</c><00:10:51.960><c> to</c><00:10:52.240><c> m</c><00:10:52.480><c> minus</c><00:10:52.880><c> one</c>
+
+00:10:53.110 --> 00:10:53.120 align:start position:0%
+of I from I equals zero to m minus one
+ 
+
+00:10:53.120 --> 00:10:54.750 align:start position:0%
+of I from I equals zero to m minus one
+edges.
+
+00:10:54.750 --> 00:10:54.760 align:start position:0%
+edges.
+ 
+
+00:10:54.760 --> 00:10:57.070 align:start position:0%
+edges.
+So,<00:10:55.400><c> what</c><00:10:55.520><c> that's</c><00:10:55.720><c> saying</c><00:10:56.040><c> is</c><00:10:56.160><c> that</c><00:10:56.400><c> you</c><00:10:56.520><c> take</c>
+
+00:10:57.070 --> 00:10:57.080 align:start position:0%
+So, what that's saying is that you take
+ 
+
+00:10:57.080 --> 00:10:59.110 align:start position:0%
+So, what that's saying is that you take
+the<00:10:57.200><c> first</c><00:10:57.520><c> vertex,</c><00:10:58.000><c> and</c><00:10:58.120><c> it</c><00:10:58.200><c> goes</c><00:10:58.440><c> to</c><00:10:58.560><c> m</c><00:10:58.760><c> minus</c>
+
+00:10:59.110 --> 00:10:59.120 align:start position:0%
+the first vertex, and it goes to m minus
+ 
+
+00:10:59.120 --> 00:11:01.590 align:start position:0%
+the first vertex, and it goes to m minus
+one<00:10:59.280><c> other</c><00:10:59.440><c> vertices,</c><00:11:00.560><c> so</c><00:11:00.720><c> you</c><00:11:00.839><c> get</c><00:11:01.040><c> m</c><00:11:01.200><c> minus</c>
+
+00:11:01.590 --> 00:11:01.600 align:start position:0%
+one other vertices, so you get m minus
+ 
+
+00:11:01.600 --> 00:11:04.150 align:start position:0%
+one other vertices, so you get m minus
+one<00:11:01.839><c> new</c><00:11:02.000><c> edges.</c><00:11:02.920><c> You</c><00:11:03.000><c> take</c><00:11:03.160><c> the</c><00:11:03.240><c> next</c><00:11:03.600><c> one,</c><00:11:04.040><c> it</c>
+
+00:11:04.150 --> 00:11:04.160 align:start position:0%
+one new edges. You take the next one, it
+ 
+
+00:11:04.160 --> 00:11:07.070 align:start position:0%
+one new edges. You take the next one, it
+goes<00:11:04.400><c> to</c><00:11:04.560><c> m</c><00:11:04.760><c> minus</c><00:11:05.200><c> one</c><00:11:05.920><c> other</c><00:11:06.200><c> vertices,</c><00:11:06.880><c> but</c>
+
+00:11:07.070 --> 00:11:07.080 align:start position:0%
+goes to m minus one other vertices, but
+ 
+
+00:11:07.080 --> 00:11:08.510 align:start position:0%
+goes to m minus one other vertices, but
+one<00:11:07.280><c> of</c><00:11:07.360><c> those</c><00:11:07.600><c> edges</c><00:11:07.880><c> has</c><00:11:08.080><c> already</c><00:11:08.360><c> been</c>
+
+00:11:08.510 --> 00:11:08.520 align:start position:0%
+one of those edges has already been
+ 
+
+00:11:08.520 --> 00:11:11.710 align:start position:0%
+one of those edges has already been
+counted,<00:11:09.440><c> so</c><00:11:09.760><c> we</c><00:11:09.920><c> add</c><00:11:10.160><c> m</c><00:11:10.320><c> minus</c><00:11:10.640><c> two</c><00:11:10.800><c> edges,</c><00:11:11.480><c> so</c>
+
+00:11:11.710 --> 00:11:11.720 align:start position:0%
+counted, so we add m minus two edges, so
+ 
+
+00:11:11.720 --> 00:11:13.670 align:start position:0%
+counted, so we add m minus two edges, so
+on<00:11:11.839><c> and</c><00:11:11.960><c> so</c><00:11:12.120><c> forth.</c><00:11:12.720><c> So,</c><00:11:13.200><c> that's</c><00:11:13.400><c> the</c><00:11:13.480><c> number</c>
+
+00:11:13.670 --> 00:11:13.680 align:start position:0%
+on and so forth. So, that's the number
+ 
+
+00:11:13.680 --> 00:11:16.110 align:start position:0%
+on and so forth. So, that's the number
+of<00:11:13.800><c> edges</c><00:11:14.480><c> for</c><00:11:14.640><c> complete</c><00:11:15.440><c> graphs</c><00:11:15.920><c> and</c>
+
+00:11:16.110 --> 00:11:16.120 align:start position:0%
+of edges for complete graphs and
+ 
+
+00:11:16.120 --> 00:11:19.230 align:start position:0%
+of edges for complete graphs and
+complete<00:11:16.760><c> bipartite</c><00:11:17.200><c> graphs.</c>
+
+00:11:19.230 --> 00:11:19.240 align:start position:0%
+complete bipartite graphs.
+ 
+
+00:11:19.240 --> 00:11:21.670 align:start position:0%
+complete bipartite graphs.
+So,
+
+00:11:21.670 --> 00:11:21.680 align:start position:0%
+So,
+ 
+
+00:11:21.680 --> 00:11:23.470 align:start position:0%
+So,
+here's<00:11:21.920><c> a</c><00:11:21.960><c> question.</c>
+
+00:11:23.470 --> 00:11:23.480 align:start position:0%
+here's a question.
+ 
+
+00:11:23.480 --> 00:11:26.590 align:start position:0%
+here's a question.
+What<00:11:23.760><c> does</c><00:11:24.360><c> the</c><00:11:24.440><c> complement</c><00:11:25.480><c> of</c><00:11:25.720><c> KMN</c><00:11:26.360><c> look</c>
+
+00:11:26.590 --> 00:11:26.600 align:start position:0%
+What does the complement of KMN look
+ 
+
+00:11:26.600 --> 00:11:28.190 align:start position:0%
+What does the complement of KMN look
+like?
+
+00:11:28.190 --> 00:11:28.200 align:start position:0%
+like?
+ 
+
+00:11:28.200 --> 00:11:30.150 align:start position:0%
+like?
+Let's<00:11:28.680><c> Let's</c><00:11:28.920><c> do</c><00:11:29.040><c> an</c><00:11:29.120><c> example</c><00:11:29.760><c> here.</c><00:11:29.960><c> Let's</c>
+
+00:11:30.150 --> 00:11:30.160 align:start position:0%
+Let's Let's do an example here. Let's
+ 
+
+00:11:30.160 --> 00:11:33.390 align:start position:0%
+Let's Let's do an example here. Let's
+just<00:11:30.440><c> take</c><00:11:31.160><c> K33.</c>
+
+00:11:33.390 --> 00:11:33.400 align:start position:0%
+just take K33.
+ 
+
+00:11:33.400 --> 00:11:34.990 align:start position:0%
+just take K33.
+So,
+
+00:11:34.990 --> 00:11:35.000 align:start position:0%
+So,
+ 
+
+00:11:35.000 --> 00:11:36.390 align:start position:0%
+So,
+there's
+
+00:11:36.390 --> 00:11:36.400 align:start position:0%
+there's
+ 
+
+00:11:36.400 --> 00:11:39.750 align:start position:0%
+there's
+K33.
+
+00:11:39.750 --> 00:11:39.760 align:start position:0%
+ 
+ 
+
+00:11:39.760 --> 00:11:42.230 align:start position:0%
+ 
+And<00:11:40.200><c> what</c><00:11:40.320><c> we</c><00:11:40.400><c> say</c><00:11:40.760><c> is</c><00:11:41.600><c> okay,</c><00:11:41.800><c> that</c><00:11:41.960><c> goes</c>
+
+00:11:42.230 --> 00:11:42.240 align:start position:0%
+And what we say is okay, that goes
+ 
+
+00:11:42.240 --> 00:11:44.790 align:start position:0%
+And what we say is okay, that goes
+there,<00:11:42.560><c> that</c><00:11:42.720><c> goes</c><00:11:42.920><c> there,</c><00:11:43.160><c> that</c><00:11:43.280><c> goes</c><00:11:43.520><c> there.</c>
+
+00:11:44.790 --> 00:11:44.800 align:start position:0%
+there, that goes there, that goes there.
+ 
+
+00:11:44.800 --> 00:11:47.870 align:start position:0%
+there, that goes there, that goes there.
+There,<00:11:45.040><c> there,</c><00:11:45.840><c> and</c><00:11:45.960><c> there,</c><00:11:46.720><c> and</c><00:11:47.040><c> there,</c>
+
+00:11:47.870 --> 00:11:47.880 align:start position:0%
+There, there, and there, and there,
+ 
+
+00:11:47.880 --> 00:11:50.470 align:start position:0%
+There, there, and there, and there,
+there,<00:11:48.320><c> and</c><00:11:48.600><c> there.</c><00:11:49.120><c> Okay.</c>
+
+00:11:50.470 --> 00:11:50.480 align:start position:0%
+there, and there. Okay.
+ 
+
+00:11:50.480 --> 00:11:53.110 align:start position:0%
+there, and there. Okay.
+What<00:11:50.640><c> does</c><00:11:50.760><c> the</c><00:11:50.840><c> complement</c><00:11:51.400><c> look</c><00:11:51.600><c> like?</c>
+
+00:11:53.110 --> 00:11:53.120 align:start position:0%
+What does the complement look like?
+ 
+
+00:11:53.120 --> 00:11:57.510 align:start position:0%
+What does the complement look like?
+So,<00:11:53.240><c> let's</c><00:11:53.520><c> take</c><00:11:53.760><c> a</c><00:11:53.800><c> look</c><00:11:54.040><c> at</c><00:11:54.160><c> the</c><00:11:54.240><c> complement.</c>
+
+00:11:57.510 --> 00:11:57.520 align:start position:0%
+ 
+ 
+
+00:11:57.520 --> 00:11:59.350 align:start position:0%
+ 
+Well,
+
+00:11:59.350 --> 00:11:59.360 align:start position:0%
+Well,
+ 
+
+00:11:59.360 --> 00:12:01.830 align:start position:0%
+Well,
+what's<00:11:59.560><c> interesting</c><00:12:00.120><c> before</c>
+
+00:12:01.830 --> 00:12:01.840 align:start position:0%
+what's interesting before
+ 
+
+00:12:01.840 --> 00:12:04.350 align:start position:0%
+what's interesting before
+is<00:12:02.000><c> we</c><00:12:02.120><c> said</c><00:12:02.360><c> that</c><00:12:02.520><c> the</c><00:12:02.640><c> complement</c>
+
+00:12:04.350 --> 00:12:04.360 align:start position:0%
+is we said that the complement
+ 
+
+00:12:04.360 --> 00:12:07.430 align:start position:0%
+is we said that the complement
+when<00:12:04.440><c> we</c><00:12:04.560><c> took</c><00:12:04.840><c> say</c><00:12:05.640><c> E</c><00:12:05.840><c> prime,</c>
+
+00:12:07.430 --> 00:12:07.440 align:start position:0%
+when we took say E prime,
+ 
+
+00:12:07.440 --> 00:12:09.630 align:start position:0%
+when we took say E prime,
+it<00:12:07.600><c> was</c><00:12:07.840><c> equal</c><00:12:08.320><c> to</c>
+
+00:12:09.630 --> 00:12:09.640 align:start position:0%
+it was equal to
+ 
+
+00:12:09.640 --> 00:12:12.190 align:start position:0%
+it was equal to
+all<00:12:09.880><c> of</c><00:12:09.960><c> the</c><00:12:10.120><c> edges</c><00:12:10.840><c> in</c><00:12:11.000><c> the</c><00:12:11.080><c> complete</c><00:12:11.520><c> graph</c>
+
+00:12:12.190 --> 00:12:12.200 align:start position:0%
+all of the edges in the complete graph
+ 
+
+00:12:12.200 --> 00:12:14.750 align:start position:0%
+all of the edges in the complete graph
+KM<00:12:13.440><c> minus</c>
+
+00:12:14.750 --> 00:12:14.760 align:start position:0%
+KM minus
+ 
+
+00:12:14.760 --> 00:12:17.550 align:start position:0%
+KM minus
+the<00:12:14.920><c> edges</c><00:12:15.880><c> in</c><00:12:16.280><c> whatever</c>
+
+00:12:17.550 --> 00:12:17.560 align:start position:0%
+the edges in whatever
+ 
+
+00:12:17.560 --> 00:12:19.990 align:start position:0%
+the edges in whatever
+graph<00:12:17.800><c> we</c><00:12:17.920><c> have.</c><00:12:18.160><c> So,</c><00:12:18.480><c> E</c><00:12:18.800><c> of</c><00:12:19.000><c> G</c><00:12:19.320><c> complement</c><00:12:19.880><c> was</c>
+
+00:12:19.990 --> 00:12:20.000 align:start position:0%
+graph we have. So, E of G complement was
+ 
+
+00:12:20.000 --> 00:12:22.590 align:start position:0%
+graph we have. So, E of G complement was
+equal<00:12:20.280><c> to</c><00:12:20.520><c> all</c><00:12:20.680><c> the</c><00:12:20.800><c> edges</c><00:12:21.080><c> in</c><00:12:21.160><c> KM</c><00:12:22.040><c> minus</c><00:12:22.440><c> the</c>
+
+00:12:22.590 --> 00:12:22.600 align:start position:0%
+equal to all the edges in KM minus the
+ 
+
+00:12:22.600 --> 00:12:24.070 align:start position:0%
+equal to all the edges in KM minus the
+edges<00:12:22.960><c> in</c>
+
+00:12:24.070 --> 00:12:24.080 align:start position:0%
+edges in
+ 
+
+00:12:24.080 --> 00:12:27.190 align:start position:0%
+edges in
+the<00:12:24.760><c> the</c><00:12:24.840><c> original</c><00:12:25.200><c> graph.</c>
+
+00:12:27.190 --> 00:12:27.200 align:start position:0%
+the the original graph.
+ 
+
+00:12:27.200 --> 00:12:29.550 align:start position:0%
+the the original graph.
+So,<00:12:27.320><c> we're</c><00:12:27.440><c> saying</c><00:12:27.680><c> okay,</c><00:12:27.920><c> wait,</c><00:12:28.200><c> not</c><00:12:28.680><c> KMN.</c><00:12:29.400><c> If</c>
+
+00:12:29.550 --> 00:12:29.560 align:start position:0%
+So, we're saying okay, wait, not KMN. If
+ 
+
+00:12:29.560 --> 00:12:31.750 align:start position:0%
+So, we're saying okay, wait, not KMN. If
+it's<00:12:29.720><c> bipartite,</c><00:12:30.880><c> then</c><00:12:31.040><c> we</c><00:12:31.160><c> should</c><00:12:31.360><c> literally</c>
+
+00:12:31.750 --> 00:12:31.760 align:start position:0%
+it's bipartite, then we should literally
+ 
+
+00:12:31.760 --> 00:12:33.590 align:start position:0%
+it's bipartite, then we should literally
+have<00:12:32.000><c> no</c><00:12:32.320><c> edges.</c>
+
+00:12:33.590 --> 00:12:33.600 align:start position:0%
+have no edges.
+ 
+
+00:12:33.600 --> 00:12:35.390 align:start position:0%
+have no edges.
+Because<00:12:33.960><c> we</c><00:12:34.080><c> would</c><00:12:34.280><c> think</c><00:12:34.640><c> okay,</c><00:12:35.000><c> let's</c><00:12:35.200><c> just</c>
+
+00:12:35.390 --> 00:12:35.400 align:start position:0%
+Because we would think okay, let's just
+ 
+
+00:12:35.400 --> 00:12:37.030 align:start position:0%
+Because we would think okay, let's just
+substitute<00:12:35.960><c> this</c>
+
+00:12:37.030 --> 00:12:37.040 align:start position:0%
+substitute this
+ 
+
+00:12:37.040 --> 00:12:38.590 align:start position:0%
+substitute this
+into<00:12:37.280><c> that</c><00:12:37.560><c> then.</c>
+
+00:12:38.590 --> 00:12:38.600 align:start position:0%
+into that then.
+ 
+
+00:12:38.600 --> 00:12:41.670 align:start position:0%
+into that then.
+But<00:12:38.920><c> that</c><00:12:39.120><c> would</c><00:12:39.240><c> be</c><00:12:39.400><c> wrong.</c><00:12:40.120><c> What</c><00:12:40.280><c> we</c><00:12:40.400><c> do</c><00:12:40.640><c> have</c>
+
+00:12:41.670 --> 00:12:41.680 align:start position:0%
+But that would be wrong. What we do have
+ 
+
+00:12:41.680 --> 00:12:46.390 align:start position:0%
+But that would be wrong. What we do have
+is<00:12:41.839><c> we</c><00:12:41.960><c> have</c><00:12:42.480><c> these</c><00:12:42.720><c> edges</c><00:12:43.040><c> here.</c>
+
+00:12:46.390 --> 00:12:46.400 align:start position:0%
+ 
+ 
+
+00:12:46.400 --> 00:12:47.870 align:start position:0%
+ 
+Those<00:12:46.600><c> are</c><00:12:46.680><c> the</c><00:12:46.920><c> only</c><00:12:47.240><c> edges</c><00:12:47.560><c> we</c><00:12:47.680><c> have</c>
+
+00:12:47.870 --> 00:12:47.880 align:start position:0%
+Those are the only edges we have
+ 
+
+00:12:47.880 --> 00:12:49.990 align:start position:0%
+Those are the only edges we have
+remaining.<00:12:48.280><c> In</c><00:12:48.360><c> fact,</c><00:12:48.640><c> we</c><00:12:48.680><c> also</c><00:12:48.960><c> have</c>
+
+00:12:49.990 --> 00:12:50.000 align:start position:0%
+remaining. In fact, we also have
+ 
+
+00:12:50.000 --> 00:12:52.710 align:start position:0%
+remaining. In fact, we also have
+this<00:12:50.200><c> edge.</c>
+
+00:12:52.710 --> 00:12:52.720 align:start position:0%
+ 
+ 
+
+00:12:52.720 --> 00:12:57.550 align:start position:0%
+ 
+So,<00:12:52.920><c> this</c><00:12:53.160><c> is</c><00:12:53.360><c> the</c><00:12:53.480><c> complement</c><00:12:54.080><c> of</c><00:12:54.200><c> K33.</c>
+
+00:12:57.550 --> 00:12:57.560 align:start position:0%
+ 
+ 
+
+00:12:57.560 --> 00:12:59.030 align:start position:0%
+ 
+So,<00:12:57.720><c> what</c><00:12:57.839><c> does</c><00:12:57.960><c> it</c><00:12:58.080><c> look</c><00:12:58.320><c> like</c><00:12:58.600><c> if</c><00:12:58.720><c> we</c><00:12:58.839><c> have</c>
+
+00:12:59.030 --> 00:12:59.040 align:start position:0%
+So, what does it look like if we have
+ 
+
+00:12:59.040 --> 00:13:00.910 align:start position:0%
+So, what does it look like if we have
+KMN?
+
+00:13:00.910 --> 00:13:00.920 align:start position:0%
+KMN?
+ 
+
+00:13:00.920 --> 00:13:03.430 align:start position:0%
+KMN?
+Well,
+
+00:13:03.430 --> 00:13:03.440 align:start position:0%
+Well,
+ 
+
+00:13:03.440 --> 00:13:05.350 align:start position:0%
+Well,
+essentially<00:13:04.080><c> what</c><00:13:04.200><c> we</c><00:13:04.320><c> get</c>
+
+00:13:05.350 --> 00:13:05.360 align:start position:0%
+essentially what we get
+ 
+
+00:13:05.360 --> 00:13:08.510 align:start position:0%
+essentially what we get
+is<00:13:05.560><c> we</c><00:13:05.640><c> get</c><00:13:06.400><c> some</c>
+
+00:13:08.510 --> 00:13:08.520 align:start position:0%
+is we get some
+ 
+
+00:13:08.520 --> 00:13:11.230 align:start position:0%
+is we get some
+interesting<00:13:09.080><c> results.</c><00:13:09.839><c> In</c><00:13:09.920><c> fact,</c>
+
+00:13:11.230 --> 00:13:11.240 align:start position:0%
+interesting results. In fact,
+ 
+
+00:13:11.240 --> 00:13:12.510 align:start position:0%
+interesting results. In fact,
+let's<00:13:11.800><c> uh</c>
+
+00:13:12.510 --> 00:13:12.520 align:start position:0%
+let's uh
+ 
+
+00:13:12.520 --> 00:13:14.829 align:start position:0%
+let's uh
+let's<00:13:12.800><c> redraw</c>
+
+00:13:14.829 --> 00:13:14.839 align:start position:0%
+let's redraw
+ 
+
+00:13:14.839 --> 00:13:17.510 align:start position:0%
+let's redraw
+Let's<00:13:15.080><c> redraw</c><00:13:15.480><c> the</c><00:13:15.600><c> complement</c><00:13:16.160><c> of</c><00:13:16.280><c> K33.</c><00:13:17.480><c> I</c>
+
+00:13:17.510 --> 00:13:17.520 align:start position:0%
+Let's redraw the complement of K33. I
+ 
+
+00:13:17.520 --> 00:13:18.990 align:start position:0%
+Let's redraw the complement of K33. I
+want<00:13:17.680><c> to</c><00:13:17.760><c> draw</c><00:13:17.920><c> it</c><00:13:18.040><c> in</c><00:13:18.160><c> a</c><00:13:18.200><c> different</c><00:13:18.560><c> way</c><00:13:18.839><c> to</c>
+
+00:13:18.990 --> 00:13:19.000 align:start position:0%
+want to draw it in a different way to
+ 
+
+00:13:19.000 --> 00:13:21.230 align:start position:0%
+want to draw it in a different way to
+give<00:13:19.200><c> you</c><00:13:19.320><c> the</c><00:13:19.480><c> insight</c><00:13:19.880><c> of</c><00:13:20.080><c> what's</c>
+
+00:13:21.230 --> 00:13:21.240 align:start position:0%
+give you the insight of what's
+ 
+
+00:13:21.240 --> 00:13:23.630 align:start position:0%
+give you the insight of what's
+going<00:13:21.480><c> to</c><00:13:21.520><c> happen</c><00:13:21.880><c> here.</c>
+
+00:13:23.630 --> 00:13:23.640 align:start position:0%
+going to happen here.
+ 
+
+00:13:23.640 --> 00:13:25.150 align:start position:0%
+going to happen here.
+So,
+
+00:13:25.150 --> 00:13:25.160 align:start position:0%
+So,
+ 
+
+00:13:25.160 --> 00:13:27.710 align:start position:0%
+So,
+before<00:13:25.920><c> we</c><00:13:26.080><c> had</c>
+
+00:13:27.710 --> 00:13:27.720 align:start position:0%
+before we had
+ 
+
+00:13:27.720 --> 00:13:30.190 align:start position:0%
+before we had
+these<00:13:28.160><c> three</c><00:13:28.480><c> vertices.</c>
+
+00:13:30.190 --> 00:13:30.200 align:start position:0%
+these three vertices.
+ 
+
+00:13:30.200 --> 00:13:31.990 align:start position:0%
+these three vertices.
+I'm<00:13:30.600><c> going</c><00:13:30.720><c> to</c><00:13:30.800><c> redraw</c><00:13:31.280><c> these</c><00:13:31.520><c> vertices</c><00:13:31.960><c> a</c>
+
+00:13:31.990 --> 00:13:32.000 align:start position:0%
+I'm going to redraw these vertices a
+ 
+
+00:13:32.000 --> 00:13:33.390 align:start position:0%
+I'm going to redraw these vertices a
+little<00:13:32.200><c> bit.</c>
+
+00:13:33.390 --> 00:13:33.400 align:start position:0%
+little bit.
+ 
+
+00:13:33.400 --> 00:13:35.390 align:start position:0%
+little bit.
+Let's<00:13:33.600><c> take</c><00:13:33.720><c> a</c><00:13:33.760><c> look</c><00:13:33.880><c> at</c><00:13:33.960><c> this.</c>
+
+00:13:35.390 --> 00:13:35.400 align:start position:0%
+Let's take a look at this.
+ 
+
+00:13:35.400 --> 00:13:36.830 align:start position:0%
+Let's take a look at this.
+Okay.
+
+00:13:36.830 --> 00:13:36.840 align:start position:0%
+Okay.
+ 
+
+00:13:36.840 --> 00:13:39.670 align:start position:0%
+Okay.
+Here's<00:13:37.160><c> the</c><00:13:37.280><c> complement</c><00:13:37.800><c> of</c><00:13:37.920><c> K33.</c>
+
+00:13:39.670 --> 00:13:39.680 align:start position:0%
+Here's the complement of K33.
+ 
+
+00:13:39.680 --> 00:13:41.310 align:start position:0%
+Here's the complement of K33.
+I<00:13:39.880><c> just</c>
+
+00:13:41.310 --> 00:13:41.320 align:start position:0%
+I just
+ 
+
+00:13:41.320 --> 00:13:43.630 align:start position:0%
+I just
+I<00:13:41.640><c> I</c><00:13:41.720><c> drew</c><00:13:41.920><c> it</c><00:13:42.040><c> in</c><00:13:42.160><c> a</c><00:13:42.200><c> different</c><00:13:42.480><c> way.</c><00:13:43.040><c> And</c><00:13:43.520><c> what</c>
+
+00:13:43.630 --> 00:13:43.640 align:start position:0%
+I I drew it in a different way. And what
+ 
+
+00:13:43.640 --> 00:13:45.510 align:start position:0%
+I I drew it in a different way. And what
+do<00:13:43.680><c> we</c><00:13:43.760><c> notice</c><00:13:44.040><c> about</c><00:13:44.280><c> this?</c>
+
+00:13:45.510 --> 00:13:45.520 align:start position:0%
+do we notice about this?
+ 
+
+00:13:45.520 --> 00:13:47.870 align:start position:0%
+do we notice about this?
+Well,<00:13:45.760><c> this</c><00:13:45.920><c> is</c><00:13:46.040><c> K3.</c>
+
+00:13:47.870 --> 00:13:47.880 align:start position:0%
+Well, this is K3.
+ 
+
+00:13:47.880 --> 00:13:49.910 align:start position:0%
+Well, this is K3.
+And<00:13:48.080><c> this</c><00:13:48.240><c> is</c><00:13:48.360><c> K3.</c>
+
+00:13:49.910 --> 00:13:49.920 align:start position:0%
+And this is K3.
+ 
+
+00:13:49.920 --> 00:13:52.670 align:start position:0%
+And this is K3.
+This<00:13:50.440><c> is</c><00:13:50.560><c> pretty</c><00:13:50.880><c> cool,</c><00:13:51.160><c> isn't</c><00:13:51.360><c> it?</c>
+
+00:13:52.670 --> 00:13:52.680 align:start position:0%
+This is pretty cool, isn't it?
+ 
+
+00:13:52.680 --> 00:13:56.310 align:start position:0%
+This is pretty cool, isn't it?
+Complement<00:13:53.160><c> of</c><00:13:53.240><c> K33</c><00:13:53.960><c> is</c><00:13:54.120><c> really</c><00:13:54.360><c> just</c><00:13:55.200><c> two</c>
+
+00:13:56.310 --> 00:13:56.320 align:start position:0%
+Complement of K33 is really just two
+ 
+
+00:13:56.320 --> 00:13:58.190 align:start position:0%
+Complement of K33 is really just two
+graphs<00:13:56.720><c> of</c><00:13:56.840><c> K3.</c>
+
+00:13:58.190 --> 00:13:58.200 align:start position:0%
+graphs of K3.
+ 
+
+00:13:58.200 --> 00:14:00.630 align:start position:0%
+graphs of K3.
+So,<00:13:58.640><c> what</c><00:13:58.760><c> do</c><00:13:58.800><c> you</c><00:13:58.880><c> think</c><00:13:59.120><c> happens</c>
+
+00:14:00.630 --> 00:14:00.640 align:start position:0%
+So, what do you think happens
+ 
+
+00:14:00.640 --> 00:14:05.750 align:start position:0%
+So, what do you think happens
+when<00:14:00.840><c> we</c><00:14:00.960><c> take</c><00:14:01.160><c> the</c><00:14:01.240><c> complement</c><00:14:02.520><c> of</c><00:14:02.720><c> K44?</c>
+
+00:14:05.750 --> 00:14:05.760 align:start position:0%
+ 
+ 
+
+00:14:05.760 --> 00:14:07.510 align:start position:0%
+ 
+Well,
+
+00:14:07.510 --> 00:14:07.520 align:start position:0%
+Well,
+ 
+
+00:14:07.520 --> 00:14:09.190 align:start position:0%
+Well,
+we'd<00:14:07.800><c> have</c>
+
+00:14:09.190 --> 00:14:09.200 align:start position:0%
+we'd have
+ 
+
+00:14:09.200 --> 00:14:10.990 align:start position:0%
+we'd have
+Let's<00:14:09.440><c> just</c><00:14:09.600><c> do</c><00:14:09.720><c> one</c><00:14:09.960><c> side</c><00:14:10.280><c> here.</c><00:14:10.640><c> We</c><00:14:10.720><c> get</c>
+
+00:14:10.990 --> 00:14:11.000 align:start position:0%
+Let's just do one side here. We get
+ 
+
+00:14:11.000 --> 00:14:12.150 align:start position:0%
+Let's just do one side here. We get
+this.
+
+00:14:12.150 --> 00:14:12.160 align:start position:0%
+this.
+ 
+
+00:14:12.160 --> 00:14:15.390 align:start position:0%
+this.
+We<00:14:12.360><c> get</c><00:14:12.720><c> this.</c><00:14:13.320><c> We</c><00:14:13.400><c> get</c><00:14:13.680><c> this.</c><00:14:14.720><c> Get</c><00:14:14.920><c> that</c><00:14:15.160><c> one</c>
+
+00:14:15.390 --> 00:14:15.400 align:start position:0%
+We get this. We get this. Get that one
+ 
+
+00:14:15.400 --> 00:14:17.030 align:start position:0%
+We get this. We get this. Get that one
+with<00:14:15.520><c> that</c><00:14:15.720><c> one</c><00:14:15.880><c> and</c><00:14:15.960><c> that</c><00:14:16.160><c> one.</c><00:14:16.720><c> And</c><00:14:16.800><c> we</c><00:14:16.880><c> get</c>
+
+00:14:17.030 --> 00:14:17.040 align:start position:0%
+with that one and that one. And we get
+ 
+
+00:14:17.040 --> 00:14:19.710 align:start position:0%
+with that one and that one. And we get
+this.<00:14:18.000><c> So,</c><00:14:18.160><c> we</c><00:14:18.280><c> get</c><00:14:19.120><c> um</c>
+
+00:14:19.710 --> 00:14:19.720 align:start position:0%
+this. So, we get um
+ 
+
+00:14:19.720 --> 00:14:21.710 align:start position:0%
+this. So, we get um
+this<00:14:19.920><c> sort</c><00:14:20.120><c> of</c><00:14:20.240><c> interesting</c>
+
+00:14:21.710 --> 00:14:21.720 align:start position:0%
+this sort of interesting
+ 
+
+00:14:21.720 --> 00:14:23.670 align:start position:0%
+this sort of interesting
+spiral.
+
+00:14:23.670 --> 00:14:23.680 align:start position:0%
+spiral.
+ 
+
+00:14:23.680 --> 00:14:25.550 align:start position:0%
+spiral.
+Never<00:14:24.040><c> actually</c><00:14:24.640><c> looked</c><00:14:24.880><c> at</c><00:14:24.960><c> this</c><00:14:25.080><c> graph</c><00:14:25.400><c> this</c>
+
+00:14:25.550 --> 00:14:25.560 align:start position:0%
+Never actually looked at this graph this
+ 
+
+00:14:25.560 --> 00:14:27.550 align:start position:0%
+Never actually looked at this graph this
+way.<00:14:25.760><c> It's</c><00:14:25.920><c> kind</c><00:14:26.040><c> of</c><00:14:26.120><c> cool.</c><00:14:26.920><c> And</c><00:14:27.040><c> we</c><00:14:27.120><c> get</c><00:14:27.320><c> two</c>
+
+00:14:27.550 --> 00:14:27.560 align:start position:0%
+way. It's kind of cool. And we get two
+ 
+
+00:14:27.560 --> 00:14:30.870 align:start position:0%
+way. It's kind of cool. And we get two
+of<00:14:27.640><c> these.</c><00:14:28.080><c> So,</c><00:14:28.160><c> we</c><00:14:28.280><c> get</c><00:14:28.960><c> two</c><00:14:29.120><c> times</c><00:14:29.440><c> of</c><00:14:29.520><c> these.</c>
+
+00:14:30.870 --> 00:14:30.880 align:start position:0%
+of these. So, we get two times of these.
+ 
+
+00:14:30.880 --> 00:14:32.910 align:start position:0%
+of these. So, we get two times of these.
+And<00:14:31.400><c> of</c><00:14:31.480><c> course,</c><00:14:31.680><c> we</c><00:14:31.800><c> can</c><00:14:31.880><c> just</c><00:14:32.560><c> sort</c><00:14:32.800><c> of</c>
+
+00:14:32.910 --> 00:14:32.920 align:start position:0%
+And of course, we can just sort of
+ 
+
+00:14:32.920 --> 00:14:34.550 align:start position:0%
+And of course, we can just sort of
+redraw<00:14:33.360><c> this.</c><00:14:33.720><c> How</c><00:14:33.839><c> many</c><00:14:34.040><c> edges</c><00:14:34.320><c> does</c><00:14:34.440><c> it</c>
+
+00:14:34.550 --> 00:14:34.560 align:start position:0%
+redraw this. How many edges does it
+ 
+
+00:14:34.560 --> 00:14:38.150 align:start position:0%
+redraw this. How many edges does it
+have?<00:14:34.760><c> It</c><00:14:34.839><c> has</c><00:14:35.040><c> 1</c><00:14:35.360><c> 2</c><00:14:35.600><c> 3</c><00:14:36.040><c> 4</c><00:14:36.400><c> 5</c><00:14:37.040><c> 6</c><00:14:37.440><c> Wait,</c><00:14:37.640><c> what?</c>
+
+00:14:38.150 --> 00:14:38.160 align:start position:0%
+have? It has 1 2 3 4 5 6 Wait, what?
+ 
+
+00:14:38.160 --> 00:14:41.670 align:start position:0%
+have? It has 1 2 3 4 5 6 Wait, what?
+Hold<00:14:38.360><c> on</c><00:14:38.440><c> a</c><00:14:38.480><c> sec.</c><00:14:39.080><c> 1</c><00:14:39.400><c> 2</c><00:14:40.160><c> 3</c><00:14:40.360><c> 4</c><00:14:40.680><c> 5</c><00:14:40.960><c> 6</c><00:14:41.240><c> 7</c><00:14:41.480><c> Why</c><00:14:41.560><c> does</c>
+
+00:14:41.670 --> 00:14:41.680 align:start position:0%
+Hold on a sec. 1 2 3 4 5 6 7 Why does
+ 
+
+00:14:41.680 --> 00:14:43.990 align:start position:0%
+Hold on a sec. 1 2 3 4 5 6 7 Why does
+this<00:14:41.800><c> have</c><00:14:41.920><c> seven</c><00:14:42.200><c> edges?</c>
+
+00:14:43.990 --> 00:14:44.000 align:start position:0%
+this have seven edges?
+ 
+
+00:14:44.000 --> 00:14:46.390 align:start position:0%
+this have seven edges?
+I<00:14:44.160><c> believe</c>
+
+00:14:46.390 --> 00:14:46.400 align:start position:0%
+I believe
+ 
+
+00:14:46.400 --> 00:14:48.070 align:start position:0%
+I believe
+I<00:14:46.560><c> might</c><00:14:46.720><c> have</c><00:14:46.880><c> written</c><00:14:47.200><c> one</c><00:14:47.400><c> twice.</c><00:14:47.920><c> We'll</c>
+
+00:14:48.070 --> 00:14:48.080 align:start position:0%
+I might have written one twice. We'll
+ 
+
+00:14:48.080 --> 00:14:49.190 align:start position:0%
+I might have written one twice. We'll
+see<00:14:48.240><c> though.</c>
+
+00:14:49.190 --> 00:14:49.200 align:start position:0%
+see though.
+ 
+
+00:14:49.200 --> 00:14:50.590 align:start position:0%
+see though.
+Um
+
+00:14:50.590 --> 00:14:50.600 align:start position:0%
+Um
+ 
+
+00:14:50.600 --> 00:14:53.190 align:start position:0%
+Um
+Call<00:14:50.800><c> this</c><00:14:51.080><c> A</c><00:14:51.320><c> B</c><00:14:52.040><c> C</c>
+
+00:14:53.190 --> 00:14:53.200 align:start position:0%
+Call this A B C
+ 
+
+00:14:53.200 --> 00:14:54.310 align:start position:0%
+Call this A B C
+D
+
+00:14:54.310 --> 00:14:54.320 align:start position:0%
+D
+ 
+
+00:14:54.320 --> 00:14:57.270 align:start position:0%
+D
+A<00:14:54.720><c> B</c><00:14:55.680><c> C</c><00:14:56.120><c> and</c><00:14:56.280><c> D.</c>
+
+00:14:57.270 --> 00:14:57.280 align:start position:0%
+A B C and D.
+ 
+
+00:14:57.280 --> 00:14:58.470 align:start position:0%
+A B C and D.
+So,
+
+00:14:58.470 --> 00:14:58.480 align:start position:0%
+So,
+ 
+
+00:14:58.480 --> 00:15:00.630 align:start position:0%
+So,
+A<00:14:58.720><c> goes</c><00:14:58.960><c> to</c><00:14:59.040><c> B.</c>
+
+00:15:00.630 --> 00:15:00.640 align:start position:0%
+A goes to B.
+ 
+
+00:15:00.640 --> 00:15:04.990 align:start position:0%
+A goes to B.
+A<00:15:01.000><c> goes</c><00:15:01.400><c> to</c><00:15:01.480><c> C.</c><00:15:02.200><c> And</c><00:15:02.480><c> A</c><00:15:02.560><c> goes</c><00:15:02.800><c> to</c><00:15:02.920><c> D.</c>
+
+00:15:04.990 --> 00:15:05.000 align:start position:0%
+A goes to C. And A goes to D.
+ 
+
+00:15:05.000 --> 00:15:08.030 align:start position:0%
+A goes to C. And A goes to D.
+K.<00:15:05.880><c> B</c><00:15:06.160><c> goes</c><00:15:06.480><c> to</c><00:15:06.600><c> C.</c><00:15:07.000><c> Yeah,</c><00:15:07.160><c> I</c><00:15:07.200><c> have</c><00:15:07.400><c> B</c><00:15:07.520><c> goes</c><00:15:07.800><c> to</c><00:15:07.880><c> C</c>
+
+00:15:08.030 --> 00:15:08.040 align:start position:0%
+K. B goes to C. Yeah, I have B goes to C
+ 
+
+00:15:08.040 --> 00:15:11.230 align:start position:0%
+K. B goes to C. Yeah, I have B goes to C
+twice.<00:15:08.520><c> Okay.</c><00:15:09.400><c> So,</c><00:15:09.520><c> B</c><00:15:09.680><c> goes</c><00:15:09.960><c> to</c><00:15:10.040><c> C.</c><00:15:10.760><c> B</c><00:15:10.880><c> goes</c><00:15:11.120><c> to</c>
+
+00:15:11.230 --> 00:15:11.240 align:start position:0%
+twice. Okay. So, B goes to C. B goes to
+ 
+
+00:15:11.240 --> 00:15:14.790 align:start position:0%
+twice. Okay. So, B goes to C. B goes to
+D.<00:15:11.680><c> And</c><00:15:11.839><c> C</c><00:15:11.960><c> goes</c><00:15:12.200><c> to</c><00:15:12.320><c> D.</c><00:15:12.920><c> And</c><00:15:13.080><c> this</c><00:15:13.240><c> is</c><00:15:13.320><c> just</c><00:15:13.880><c> K4.</c>
+
+00:15:14.790 --> 00:15:14.800 align:start position:0%
+D. And C goes to D. And this is just K4.
+ 
+
+00:15:14.800 --> 00:15:16.310 align:start position:0%
+D. And C goes to D. And this is just K4.
+And<00:15:14.960><c> we'd</c><00:15:15.120><c> have</c><00:15:15.240><c> another</c><00:15:15.520><c> copy</c><00:15:15.839><c> of</c><00:15:15.920><c> this.</c><00:15:16.200><c> So,</c>
+
+00:15:16.310 --> 00:15:16.320 align:start position:0%
+And we'd have another copy of this. So,
+ 
+
+00:15:16.320 --> 00:15:17.670 align:start position:0%
+And we'd have another copy of this. So,
+we'd<00:15:16.440><c> have</c><00:15:16.560><c> K4.</c>
+
+00:15:17.670 --> 00:15:17.680 align:start position:0%
+we'd have K4.
+ 
+
+00:15:17.680 --> 00:15:18.950 align:start position:0%
+we'd have K4.
+So,
+
+00:15:18.950 --> 00:15:18.960 align:start position:0%
+So,
+ 
+
+00:15:18.960 --> 00:15:21.590 align:start position:0%
+So,
+let's<00:15:19.200><c> extend</c><00:15:19.520><c> this</c><00:15:19.640><c> a</c><00:15:19.680><c> little</c><00:15:19.880><c> bit.</c>
+
+00:15:21.590 --> 00:15:21.600 align:start position:0%
+let's extend this a little bit.
+ 
+
+00:15:21.600 --> 00:15:24.830 align:start position:0%
+let's extend this a little bit.
+What<00:15:21.839><c> does</c><00:15:22.000><c> KMN</c><00:15:23.160><c> complement</c><00:15:23.680><c> look</c><00:15:23.880><c> like?</c>
+
+00:15:24.830 --> 00:15:24.840 align:start position:0%
+What does KMN complement look like?
+ 
+
+00:15:24.840 --> 00:15:27.550 align:start position:0%
+What does KMN complement look like?
+This<00:15:25.040><c> is</c><00:15:25.200><c> just</c><00:15:25.400><c> going</c><00:15:25.600><c> to</c><00:15:25.720><c> be</c><00:15:26.520><c> the</c>
+
+00:15:27.550 --> 00:15:27.560 align:start position:0%
+This is just going to be the
+ 
+
+00:15:27.560 --> 00:15:28.830 align:start position:0%
+This is just going to be the
+It's<00:15:27.720><c> It's</c><00:15:27.840><c> going</c><00:15:27.960><c> to</c><00:15:28.040><c> be</c><00:15:28.160><c> a</c><00:15:28.200><c> graph</c><00:15:28.520><c> with</c><00:15:28.680><c> two</c>
+
+00:15:28.830 --> 00:15:28.840 align:start position:0%
+It's It's going to be a graph with two
+ 
+
+00:15:28.840 --> 00:15:30.950 align:start position:0%
+It's It's going to be a graph with two
+components.<00:15:29.800><c> One</c><00:15:30.040><c> component</c><00:15:30.560><c> is</c><00:15:30.680><c> going</c><00:15:30.800><c> to</c><00:15:30.840><c> be</c>
+
+00:15:30.950 --> 00:15:30.960 align:start position:0%
+components. One component is going to be
+ 
+
+00:15:30.960 --> 00:15:34.590 align:start position:0%
+components. One component is going to be
+KM,<00:15:31.920><c> another</c><00:15:32.320><c> component</c><00:15:32.880><c> is</c><00:15:33.000><c> going</c><00:15:33.120><c> to</c><00:15:33.160><c> be</c><00:15:33.280><c> KN.</c>
+
+00:15:34.590 --> 00:15:34.600 align:start position:0%
+KM, another component is going to be KN.
+ 
+
+00:15:34.600 --> 00:15:36.630 align:start position:0%
+KM, another component is going to be KN.
+And<00:15:34.760><c> these</c><00:15:34.920><c> are</c><00:15:35.000><c> going</c><00:15:35.120><c> to</c><00:15:35.200><c> be</c><00:15:36.080><c> disconnected</c>
+
+00:15:36.630 --> 00:15:36.640 align:start position:0%
+And these are going to be disconnected
+ 
+
+00:15:36.640 --> 00:15:38.830 align:start position:0%
+And these are going to be disconnected
+components.
+
+00:15:38.830 --> 00:15:38.840 align:start position:0%
+components.
+ 
+
+00:15:38.840 --> 00:15:41.590 align:start position:0%
+components.
+So,<00:15:39.040><c> the</c><00:15:39.160><c> complement</c><00:15:39.800><c> of</c><00:15:39.960><c> a</c><00:15:40.040><c> bipartite</c><00:15:40.880><c> graph</c>
+
+00:15:41.590 --> 00:15:41.600 align:start position:0%
+So, the complement of a bipartite graph
+ 
+
+00:15:41.600 --> 00:15:44.070 align:start position:0%
+So, the complement of a bipartite graph
+is<00:15:42.600><c> Sorry,</c><00:15:43.160><c> sorry,</c><00:15:43.400><c> the</c><00:15:43.480><c> complement</c><00:15:43.920><c> of</c><00:15:44.040><c> a</c>
+
+00:15:44.070 --> 00:15:44.080 align:start position:0%
+is Sorry, sorry, the complement of a
+ 
+
+00:15:44.080 --> 00:15:46.790 align:start position:0%
+is Sorry, sorry, the complement of a
+complete<00:15:45.120><c> bipartite</c><00:15:45.640><c> graph</c>
+
+00:15:46.790 --> 00:15:46.800 align:start position:0%
+complete bipartite graph
+ 
+
+00:15:46.800 --> 00:15:49.950 align:start position:0%
+complete bipartite graph
+is<00:15:47.040><c> simply</c><00:15:47.440><c> just</c><00:15:47.720><c> the</c><00:15:47.840><c> two</c><00:15:48.240><c> complete</c><00:15:48.840><c> graphs</c>
+
+00:15:49.950 --> 00:15:49.960 align:start position:0%
+is simply just the two complete graphs
+ 
+
+00:15:49.960 --> 00:15:53.070 align:start position:0%
+is simply just the two complete graphs
+where<00:15:50.800><c> our</c><00:15:51.680><c> V</c>
+
+00:15:53.070 --> 00:15:53.080 align:start position:0%
+where our V
+ 
+
+00:15:53.080 --> 00:15:54.150 align:start position:0%
+where our V
+A
+
+00:15:54.150 --> 00:15:54.160 align:start position:0%
+A
+ 
+
+00:15:54.160 --> 00:15:55.270 align:start position:0%
+A
+is
+
+00:15:55.270 --> 00:15:55.280 align:start position:0%
+is
+ 
+
+00:15:55.280 --> 00:15:58.430 align:start position:0%
+is
+KA<00:15:56.240><c> essentially.</c><00:15:56.840><c> The</c><00:15:57.280><c> uh</c><00:15:57.800><c> the</c><00:15:57.880><c> cardinality</c>
+
+00:15:58.430 --> 00:15:58.440 align:start position:0%
+KA essentially. The uh the cardinality
+ 
+
+00:15:58.440 --> 00:16:03.630 align:start position:0%
+KA essentially. The uh the cardinality
+of<00:15:58.560><c> VA</c><00:15:59.360><c> is</c><00:16:00.160><c> the</c><00:16:00.240><c> cardinality</c><00:16:00.800><c> of</c><00:16:00.920><c> KA.</c>
+
+00:16:03.630 --> 00:16:03.640 align:start position:0%
+ 
+ 
+
+00:16:03.640 --> 00:16:06.470 align:start position:0%
+ 
+And<00:16:04.000><c> the</c><00:16:04.080><c> cardinality</c><00:16:04.720><c> of</c><00:16:04.840><c> VB</c><00:16:05.960><c> is</c><00:16:06.160><c> just</c><00:16:06.400><c> the</c>
+
+00:16:06.470 --> 00:16:06.480 align:start position:0%
+And the cardinality of VB is just the
+ 
+
+00:16:06.480 --> 00:16:09.790 align:start position:0%
+And the cardinality of VB is just the
+cardinality<00:16:07.600><c> of</c><00:16:08.400><c> K</c>
+
+00:16:09.790 --> 00:16:09.800 align:start position:0%
+cardinality of K
+ 
+
+00:16:09.800 --> 00:16:11.470 align:start position:0%
+cardinality of K
+Sorry,<00:16:10.040><c> it</c><00:16:10.080><c> should</c><00:16:10.200><c> be</c><00:16:10.320><c> KM</c><00:16:11.280><c> and</c><00:16:11.400><c> the</c>
+
+00:16:11.470 --> 00:16:11.480 align:start position:0%
+Sorry, it should be KM and the
+ 
+
+00:16:11.480 --> 00:16:15.550 align:start position:0%
+Sorry, it should be KM and the
+cardinality<00:16:12.120><c> of</c><00:16:12.200><c> VB</c><00:16:12.640><c> is</c><00:16:12.760><c> just</c><00:16:12.960><c> KN.</c>
+
+00:16:15.550 --> 00:16:15.560 align:start position:0%
+cardinality of VB is just KN.
+ 
+
+00:16:15.560 --> 00:16:17.630 align:start position:0%
+cardinality of VB is just KN.
+So,
+
+00:16:17.630 --> 00:16:17.640 align:start position:0%
+So,
+ 
+
+00:16:17.640 --> 00:16:18.510 align:start position:0%
+So,
+that's<00:16:17.760><c> what</c><00:16:17.880><c> happens</c><00:16:18.160><c> when</c><00:16:18.280><c> you</c><00:16:18.360><c> take</c>
+
+00:16:18.510 --> 00:16:18.520 align:start position:0%
+that's what happens when you take
+ 
+
+00:16:18.520 --> 00:16:20.230 align:start position:0%
+that's what happens when you take
+complements<00:16:18.960><c> of</c><00:16:19.040><c> bipartite</c><00:16:19.520><c> graphs.</c><00:16:20.120><c> It's</c>
+
+00:16:20.230 --> 00:16:20.240 align:start position:0%
+complements of bipartite graphs. It's
+ 
+
+00:16:20.240 --> 00:16:22.230 align:start position:0%
+complements of bipartite graphs. It's
+pretty<00:16:20.440><c> cool</c><00:16:20.560><c> stuff.</c><00:16:21.040><c> So,</c><00:16:21.960><c> that</c><00:16:22.080><c> was</c>
+
+00:16:22.230 --> 00:16:22.240 align:start position:0%
+pretty cool stuff. So, that was
+ 
+
+00:16:22.240 --> 00:16:24.070 align:start position:0%
+pretty cool stuff. So, that was
+isomorphisms<00:16:23.000><c> and</c><00:16:23.120><c> bipartite</c><00:16:23.600><c> graphs.</c><00:16:23.920><c> This</c>
+
+00:16:24.070 --> 00:16:24.080 align:start position:0%
+isomorphisms and bipartite graphs. This
+ 
+
+00:16:24.080 --> 00:16:25.510 align:start position:0%
+isomorphisms and bipartite graphs. This
+video<00:16:24.360><c> went</c><00:16:24.560><c> a</c><00:16:24.600><c> little</c><00:16:24.800><c> bit</c><00:16:24.960><c> longer</c><00:16:25.240><c> than</c><00:16:25.440><c> I</c>
+
+00:16:25.510 --> 00:16:25.520 align:start position:0%
+video went a little bit longer than I
+ 
+
+00:16:25.520 --> 00:16:27.350 align:start position:0%
+video went a little bit longer than I
+thought,<00:16:26.000><c> but</c>
+
+00:16:27.350 --> 00:16:27.360 align:start position:0%
+thought, but
+ 
+
+00:16:27.360 --> 00:16:29.710 align:start position:0%
+thought, but
+I<00:16:27.440><c> need</c><00:16:27.600><c> to</c><00:16:27.720><c> take</c><00:16:28.000><c> each</c><00:16:28.120><c> topic</c><00:16:28.480><c> slowly</c><00:16:29.520><c> and</c>
+
+00:16:29.710 --> 00:16:29.720 align:start position:0%
+I need to take each topic slowly and
+ 
+
+00:16:29.720 --> 00:16:30.990 align:start position:0%
+I need to take each topic slowly and
+sort<00:16:29.920><c> of</c><00:16:30.040><c> compress</c><00:16:30.400><c> them</c><00:16:30.520><c> into</c><00:16:30.720><c> their</c><00:16:30.839><c> own</c>
+
+00:16:30.990 --> 00:16:31.000 align:start position:0%
+sort of compress them into their own
+ 
+
+00:16:31.000 --> 00:16:33.270 align:start position:0%
+sort of compress them into their own
+videos<00:16:31.440><c> because</c><00:16:31.720><c> there's</c><00:16:31.960><c> so</c><00:16:32.400><c> many</c><00:16:32.760><c> terms</c>
+
+00:16:33.270 --> 00:16:33.280 align:start position:0%
+videos because there's so many terms
+ 
+
+00:16:33.280 --> 00:16:35.910 align:start position:0%
+videos because there's so many terms
+going<00:16:33.560><c> on</c><00:16:33.720><c> here</c><00:16:34.400><c> that</c><00:16:35.280><c> doing</c><00:16:35.440><c> them</c><00:16:35.600><c> all</c><00:16:35.680><c> in</c><00:16:35.760><c> one</c>
+
+00:16:35.910 --> 00:16:35.920 align:start position:0%
+going on here that doing them all in one
+ 
+
+00:16:35.920 --> 00:16:37.150 align:start position:0%
+going on here that doing them all in one
+video<00:16:36.240><c> and</c><00:16:36.360><c> not</c><00:16:36.560><c> giving</c><00:16:36.760><c> them</c><00:16:36.880><c> much</c>
+
+00:16:37.150 --> 00:16:37.160 align:start position:0%
+video and not giving them much
+ 
+
+00:16:37.160 --> 00:16:40.150 align:start position:0%
+video and not giving them much
+explanation<00:16:37.839><c> would</c><00:16:38.000><c> be</c><00:16:38.800><c> crazy.</c><00:16:39.520><c> So,</c><00:16:39.880><c> if</c><00:16:40.000><c> this</c>
+
+00:16:40.150 --> 00:16:40.160 align:start position:0%
+explanation would be crazy. So, if this
+ 
+
+00:16:40.160 --> 00:16:42.190 align:start position:0%
+explanation would be crazy. So, if this
+helped,<00:16:41.080><c> there's</c><00:16:41.280><c> more</c><00:16:41.480><c> content</c><00:16:41.920><c> over</c><00:16:42.120><c> at</c>
+
+00:16:42.190 --> 00:16:42.200 align:start position:0%
+helped, there's more content over at
+ 
+
+00:16:42.200 --> 00:16:44.030 align:start position:0%
+helped, there's more content over at
+trevtutor.com.<00:16:43.320><c> You</c><00:16:43.400><c> can</c><00:16:43.520><c> leave</c><00:16:43.680><c> comments</c>
+
+00:16:44.030 --> 00:16:44.040 align:start position:0%
+trevtutor.com. You can leave comments
+ 
+
+00:16:44.040 --> 00:16:45.990 align:start position:0%
+trevtutor.com. You can leave comments
+below<00:16:44.240><c> it</c><00:16:44.320><c> if</c><00:16:44.400><c> you</c><00:16:44.480><c> need</c><00:16:44.640><c> to</c><00:16:44.720><c> ask</c><00:16:44.960><c> questions.</c>
+
+00:16:45.990 --> 00:16:46.000 align:start position:0%
+below it if you need to ask questions.
+ 
+
+00:16:46.000 --> 00:16:47.350 align:start position:0%
+below it if you need to ask questions.
+And
+
+00:16:47.350 --> 00:16:47.360 align:start position:0%
+And
+ 
+
+00:16:47.360 --> 00:16:48.670 align:start position:0%
+And
+if<00:16:47.480><c> this</c><00:16:47.600><c> helps</c><00:16:47.839><c> you,</c><00:16:48.160><c> share</c><00:16:48.320><c> this</c><00:16:48.440><c> with</c><00:16:48.560><c> your</c>
+
+00:16:48.670 --> 00:16:48.680 align:start position:0%
+if this helps you, share this with your
+ 
+
+00:16:48.680 --> 00:16:50.590 align:start position:0%
+if this helps you, share this with your
+friends<00:16:49.040><c> cuz</c><00:16:49.200><c> that'd</c><00:16:49.360><c> be</c><00:16:49.560><c> awesome</c><00:16:49.960><c> for</c><00:16:50.080><c> me</c><00:16:50.360><c> and</c>
+
+00:16:50.590 --> 00:16:50.600 align:start position:0%
+friends cuz that'd be awesome for me and
+ 
+
+00:16:50.600 --> 00:16:52.510 align:start position:0%
+friends cuz that'd be awesome for me and
+awesome<00:16:50.920><c> for</c><00:16:51.040><c> them.</c><00:16:51.400><c> So,</c>
+
+00:16:52.510 --> 00:16:52.520 align:start position:0%
+awesome for them. So,
+ 
+
+00:16:52.520 --> 00:16:53.950 align:start position:0%
+awesome for them. So,
+I<00:16:52.600><c> will</c><00:16:52.760><c> see</c><00:16:52.880><c> you</c><00:16:52.960><c> guys</c><00:16:53.120><c> next</c><00:16:53.360><c> time</c><00:16:53.680><c> and</c>
+
+00:16:53.950 --> 00:16:53.960 align:start position:0%
+I will see you guys next time and
+ 
+
+00:16:53.960 --> 00:16:55.630 align:start position:0%
+I will see you guys next time and
+hopefully<00:16:54.560><c> you</c><00:16:54.720><c> understand</c><00:16:55.080><c> this</c><00:16:55.200><c> material</c>
+
+00:16:55.630 --> 00:16:55.640 align:start position:0%
+hopefully you understand this material
+ 
+
+00:16:55.640 --> 00:16:58.800 align:start position:0%
+hopefully you understand this material
+just<00:16:55.960><c> a</c><00:16:56.040><c> little</c><00:16:56.360><c> bit</c><00:16:56.520><c> better.</c>
+

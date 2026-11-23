@@ -1,0 +1,22 @@
+# Cấu hình đường dẫn
+paths:
+  # video_source: "https://www.youtube.com/watch?v=dMWd-jX1Gag"
+  # video_source: "https://youtu.be/032Znvh_LlE?si=r-v6h-nYr7A7FAeu"
+  # video_source: "https://youtu.be/o0OBNdFU56A?si=z1twTSGSvPzxhFHs"
+  video_source: "https://youtu.be/lbGugemmozk?si=kvW5P3ZnyA1n4B22"
+  folder_name: "Vision Language Models" # Tên folder/file chuẩn hóa làm ID dùng chung
+  temp_frames: "data/temp_frames"
+  output_dir: "data/output_results"
+  output_filtered_dir: "data/output_filtered"
+
+# Cấu hình trích xuất Frame
+extractor:
+  frame_interval_seconds: 5
+  mse_threshold:  500
+
+vlm:
+  model_path: "../video2text_project/models/PaddleOCR-VL-1.6-Q4_K_M.gguf"
+  mmproj_path: "../video2text_project/models/PaddleOCR-VL-1.6-mmproj.gguf"
+  n_gpu_layers: -1
+  n_ctx: 2048
+  prompt: "OCR:."
