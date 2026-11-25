@@ -44,4 +44,4 @@ Trước khi đẩy lên Git, kiểm tra danh sách bằng `git status --short` 
 
 ## Kết quả benchmark
 
-Xem [chuẩn benchmark hiện tại và lịch sử thử nghiệm](benchmark.md): **Kev chọn từ được nói, Qwen chọn hình trên màn hình**. Đây là chuẩn so sánh benchmark, không thay đổi backend mặc định của ứng dụng Streamlit. Dữ liệu kết quả nằm trong [`benchmark_results/`](benchmark_results/).
+Xem [chuẩn benchmark hiện tại và lịch sử thử nghiệm](benchmark.md): **EmbeddingGemma-2 (`15×3` windows) + Qwen3-VL-Reranker-2B** (kết hợp Kev-4B định tuyến lời nói/hình ảnh và cắt đoạn `[start, end]` bằng Qwen3-VL-Reranker-2B). Đây là chuẩn so sánh benchmark, không thay đổi backend mặc định của ứng dụng Streamlit. Dữ liệu kết quả nằm trong [`benchmark_results/`](benchmark_results/).

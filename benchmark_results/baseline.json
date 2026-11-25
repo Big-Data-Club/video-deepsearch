@@ -1,8 +1,8 @@
 {
-  "schema_version": 1,
-  "id": "kev-speech-qwen-screenshots",
+  "schema_version": 2,
+  "id": "gemma-all-15x3-qwen-vl-reranker",
   "purpose": "recorded benchmark baseline; not the production app default",
-  "source_git_commit": "a85e610",
+  "previous_baseline_commit": "ea5a19b",
   "predictions": "baseline-predictions.jsonl",
   "labels_sha256": {
     "vi/videos_vi.json": "df2a76902e939e14420c429a482aac97c088048b20a5a87778d36c6b7bc80b96",
@@ -14,41 +14,60 @@
     "en_02",
     "vi_02"
   ],
-  "metrics": "One first-seek timestamp per query; inclusive exact and allowed label intervals.",
+  "metrics": "First-seek timestamp (jump_seconds) plus ranked [start, end] clip intervals evaluated at tIoU>=0.3/0.5/0.7 and SeekHit@1/@8.",
   "results": {
     "holdout": {
       "n": 252,
-      "inside": 209,
+      "inside": 213,
       "accepted": 224,
       "midpoint_control": {
-        "inside": 206,
-        "accepted": 219
+        "inside": 207,
+        "accepted": 223
+      },
+      "clips": {
+        "r1_iou03": 167,
+        "r1_iou05": 108,
+        "r1_iou07": 55,
+        "r8_iou05": 160,
+        "seek_hit1": 220,
+        "seek_hit8": 238
       }
     },
     "all": {
       "n": 294,
-      "inside": 247,
-      "accepted": 265,
+      "inside": 251,
+      "accepted": 263,
       "midpoint_control": {
-        "inside": 243,
-        "accepted": 260
+        "inside": 244,
+        "accepted": 262
+      },
+      "clips": {
+        "r1_iou03": 199,
+        "r1_iou05": 133,
+        "r1_iou07": 70,
+        "r8_iou05": 195,
+        "seek_hit1": 258,
+        "seek_hit8": 279
       }
     }
   },
   "pipeline": {
     "asr": "Groq Whisper Large v3; keep original per-word timings",
     "ocr": false,
-    "coarse_subtitle_window_lines": 10,
-    "coarse_subtitle_stride_lines": 5,
-    "independent_speech_search": "Qwen/Qwen3-Embedding-0.6B; saved top 20 subtitle lines",
-    "independent_visual_search": "google/embeddinggemma-2; saved top 20 frame matches",
-    "visual_embedding_revision": "f9972ac22e696a105c482202646979e33e4b5a1e",
+    "unified_embedding_model": "google/embeddinggemma-2",
+    "unified_embedding_revision": "f9972ac22e696a105c482202646979e33e4b5a1e",
+    "coarse_subtitle_window_lines": 15,
+    "coarse_subtitle_overlap_lines": 5,
+    "coarse_subtitle_stride_lines": 10,
+    "independent_speech_search": "google/embeddinggemma-2 (Document prompt on subtitle lines; top 20)",
+    "independent_visual_search": "google/embeddinggemma-2 (raw screenshots; top 20)",
+    "query_encoding": "google/embeddinggemma-2 (single SearchQuery vector reused across speech, frames, big windows, and mini-clips)",
     "retrieval_fusion": {
       "kev": "jaredpalmer/kev-4b@v1.0",
       "weight_formula": "0.20 + 0.60 * probability per modality",
       "rank_reciprocal_k": 5,
       "uncovered_hit": "map to nearest subtitle window",
-      "joint_rank": "no-OCR joint embedding order as a tie-breaker"
+      "joint_rank": "15x3 no-OCR joint EmbeddingGemma-2 order as tie-breaker"
     },
     "passage_limit": 5,
     "overlapping_windows_per_merged_passage_max": 3,
@@ -61,10 +80,12 @@
     "seek_route": "Higher Kev weight wins; speech on ties. Keep the Qwen winning clip fixed.",
     "speech_seek": "Kev chooses a subtitle line, then the first word of the answer phrase from timestamped options.",
     "screen_seek": "Qwen scores saved frames inside the winning clip using the actual screenshots. Use the best frame when its yes-minus-no score is positive.",
-    "fallback_seek": "Midpoint timestamp of the middle subtitle in the winning short clip."
+    "fallback_seek": "Midpoint timestamp of the middle subtitle in the winning short clip.",
+    "stage2_clip_cutter": "Qwen/Qwen3-VL-Reranker-2B batch-scores ~6s (screenshot + subtitle) local steps across Top-4 distinct passages ([-42s, +46s] around Rank-1 jump_seconds; [-26s, +32s] around runner-up anchors) and cuts [start, end] where yes-minus-no logits drop."
   },
   "raw_results": [
-    "history/17-kev-soft-weights.json",
-    "history/18-evidence-jump.json"
+    "history/20-open-source-10-repos-comparison.json",
+    "history/21-clip-cutter-qwen-reranker-vs-singvl-int8.json",
+    "history/22-gemma-all-15x3-baseline.json"
   ]
 }

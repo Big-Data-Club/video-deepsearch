@@ -28,6 +28,6 @@ Mặc định `run` dùng `combined`. Có thể lặp `--mode` để chạy `com
 - Truy vấn rỗng kết quả vẫn có điểm 0. Lần chạy gặp lỗi hoặc chuyển sang khớp từ khóa giữ lại chẩn đoán trong JSONL và thoát mã khác 0. Sau khi sửa lỗi, chạy lại vào thư mục đầu ra mới.
 
 
-## Chuẩn so sánh các thử nghiệm seek
+## Chuẩn so sánh các thử nghiệm seek & clip-cutting
 
-Các lệnh trên chạy pipeline production. Chuẩn thử nghiệm hiện tại dùng **Kev chọn từ và Qwen chọn khung hình**; chấm lại mốc nhảy đầu tiên đã lưu bằng `python benchmark_results/verify_baseline.py` từ thư mục gốc. Xem [kết quả và cách chấm](../benchmark.md), tách biệt với tIoU của runner production.
+Các lệnh trên chạy pipeline production. Chuẩn thử nghiệm hiện tại dùng **EmbeddingGemma-2 (`15×3` windows) + Qwen3-VL-Reranker-2B** (với Kev-4B chọn từ nói và Qwen3-VL-Reranker-2B chọn khung hình kiêm cắt biên `[start, end]`); chấm lại cả mốc nhảy đầu tiên và độ khớp đoạn (`tIoU`) đã lưu bằng `python benchmark_results/verify_baseline.py` từ thư mục gốc. Xem [kết quả và cách chấm](../benchmark.md), tách biệt với runner production.

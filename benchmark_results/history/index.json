@@ -93,5 +93,20 @@
     "artifact": "19-no-ocr-miss-and-budget-audit.json",
     "method": "No-OCR failure breakdown and saved-rank passage-budget replay (coverage only)",
     "original_local_path": "data/benchmark/chunk-fusion-ablation/no-ocr/"
+  },
+  {
+    "artifact": "20-open-source-10-repos-comparison.json",
+    "method": "Ten open-source Video DeepSearch / VideoRAG GitHub repositories vs prior baseline (all 294 queries)",
+    "original_local_path": "data/benchmark/gemma-15x3-cutter/leaderboard.json"
+  },
+  {
+    "artifact": "21-clip-cutter-qwen-reranker-vs-singvl-int8.json",
+    "method": "Stage-2 clip cutting: Qwen3-VL-Reranker-2B step curve vs SingVL_S1_4B INT8 1-pass cutter",
+    "original_local_path": "data/benchmark/gemma-15x3-cutter/singvl_int8_summary.json"
+  },
+  {
+    "artifact": "22-gemma-all-15x3-baseline.json",
+    "method": "Unified EmbeddingGemma-2 (15x3 windows) + Qwen3-VL-Reranker-2B speed, VRAM and 294-query evaluation",
+    "original_local_path": "data/benchmark/gemma-15x3-cutter/summary_294.json"
   }
 ]
