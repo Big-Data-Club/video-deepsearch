@@ -11,7 +11,10 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from typing import Any, List, Optional
 
-from dotenv import load_dotenv
+try:
+    from dotenv import load_dotenv
+except ImportError:  # optional when python-dotenv is not installed
+    load_dotenv = lambda *a, **kw: False
 from openai import OpenAI
 
 from ..schemas import FrameCapture, SceneCapture, format_timestamp

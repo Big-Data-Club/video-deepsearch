@@ -5,8 +5,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
 from video_search.pipeline import *
 
 def main():
-    st.set_page_config(page_title="Video deep search - 20 / 10", layout="wide")
-    st.title("Video deep search")
+    st.set_page_config(page_title="Video Deepsearch v1.0", layout="wide")
+    st.title("Video Deepsearch v1.0")
     st.caption("Search speech, on-screen text and visual scenes together, or find an exact word.")
     with st.sidebar:
         st.header("Groq")

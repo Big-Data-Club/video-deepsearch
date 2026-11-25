@@ -143,3 +143,35 @@ class CliTests(unittest.TestCase):
         self.assertFalse((self.output / "summary.json").exists())
         self.assertEqual(self.invoke("score", "--predictions", self.output / "predictions.jsonl",
                                      "--output", self.replay)[0], 1)
+
+
+class V1ReleaseTests(unittest.TestCase):
+    def test_version_and_v1_cutter_fixes(self):
+        import video_search
+        from video_search.v1 import cut_span_v1, cut_visual_span_v1
+
+        self.assertEqual(video_search.__version__, "1.0.0")
+        steps = [
+            {"start": 10.0, "end": 18.0, "score": 0.55, "is_core": False},
+            {"start": 18.0, "end": 26.0, "score": 3.60, "is_core": True},
+            {"start": 26.0, "end": 34.0, "score": -0.60, "is_core": False},
+        ]
+        self.assertEqual(cut_span_v1(steps, 22.0, "explain gradient descent step by step"), (10.0, 26.0))
+        vsteps = [
+            {"start": 40.0, "end": 44.0, "score": 0.65, "is_core": False},
+            {"start": 44.0, "end": 48.0, "score": 3.20, "is_core": True},
+        ]
+        self.assertEqual(cut_visual_span_v1(vsteps, 44.0, 48.0, 46.0), (40.0, 48.0))
+
+    def test_recorded_v1_baseline_verifies_offline(self):
+        bench_dir = str(Path(__file__).resolve().parents[1] / "benchmark_results")
+        sys.path.insert(0, bench_dir)
+        try:
+            import verify_baseline
+
+            scores = verify_baseline.verify()
+            self.assertEqual(scores["all"]["n"], 294)
+            self.assertEqual(scores["all"]["clips"]["r1_iou05"], 165)
+            self.assertEqual(scores["holdout"]["clips"]["r1_iou05"], 134)
+        finally:
+            sys.path.remove(bench_dir)

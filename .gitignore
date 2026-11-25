@@ -17,3 +17,5 @@ Chat/report.md
 
 !.env.production.example
 .venv-*/
+.vscode/
+pyrightconfig.json

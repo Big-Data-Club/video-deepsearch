@@ -1,20 +1,25 @@
+PyYAML>=6.0.1
 streamlit
 python-dotenv
 groq
 openai
 yt-dlp
-moviepy
+moviepy>=2
 pydub
 faiss-cpu
 numpy
 torch
+safetensors
 sentence-transformers
+transformers>=5,<6
 imageio-ffmpeg
 Pillow
 opencv-python
-rapidocr-onnxruntime==1.4.4
-transformers>=5,<6
-
-PyYAML>=6.0.1
 chromadb
 python-Levenshtein>=0.23.0
+# Optional v1.0 INT8 Tensor Core + FLA acceleration (see pyproject.toml [project.optional-dependencies].int8):
+# einops>=0.8.0
+# flash-linear-attention>=0.6.0
+# fla-core>=0.6.0
+# triton-windows>=3.9.0 ; platform_system == "Windows"
+# triton>=3.2.0 ; platform_system != "Windows"

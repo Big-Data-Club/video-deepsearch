@@ -1,8 +1,9 @@
 {
   "schema_version": 2,
-  "id": "gemma-all-15x3-qwen-vl-reranker",
-  "purpose": "recorded benchmark baseline; not the production app default",
-  "previous_baseline_commit": "ea5a19b",
+  "version": "1.0.0",
+  "id": "v1.0.0-gemma-kev-qwen-int8",
+  "purpose": "Video Deepsearch v1.0.0 official benchmark baseline (Always-INT8 3-model resident engine + paragraph/visual cutter)",
+  "previous_baseline_commit": "b8c5443",
   "predictions": "baseline-predictions.jsonl",
   "labels_sha256": {
     "vi/videos_vi.json": "df2a76902e939e14420c429a482aac97c088048b20a5a87778d36c6b7bc80b96",
@@ -18,43 +19,44 @@
   "results": {
     "holdout": {
       "n": 252,
-      "inside": 213,
+      "inside": 216,
       "accepted": 224,
       "midpoint_control": {
-        "inside": 207,
+        "inside": 210,
         "accepted": 223
       },
       "clips": {
-        "r1_iou03": 167,
-        "r1_iou05": 108,
-        "r1_iou07": 55,
-        "r8_iou05": 160,
-        "seek_hit1": 220,
-        "seek_hit8": 238
+        "r1_iou03": 183,
+        "r1_iou05": 134,
+        "r1_iou07": 71,
+        "r8_iou05": 168,
+        "seek_hit1": 201,
+        "seek_hit8": 236
       }
     },
     "all": {
       "n": 294,
-      "inside": 251,
-      "accepted": 263,
+      "inside": 255,
+      "accepted": 264,
       "midpoint_control": {
-        "inside": 244,
-        "accepted": 262
+        "inside": 247,
+        "accepted": 263
       },
       "clips": {
-        "r1_iou03": 199,
-        "r1_iou05": 133,
-        "r1_iou07": 70,
-        "r8_iou05": 195,
-        "seek_hit1": 258,
-        "seek_hit8": 279
+        "r1_iou03": 221,
+        "r1_iou05": 165,
+        "r1_iou07": 87,
+        "r8_iou05": 206,
+        "seek_hit1": 238,
+        "seek_hit8": 276
       }
     }
   },
   "pipeline": {
+    "runtime_precision": "Always-INT8 (`models/int8/*`, 7.90 GB total resident VRAM for all 3 models simultaneously; fused Triton W8A8 + Triton FLA Gated-DeltaNet kernels with portable fallback)",
     "asr": "Groq Whisper Large v3; keep original per-word timings",
     "ocr": false,
-    "unified_embedding_model": "google/embeddinggemma-2",
+    "unified_embedding_model": "google/embeddinggemma-2 (INT8: models/int8/embeddinggemma-2-int8, 725.6 MB)",
     "unified_embedding_revision": "f9972ac22e696a105c482202646979e33e4b5a1e",
     "coarse_subtitle_window_lines": 15,
     "coarse_subtitle_overlap_lines": 5,
@@ -63,7 +65,9 @@
     "independent_visual_search": "google/embeddinggemma-2 (raw screenshots; top 20)",
     "query_encoding": "google/embeddinggemma-2 (single SearchQuery vector reused across speech, frames, big windows, and mini-clips)",
     "retrieval_fusion": {
-      "kev": "jaredpalmer/kev-4b@v1.0",
+      "kev": "jaredpalmer/kev-4b@v1.0 (LoRA-folded INT8: models/int8/kev-4b-int8, 4,626.2 MB)",
+      "kev_revision": "6cfce5c2fa4b4bd64026336ab649c5ca78857d52",
+      "base_model_revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
       "weight_formula": "0.20 + 0.60 * probability per modality",
       "rank_reciprocal_k": 5,
       "uncovered_hit": "map to nearest subtitle window",
@@ -75,17 +79,20 @@
     "fine_subtitle_stride_lines": 2,
     "shortlist_limit": 15,
     "minimum_per_passage": 1,
-    "clip_reranker": "Qwen/Qwen3-VL-Reranker-2B",
+    "clip_reranker": "Qwen/Qwen3-VL-Reranker-2B (INT8: models/int8/qwen3-vl-reranker-2b-int8, 2,716.2 MB)",
     "clip_reranker_revision": "4bd860ac4f15ad1897a214615cccc700f8f71818",
-    "seek_route": "Higher Kev weight wins; speech on ties. Keep the Qwen winning clip fixed.",
+    "stage1_motion_strip_blend": "50/50 blend between crisp 1-frame score and chronological 2x2/1x2 motion strip (896x504) on multi-frame clips with visual change >= 0.10.",
+    "seek_route": "Higher Kev weight wins; speech on ties. Keep the Stage-1 winning clip fixed.",
     "speech_seek": "Kev chooses a subtitle line, then the first word of the answer phrase from timestamped options.",
-    "screen_seek": "Qwen scores saved frames inside the winning clip using the actual screenshots. Use the best frame when its yes-minus-no score is positive.",
+    "screen_seek": "Qwen scores saved frames inside the winning clip at 960x540; use best frame when yes-minus-no score > 0.",
     "fallback_seek": "Midpoint timestamp of the middle subtitle in the winning short clip.",
-    "stage2_clip_cutter": "Qwen/Qwen3-VL-Reranker-2B batch-scores ~6s (screenshot + subtitle) local steps across Top-4 distinct passages ([-42s, +46s] around Rank-1 jump_seconds; [-26s, +32s] around runner-up anchors) and cuts [start, end] where yes-minus-no logits drop."
+    "stage2_clip_cutter": "Route-aware v1.0 cutter (`video_search.v1.cutter`): Fix #1 capped peak threshold (`min(0.45, peak-1.25)` speech/slides; `min(0.55, peak-1.40)` visual keyframes), Fix #2 topic-aware left rewind (`36s` standard, `85s` / +-90s on <=3-word broad topics respecting speaker pauses), Fix #3 tighter right stop (`min(0.25, peak-1.55)`) and keyframe cutting on visual animations (`p_screen >= 0.85` with >=3 frames)."
   },
   "raw_results": [
     "history/20-open-source-10-repos-comparison.json",
     "history/21-clip-cutter-qwen-reranker-vs-singvl-int8.json",
-    "history/22-gemma-all-15x3-baseline.json"
+    "history/22-gemma-all-15x3-baseline.json",
+    "history/23-external-benchmarks-qvhighlights-momentseeker.json",
+    "history/24-v1-paragraph-visual-cutter-and-int8.json"
   ]
 }

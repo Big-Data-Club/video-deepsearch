@@ -1,0 +1,1048 @@
+{
+  "version": "v0.5.0-beta -> v1.0.0",
+  "description": "Zero-shot external evaluations on QVHighlights val (50), QVHighlights-TimeLens (50), and MomentSeeker t2v (73) with Groq Whisper Large v3 ASR.",
+  "initial_baselines": {
+    "QVHighlights_val": {
+      "EmbeddingGemma-2 Dense Retriever (1-stage)": {
+        "n": 50,
+        "R1@0.3": 38.0,
+        "R1@0.5": 18.0,
+        "R1@0.7": 6.0,
+        "mIoU": 23.58,
+        "counts": {
+          "r03": 19,
+          "r05": 9,
+          "r07": 3
+        }
+      },
+      "Zero-Shot Qwen3-VL-2B-Instruct Grid Grounder": {
+        "n": 50,
+        "R1@0.3": 24.0,
+        "R1@0.5": 8.0,
+        "R1@0.7": 4.0,
+        "mIoU": 15.03,
+        "counts": {
+          "r03": 12,
+          "r05": 4,
+          "r07": 2
+        }
+      },
+      "Our Baseline Uncut (Gemma-All 15x3 + Kev + Qwen Stage-1)": {
+        "n": 50,
+        "R1@0.3": 46.0,
+        "R1@0.5": 28.0,
+        "R1@0.7": 12.0,
+        "mIoU": 30.19,
+        "counts": {
+          "r03": 23,
+          "r05": 14,
+          "r07": 6
+        }
+      },
+      "Our Current Baseline (Gemma-All 15x3 + Qwen-VL-Reranker Cutter)": {
+        "n": 50,
+        "R1@0.3": 52.0,
+        "R1@0.5": 32.0,
+        "R1@0.7": 12.0,
+        "mIoU": 32.91,
+        "counts": {
+          "r03": 26,
+          "r05": 16,
+          "r07": 6
+        }
+      },
+      "Our Baseline + Unclamped Left Cutter (for long visual spans)": {
+        "n": 50,
+        "R1@0.3": 52.0,
+        "R1@0.5": 28.0,
+        "R1@0.7": 14.0,
+        "mIoU": 32.63,
+        "counts": {
+          "r03": 26,
+          "r05": 14,
+          "r07": 7
+        }
+      }
+    },
+    "QVHighlights_TimeLens": {
+      "EmbeddingGemma-2 Dense Retriever (1-stage)": {
+        "n": 50,
+        "R1@0.3": 32.0,
+        "R1@0.5": 20.0,
+        "R1@0.7": 4.0,
+        "mIoU": 20.26,
+        "counts": {
+          "r03": 16,
+          "r05": 10,
+          "r07": 2
+        }
+      },
+      "Zero-Shot Qwen3-VL-2B-Instruct Grid Grounder": {
+        "n": 50,
+        "R1@0.3": 20.0,
+        "R1@0.5": 8.0,
+        "R1@0.7": 6.0,
+        "mIoU": 14.67,
+        "counts": {
+          "r03": 10,
+          "r05": 4,
+          "r07": 3
+        }
+      },
+      "Our Baseline Uncut (Gemma-All 15x3 + Kev + Qwen Stage-1)": {
+        "n": 50,
+        "R1@0.3": 38.0,
+        "R1@0.5": 14.0,
+        "R1@0.7": 2.0,
+        "mIoU": 22.54,
+        "counts": {
+          "r03": 19,
+          "r05": 7,
+          "r07": 1
+        }
+      },
+      "Our Current Baseline (Gemma-All 15x3 + Qwen-VL-Reranker Cutter)": {
+        "n": 50,
+        "R1@0.3": 44.0,
+        "R1@0.5": 20.0,
+        "R1@0.7": 10.0,
+        "mIoU": 26.77,
+        "counts": {
+          "r03": 22,
+          "r05": 10,
+          "r07": 5
+        }
+      },
+      "Our Baseline + Unclamped Left Cutter (for long visual spans)": {
+        "n": 50,
+        "R1@0.3": 42.0,
+        "R1@0.5": 16.0,
+        "R1@0.7": 8.0,
+        "mIoU": 25.93,
+        "counts": {
+          "r03": 21,
+          "r05": 8,
+          "r07": 4
+        }
+      }
+    },
+    "MomentSeeker_t2v": {
+      "EmbeddingGemma-2 Dense Retriever (1-stage)": {
+        "n": 73,
+        "R1@0.3": 23.29,
+        "R1@0.5": 15.07,
+        "R1@0.7": 5.48,
+        "mIoU": 18.75,
+        "counts": {
+          "r03": 17,
+          "r05": 11,
+          "r07": 4
+        }
+      },
+      "Zero-Shot Qwen3-VL-2B-Instruct Grid Grounder": {
+        "n": 73,
+        "R1@0.3": 16.44,
+        "R1@0.5": 8.22,
+        "R1@0.7": 2.74,
+        "mIoU": 10.92,
+        "counts": {
+          "r03": 12,
+          "r05": 6,
+          "r07": 2
+        }
+      },
+      "Our Baseline Uncut (Gemma-All 15x3 + Kev + Qwen Stage-1)": {
+        "n": 73,
+        "R1@0.3": 23.29,
+        "R1@0.5": 10.96,
+        "R1@0.7": 5.48,
+        "mIoU": 18.45,
+        "counts": {
+          "r03": 17,
+          "r05": 8,
+          "r07": 4
+        }
+      },
+      "Our Current Baseline (Gemma-All 15x3 + Qwen-VL-Reranker Cutter)": {
+        "n": 73,
+        "R1@0.3": 20.55,
+        "R1@0.5": 10.96,
+        "R1@0.7": 4.11,
+        "mIoU": 15.07,
+        "counts": {
+          "r03": 15,
+          "r05": 8,
+          "r07": 3
+        }
+      },
+      "Our Baseline + Unclamped Left Cutter (for long visual spans)": {
+        "n": 73,
+        "R1@0.3": 20.55,
+        "R1@0.5": 10.96,
+        "R1@0.7": 4.11,
+        "mIoU": 15.82,
+        "counts": {
+          "r03": 15,
+          "r05": 8,
+          "r07": 3
+        }
+      }
+    },
+    "MomentSeeker_by_task": {
+      "Action Recognition": {
+        "EmbeddingGemma-2 Dense Retriever (1-stage)": {
+          "n": 6,
+          "R1@0.3": 33.33,
+          "R1@0.5": 33.33,
+          "R1@0.7": 16.67,
+          "mIoU": 20.93,
+          "counts": {
+            "r03": 2,
+            "r05": 2,
+            "r07": 1
+          }
+        },
+        "Zero-Shot Qwen3-VL-2B-Instruct Grid Grounder": {
+          "n": 6,
+          "R1@0.3": 0.0,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 3.89,
+          "counts": {
+            "r03": 0,
+            "r05": 0,
+            "r07": 0
+          }
+        },
+        "Our Baseline Uncut (Gemma-All 15x3 + Kev + Qwen Stage-1)": {
+          "n": 6,
+          "R1@0.3": 33.33,
+          "R1@0.5": 33.33,
+          "R1@0.7": 16.67,
+          "mIoU": 22.51,
+          "counts": {
+            "r03": 2,
+            "r05": 2,
+            "r07": 1
+          }
+        },
+        "Our Current Baseline (Gemma-All 15x3 + Qwen-VL-Reranker Cutter)": {
+          "n": 6,
+          "R1@0.3": 33.33,
+          "R1@0.5": 33.33,
+          "R1@0.7": 16.67,
+          "mIoU": 24.14,
+          "counts": {
+            "r03": 2,
+            "r05": 2,
+            "r07": 1
+          }
+        },
+        "Our Baseline + Unclamped Left Cutter (for long visual spans)": {
+          "n": 6,
+          "R1@0.3": 33.33,
+          "R1@0.5": 33.33,
+          "R1@0.7": 16.67,
+          "mIoU": 24.14,
+          "counts": {
+            "r03": 2,
+            "r05": 2,
+            "r07": 1
+          }
+        }
+      },
+      "Anomaly Detection": {
+        "EmbeddingGemma-2 Dense Retriever (1-stage)": {
+          "n": 10,
+          "R1@0.3": 10.0,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 12.45,
+          "counts": {
+            "r03": 1,
+            "r05": 0,
+            "r07": 0
+          }
+        },
+        "Zero-Shot Qwen3-VL-2B-Instruct Grid Grounder": {
+          "n": 10,
+          "R1@0.3": 30.0,
+          "R1@0.5": 10.0,
+          "R1@0.7": 0.0,
+          "mIoU": 14.11,
+          "counts": {
+            "r03": 3,
+            "r05": 1,
+            "r07": 0
+          }
+        },
+        "Our Baseline Uncut (Gemma-All 15x3 + Kev + Qwen Stage-1)": {
+          "n": 10,
+          "R1@0.3": 20.0,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 13.13,
+          "counts": {
+            "r03": 2,
+            "r05": 0,
+            "r07": 0
+          }
+        },
+        "Our Current Baseline (Gemma-All 15x3 + Qwen-VL-Reranker Cutter)": {
+          "n": 10,
+          "R1@0.3": 10.0,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 8.69,
+          "counts": {
+            "r03": 1,
+            "r05": 0,
+            "r07": 0
+          }
+        },
+        "Our Baseline + Unclamped Left Cutter (for long visual spans)": {
+          "n": 10,
+          "R1@0.3": 10.0,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 8.69,
+          "counts": {
+            "r03": 1,
+            "r05": 0,
+            "r07": 0
+          }
+        }
+      },
+      "Attribute Recognition": {
+        "EmbeddingGemma-2 Dense Retriever (1-stage)": {
+          "n": 7,
+          "R1@0.3": 0.0,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 6.29,
+          "counts": {
+            "r03": 0,
+            "r05": 0,
+            "r07": 0
+          }
+        },
+        "Zero-Shot Qwen3-VL-2B-Instruct Grid Grounder": {
+          "n": 7,
+          "R1@0.3": 14.29,
+          "R1@0.5": 14.29,
+          "R1@0.7": 0.0,
+          "mIoU": 7.14,
+          "counts": {
+            "r03": 1,
+            "r05": 1,
+            "r07": 0
+          }
+        },
+        "Our Baseline Uncut (Gemma-All 15x3 + Kev + Qwen Stage-1)": {
+          "n": 7,
+          "R1@0.3": 0.0,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 11.39,
+          "counts": {
+            "r03": 0,
+            "r05": 0,
+            "r07": 0
+          }
+        },
+        "Our Current Baseline (Gemma-All 15x3 + Qwen-VL-Reranker Cutter)": {
+          "n": 7,
+          "R1@0.3": 14.29,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 6.97,
+          "counts": {
+            "r03": 1,
+            "r05": 0,
+            "r07": 0
+          }
+        },
+        "Our Baseline + Unclamped Left Cutter (for long visual spans)": {
+          "n": 7,
+          "R1@0.3": 14.29,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 6.97,
+          "counts": {
+            "r03": 1,
+            "r05": 0,
+            "r07": 0
+          }
+        }
+      },
+      "Causal Reasoning": {
+        "EmbeddingGemma-2 Dense Retriever (1-stage)": {
+          "n": 3,
+          "R1@0.3": 33.33,
+          "R1@0.5": 33.33,
+          "R1@0.7": 0.0,
+          "mIoU": 18.02,
+          "counts": {
+            "r03": 1,
+            "r05": 1,
+            "r07": 0
+          }
+        },
+        "Zero-Shot Qwen3-VL-2B-Instruct Grid Grounder": {
+          "n": 3,
+          "R1@0.3": 33.33,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 26.9,
+          "counts": {
+            "r03": 1,
+            "r05": 0,
+            "r07": 0
+          }
+        },
+        "Our Baseline Uncut (Gemma-All 15x3 + Kev + Qwen Stage-1)": {
+          "n": 3,
+          "R1@0.3": 33.33,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 16.17,
+          "counts": {
+            "r03": 1,
+            "r05": 0,
+            "r07": 0
+          }
+        },
+        "Our Current Baseline (Gemma-All 15x3 + Qwen-VL-Reranker Cutter)": {
+          "n": 3,
+          "R1@0.3": 33.33,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 10.67,
+          "counts": {
+            "r03": 1,
+            "r05": 0,
+            "r07": 0
+          }
+        },
+        "Our Baseline + Unclamped Left Cutter (for long visual spans)": {
+          "n": 3,
+          "R1@0.3": 33.33,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 10.67,
+          "counts": {
+            "r03": 1,
+            "r05": 0,
+            "r07": 0
+          }
+        }
+      },
+      "Description Location": {
+        "EmbeddingGemma-2 Dense Retriever (1-stage)": {
+          "n": 36,
+          "R1@0.3": 27.78,
+          "R1@0.5": 19.44,
+          "R1@0.7": 8.33,
+          "mIoU": 23.31,
+          "counts": {
+            "r03": 10,
+            "r05": 7,
+            "r07": 3
+          }
+        },
+        "Zero-Shot Qwen3-VL-2B-Instruct Grid Grounder": {
+          "n": 36,
+          "R1@0.3": 11.11,
+          "R1@0.5": 5.56,
+          "R1@0.7": 2.78,
+          "mIoU": 9.55,
+          "counts": {
+            "r03": 4,
+            "r05": 2,
+            "r07": 1
+          }
+        },
+        "Our Baseline Uncut (Gemma-All 15x3 + Kev + Qwen Stage-1)": {
+          "n": 36,
+          "R1@0.3": 30.56,
+          "R1@0.5": 16.67,
+          "R1@0.7": 8.33,
+          "mIoU": 23.81,
+          "counts": {
+            "r03": 11,
+            "r05": 6,
+            "r07": 3
+          }
+        },
+        "Our Current Baseline (Gemma-All 15x3 + Qwen-VL-Reranker Cutter)": {
+          "n": 36,
+          "R1@0.3": 27.78,
+          "R1@0.5": 16.67,
+          "R1@0.7": 5.56,
+          "mIoU": 19.84,
+          "counts": {
+            "r03": 10,
+            "r05": 6,
+            "r07": 2
+          }
+        },
+        "Our Baseline + Unclamped Left Cutter (for long visual spans)": {
+          "n": 36,
+          "R1@0.3": 27.78,
+          "R1@0.5": 16.67,
+          "R1@0.7": 5.56,
+          "mIoU": 21.32,
+          "counts": {
+            "r03": 10,
+            "r05": 6,
+            "r07": 2
+          }
+        }
+      },
+      "Object Location": {
+        "EmbeddingGemma-2 Dense Retriever (1-stage)": {
+          "n": 2,
+          "R1@0.3": 0.0,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 0.0,
+          "counts": {
+            "r03": 0,
+            "r05": 0,
+            "r07": 0
+          }
+        },
+        "Zero-Shot Qwen3-VL-2B-Instruct Grid Grounder": {
+          "n": 2,
+          "R1@0.3": 50.0,
+          "R1@0.5": 50.0,
+          "R1@0.7": 0.0,
+          "mIoU": 26.67,
+          "counts": {
+            "r03": 1,
+            "r05": 1,
+            "r07": 0
+          }
+        },
+        "Our Baseline Uncut (Gemma-All 15x3 + Kev + Qwen Stage-1)": {
+          "n": 2,
+          "R1@0.3": 0.0,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 0.0,
+          "counts": {
+            "r03": 0,
+            "r05": 0,
+            "r07": 0
+          }
+        },
+        "Our Current Baseline (Gemma-All 15x3 + Qwen-VL-Reranker Cutter)": {
+          "n": 2,
+          "R1@0.3": 0.0,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 10.98,
+          "counts": {
+            "r03": 0,
+            "r05": 0,
+            "r07": 0
+          }
+        },
+        "Our Baseline + Unclamped Left Cutter (for long visual spans)": {
+          "n": 2,
+          "R1@0.3": 0.0,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 10.98,
+          "counts": {
+            "r03": 0,
+            "r05": 0,
+            "r07": 0
+          }
+        }
+      },
+      "Object Recognition": {
+        "EmbeddingGemma-2 Dense Retriever (1-stage)": {
+          "n": 7,
+          "R1@0.3": 28.57,
+          "R1@0.5": 14.29,
+          "R1@0.7": 0.0,
+          "mIoU": 19.1,
+          "counts": {
+            "r03": 2,
+            "r05": 1,
+            "r07": 0
+          }
+        },
+        "Zero-Shot Qwen3-VL-2B-Instruct Grid Grounder": {
+          "n": 7,
+          "R1@0.3": 28.57,
+          "R1@0.5": 14.29,
+          "R1@0.7": 14.29,
+          "mIoU": 15.0,
+          "counts": {
+            "r03": 2,
+            "r05": 1,
+            "r07": 1
+          }
+        },
+        "Our Baseline Uncut (Gemma-All 15x3 + Kev + Qwen Stage-1)": {
+          "n": 7,
+          "R1@0.3": 14.29,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 12.7,
+          "counts": {
+            "r03": 1,
+            "r05": 0,
+            "r07": 0
+          }
+        },
+        "Our Current Baseline (Gemma-All 15x3 + Qwen-VL-Reranker Cutter)": {
+          "n": 7,
+          "R1@0.3": 0.0,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 4.64,
+          "counts": {
+            "r03": 0,
+            "r05": 0,
+            "r07": 0
+          }
+        },
+        "Our Baseline + Unclamped Left Cutter (for long visual spans)": {
+          "n": 7,
+          "R1@0.3": 0.0,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 4.86,
+          "counts": {
+            "r03": 0,
+            "r05": 0,
+            "r07": 0
+          }
+        }
+      },
+      "Spatial Relation": {
+        "EmbeddingGemma-2 Dense Retriever (1-stage)": {
+          "n": 2,
+          "R1@0.3": 50.0,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 23.67,
+          "counts": {
+            "r03": 1,
+            "r05": 0,
+            "r07": 0
+          }
+        },
+        "Zero-Shot Qwen3-VL-2B-Instruct Grid Grounder": {
+          "n": 2,
+          "R1@0.3": 0.0,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 0.0,
+          "counts": {
+            "r03": 0,
+            "r05": 0,
+            "r07": 0
+          }
+        },
+        "Our Baseline Uncut (Gemma-All 15x3 + Kev + Qwen Stage-1)": {
+          "n": 2,
+          "R1@0.3": 0.0,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 2.99,
+          "counts": {
+            "r03": 0,
+            "r05": 0,
+            "r07": 0
+          }
+        },
+        "Our Current Baseline (Gemma-All 15x3 + Qwen-VL-Reranker Cutter)": {
+          "n": 2,
+          "R1@0.3": 0.0,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 9.36,
+          "counts": {
+            "r03": 0,
+            "r05": 0,
+            "r07": 0
+          }
+        },
+        "Our Baseline + Unclamped Left Cutter (for long visual spans)": {
+          "n": 2,
+          "R1@0.3": 0.0,
+          "R1@0.5": 0.0,
+          "R1@0.7": 0.0,
+          "mIoU": 9.36,
+          "counts": {
+            "r03": 0,
+            "r05": 0,
+            "r07": 0
+          }
+        }
+      }
+    },
+    "wall_seconds": 665.5
+  },
+  "upgrade_1_2_ablation": {
+    "QVHighlights_val": {
+      "Previous Baseline Uncut (1-Frame Stage-1)": {
+        "n": 50,
+        "R1@0.3": 46.0,
+        "R1@0.5": 28.0,
+        "R1@0.7": 12.0,
+        "mIoU": 30.19,
+        "counts": {
+          "r03": 23,
+          "r05": 14,
+          "r07": 6
+        }
+      },
+      "Previous Baseline (1-Frame + Lecture Cutter)": {
+        "n": 50,
+        "R1@0.3": 52.0,
+        "R1@0.5": 32.0,
+        "R1@0.7": 12.0,
+        "mIoU": 32.91,
+        "counts": {
+          "r03": 26,
+          "r05": 16,
+          "r07": 6
+        }
+      },
+      "Upgrade #1 Only (1-Frame + Route-Aware Visual Cutter)": {
+        "n": 50,
+        "R1@0.3": 44.0,
+        "R1@0.5": 32.0,
+        "R1@0.7": 22.0,
+        "mIoU": 33.7,
+        "counts": {
+          "r03": 22,
+          "r05": 16,
+          "r07": 11
+        }
+      },
+      "Upgrade #2 Uncut (2x2 Motion Strip Stage-1 Only)": {
+        "n": 50,
+        "R1@0.3": 50.0,
+        "R1@0.5": 32.0,
+        "R1@0.7": 12.0,
+        "mIoU": 31.25,
+        "counts": {
+          "r03": 25,
+          "r05": 16,
+          "r07": 6
+        }
+      },
+      "Upgrade #2 Only (2x2 Motion Strip + Old Subtitle Cutter)": {
+        "n": 50,
+        "R1@0.3": 48.0,
+        "R1@0.5": 34.0,
+        "R1@0.7": 14.0,
+        "mIoU": 33.53,
+        "counts": {
+          "r03": 24,
+          "r05": 17,
+          "r07": 7
+        }
+      },
+      "Upgrade #1 + #2 Combined (2x2 Motion Strip + Route-Aware Visual Cutter)": {
+        "n": 50,
+        "R1@0.3": 46.0,
+        "R1@0.5": 36.0,
+        "R1@0.7": 22.0,
+        "mIoU": 34.18,
+        "counts": {
+          "r03": 23,
+          "r05": 18,
+          "r07": 11
+        }
+      }
+    },
+    "QVHighlights_TimeLens": {
+      "Previous Baseline Uncut (1-Frame Stage-1)": {
+        "n": 50,
+        "R1@0.3": 38.0,
+        "R1@0.5": 14.0,
+        "R1@0.7": 2.0,
+        "mIoU": 22.54,
+        "counts": {
+          "r03": 19,
+          "r05": 7,
+          "r07": 1
+        }
+      },
+      "Previous Baseline (1-Frame + Lecture Cutter)": {
+        "n": 50,
+        "R1@0.3": 44.0,
+        "R1@0.5": 20.0,
+        "R1@0.7": 10.0,
+        "mIoU": 26.77,
+        "counts": {
+          "r03": 22,
+          "r05": 10,
+          "r07": 5
+        }
+      },
+      "Upgrade #1 Only (1-Frame + Route-Aware Visual Cutter)": {
+        "n": 50,
+        "R1@0.3": 42.0,
+        "R1@0.5": 22.0,
+        "R1@0.7": 8.0,
+        "mIoU": 25.83,
+        "counts": {
+          "r03": 21,
+          "r05": 11,
+          "r07": 4
+        }
+      },
+      "Upgrade #2 Uncut (2x2 Motion Strip Stage-1 Only)": {
+        "n": 50,
+        "R1@0.3": 38.0,
+        "R1@0.5": 16.0,
+        "R1@0.7": 2.0,
+        "mIoU": 23.41,
+        "counts": {
+          "r03": 19,
+          "r05": 8,
+          "r07": 1
+        }
+      },
+      "Upgrade #2 Only (2x2 Motion Strip + Old Subtitle Cutter)": {
+        "n": 50,
+        "R1@0.3": 44.0,
+        "R1@0.5": 20.0,
+        "R1@0.7": 10.0,
+        "mIoU": 27.07,
+        "counts": {
+          "r03": 22,
+          "r05": 10,
+          "r07": 5
+        }
+      },
+      "Upgrade #1 + #2 Combined (2x2 Motion Strip + Route-Aware Visual Cutter)": {
+        "n": 50,
+        "R1@0.3": 40.0,
+        "R1@0.5": 26.0,
+        "R1@0.7": 12.0,
+        "mIoU": 27.55,
+        "counts": {
+          "r03": 20,
+          "r05": 13,
+          "r07": 6
+        }
+      }
+    },
+    "MomentSeeker_t2v": {
+      "Previous Baseline Uncut (1-Frame Stage-1)": {
+        "n": 73,
+        "R1@0.3": 23.29,
+        "R1@0.5": 10.96,
+        "R1@0.7": 5.48,
+        "mIoU": 18.45,
+        "counts": {
+          "r03": 17,
+          "r05": 8,
+          "r07": 4
+        }
+      },
+      "Previous Baseline (1-Frame + Lecture Cutter)": {
+        "n": 73,
+        "R1@0.3": 20.55,
+        "R1@0.5": 10.96,
+        "R1@0.7": 4.11,
+        "mIoU": 15.07,
+        "counts": {
+          "r03": 15,
+          "r05": 8,
+          "r07": 3
+        }
+      },
+      "Upgrade #1 Only (1-Frame + Route-Aware Visual Cutter)": {
+        "n": 73,
+        "R1@0.3": 26.03,
+        "R1@0.5": 17.81,
+        "R1@0.7": 8.22,
+        "mIoU": 19.22,
+        "counts": {
+          "r03": 19,
+          "r05": 13,
+          "r07": 6
+        }
+      },
+      "Upgrade #2 Uncut (2x2 Motion Strip Stage-1 Only)": {
+        "n": 73,
+        "R1@0.3": 28.77,
+        "R1@0.5": 12.33,
+        "R1@0.7": 5.48,
+        "mIoU": 21.76,
+        "counts": {
+          "r03": 21,
+          "r05": 9,
+          "r07": 4
+        }
+      },
+      "Upgrade #2 Only (2x2 Motion Strip + Old Subtitle Cutter)": {
+        "n": 73,
+        "R1@0.3": 28.77,
+        "R1@0.5": 15.07,
+        "R1@0.7": 4.11,
+        "mIoU": 19.38,
+        "counts": {
+          "r03": 21,
+          "r05": 11,
+          "r07": 3
+        }
+      },
+      "Upgrade #1 + #2 Combined (2x2 Motion Strip + Route-Aware Visual Cutter)": {
+        "n": 73,
+        "R1@0.3": 28.77,
+        "R1@0.5": 20.55,
+        "R1@0.7": 8.22,
+        "mIoU": 20.61,
+        "counts": {
+          "r03": 21,
+          "r05": 15,
+          "r07": 6
+        }
+      }
+    },
+    "wall_seconds": 1365.1
+  },
+  "v1_fixes_123_external": {
+    "QVHighlights_val_full50": {
+      "14e_prev": {
+        "n": 50,
+        "R1@0.3": 46.0,
+        "R1@0.5": 36.0,
+        "R1@0.7": 22.0,
+        "mIoU": 34.18,
+        "counts": {
+          "r03": 23,
+          "r05": 18,
+          "r07": 11
+        }
+      },
+      "15_fixes_123": {
+        "n": 50,
+        "R1@0.3": 46.0,
+        "R1@0.5": 36.0,
+        "R1@0.7": 24.0,
+        "mIoU": 34.92,
+        "counts": {
+          "r03": 23,
+          "r05": 18,
+          "r07": 12
+        }
+      }
+    },
+    "QVHighlights_TimeLens_full50": {
+      "14e_prev": {
+        "n": 50,
+        "R1@0.3": 40.0,
+        "R1@0.5": 26.0,
+        "R1@0.7": 12.0,
+        "mIoU": 27.55,
+        "counts": {
+          "r03": 20,
+          "r05": 13,
+          "r07": 6
+        }
+      },
+      "15_fixes_123": {
+        "n": 50,
+        "R1@0.3": 42.0,
+        "R1@0.5": 28.0,
+        "R1@0.7": 14.0,
+        "mIoU": 29.59,
+        "counts": {
+          "r03": 21,
+          "r05": 14,
+          "r07": 7
+        }
+      }
+    },
+    "QVHighlights_TimeLens_Hard37": {
+      "14e_prev": {
+        "n": 37,
+        "R1@0.3": 18.92,
+        "R1@0.5": 0.0,
+        "R1@0.7": 0.0,
+        "mIoU": 11.24,
+        "counts": {
+          "r03": 7,
+          "r05": 0,
+          "r07": 0
+        }
+      },
+      "15_fixes_123": {
+        "n": 37,
+        "R1@0.3": 21.62,
+        "R1@0.5": 2.7,
+        "R1@0.7": 2.7,
+        "mIoU": 14.0,
+        "counts": {
+          "r03": 8,
+          "r05": 1,
+          "r07": 1
+        }
+      }
+    },
+    "MomentSeeker_t2v_full73": {
+      "14e_prev": {
+        "n": 73,
+        "R1@0.3": 28.77,
+        "R1@0.5": 20.55,
+        "R1@0.7": 8.22,
+        "mIoU": 20.61,
+        "counts": {
+          "r03": 21,
+          "r05": 15,
+          "r07": 6
+        }
+      },
+      "15_fixes_123": {
+        "n": 73,
+        "R1@0.3": 28.77,
+        "R1@0.5": 20.55,
+        "R1@0.7": 8.22,
+        "mIoU": 20.75,
+        "counts": {
+          "r03": 21,
+          "r05": 15,
+          "r07": 6
+        }
+      }
+    },
+    "MomentSeeker_t2v_Hard52": {
+      "14e_prev": {
+        "n": 52,
+        "R1@0.3": 0.0,
+        "R1@0.5": 0.0,
+        "R1@0.7": 0.0,
+        "mIoU": 5.77,
+        "counts": {
+          "r03": 0,
+          "r05": 0,
+          "r07": 0
+        }
+      },
+      "15_fixes_123": {
+        "n": 52,
+        "R1@0.3": 0.0,
+        "R1@0.5": 0.0,
+        "R1@0.7": 0.0,
+        "mIoU": 6.03,
+        "counts": {
+          "r03": 0,
+          "r05": 0,
+          "r07": 0
+        }
+      }
+    }
+  }
+}

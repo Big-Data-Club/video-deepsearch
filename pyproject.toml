@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "video-deepsearch"
-version = "0.1.0"
-description = "Video OCR, ASR, and hybrid retrieval migrated from the group's existing projects"
+version = "1.0.0"
+description = "Multimodal Video Deepsearch v1.0: Unified EmbeddingGemma-2 (15x3), Kev-4B routing/seek, and Qwen3-VL-Reranker-2B paragraph & visual scene cutting in Always-INT8"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = ["PyYAML>=6.0.1"]
@@ -29,7 +29,15 @@ production = [
     "streamlit", "python-dotenv", "groq", "openai", "yt-dlp", "moviepy>=2",
     "pydub", "faiss-cpu", "numpy", "torch", "sentence-transformers",
     "imageio-ffmpeg", "Pillow", "opencv-python", "chromadb",
-    "python-Levenshtein>=0.23.0", "transformers>=5,<6",
+    "python-Levenshtein>=0.23.0", "transformers>=5,<6", "safetensors",
+]
+int8 = [
+    "safetensors",
+    "einops>=0.8.0",
+    "flash-linear-attention>=0.6.0",
+    "fla-core>=0.6.0",
+    "triton-windows>=3.9.0; platform_system == 'Windows'",
+    "triton>=3.2.0; platform_system != 'Windows'",
 ]
 
 [project.scripts]

@@ -108,5 +108,15 @@
     "artifact": "22-gemma-all-15x3-baseline.json",
     "method": "Unified EmbeddingGemma-2 (15x3 windows) + Qwen3-VL-Reranker-2B speed, VRAM and 294-query evaluation",
     "original_local_path": "data/benchmark/gemma-15x3-cutter/summary_294.json"
+  },
+  {
+    "artifact": "23-external-benchmarks-qvhighlights-momentseeker.json",
+    "method": "Zero-shot external benchmarks: QVHighlights val, QVHighlights-TimeLens, and MomentSeeker t2v",
+    "original_local_path": "exp/external_benchmarks/upgrade_1_2_results.json"
+  },
+  {
+    "artifact": "24-v1-paragraph-visual-cutter-and-int8.json",
+    "method": "v1.0.0 release: Hard-157 root-cause fixes (#1-#3), 56.1% 294-query evaluation, and Always-INT8 3-model resident engine",
+    "original_local_path": "exp/hard_subset/fixes_123_results.json"
   }
 ]

@@ -1,10 +1,24 @@
 # Chấm Video Deepsearch Benchmark
 
-Bộ chấm truy vấn trong một video đã biết. ASR chạy cục bộ bằng `nvidia/parakeet-tdt-0.6b-v2`. Điểm VI mang tính thăm dò vì NVIDIA chỉ công bố hỗ trợ tiếng Anh. [Model card của NVIDIA](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2)
+Tài liệu hướng dẫn chấm điểm bộ dữ liệu `video_deepsearch_benchmark` (16 video, 294 câu truy vấn Tiếng Việt & Tiếng Anh).
 
-## Chạy trên Windows
+## 1. Chuẩn chính thức `v1.0.0` (Always-INT8)
 
-Mở PowerShell trong thư mục `video_deepsearch`. Dùng môi trường production và worker Parakeet, OCR đã cài theo hướng dẫn của dự án.
+Phiên bản chính thức **`v1.0.0`** ([`src/video_search/v1/`](../src/video_search/v1/)) dùng kiến trúc không OCR gồm **EmbeddingGemma-2 INT8 (`15×3` windows) + Kev-4B INT8 + Qwen3-VL-Reranker-2B INT8** (`56.1%` `R@1, tIoU ≥ 0.5` trên 294 câu; `86.7%` Exact Jump).
+
+Để kiểm định lại toàn bộ 294 dự đoán `v1.0.0` đã lưu offline (không cần GPU hay tải video):
+
+```powershell
+python benchmark_results/verify_baseline.py
+```
+
+Xem chi tiết kết quả nội bộ, kết quả zero-shot trên `QVHighlights` / `MomentSeeker` và lịch sử các bản `v0.1.0-beta` → `v0.5.0-beta` tại [`benchmark.md`](../benchmark.md) và [`CHANGELOG.md`](../CHANGELOG.md).
+
+---
+
+## 2. Chạy runner kế thừa (`v0.1.0-beta` Parakeet + OCR CLI)
+
+Runner CLI dưới đây giữ lại để tái lập các phép đo đối chứng `v0.1.0-beta` (ASR cục bộ `nvidia/parakeet-tdt-0.6b-v2` + `PP-OCRv6` + `SigLIP 2`):
 
 ```powershell
 $python = '.\.venv\Scripts\python.exe'
@@ -16,18 +30,9 @@ $env:Path = "$(Join-Path (Get-Location) '.venv/Scripts');$env:Path"
 & $python -X utf8 -m video_search.benchmark score --predictions data/benchmark/pilot/predictions.jsonl --output data/benchmark/pilot-replay
 ```
 
-Để chạy toàn bộ, tải MP4 với `--lang all` và bỏ các bộ lọc `--video-id`. `run` cần một thư mục đầu ra mới cho mỗi lần chạy. Dùng `--lang vi` hoặc `--lang en` để chọn một tập. `--dataset` trỏ đến thư mục chứa hai tập JSON và MP4. `--job-root` đổi vị trí cache khi chạy `prepare` hoặc `run`. Mỗi job được định danh theo video và SHA-256 của MP4.
+## 3. Ý nghĩa các chỉ số chấm
 
-Mặc định `run` dùng `combined`. Có thể lặp `--mode` để chạy `combined`, `text` (ASR + OCR), `speech` (ASR), `ocr` hoặc `visual` trên cùng dữ liệu. Cấu hình OCR, lấy frame, embedding và reranking dùng cấu hình production hiện thời. Sau khi đổi cấu hình đánh chỉ mục, chạy lại `prepare`.
-
-## Đọc kết quả
-
-- `report.md` hiển thị điểm theo ngôn ngữ, kiểu truy vấn, độ khó, trạng thái nhãn và tổ hợp modality. `summary.json` có cỡ mẫu, toàn bộ ngưỡng tIoU, kết quả theo cặp diễn đạt và chỉ số từng truy vấn.
-- `predictions.jsonl` lưu thứ hạng cuối, bằng chứng trước và sau hợp nhất, thời gian tìm kiếm và nguồn chỉ mục. `score` kiểm tra dấu vân tay JSON và tái chấm offline với cùng nhãn. Có thể giới hạn báo cáo đã chấm theo `--lang` và `--video-id`.
-- Điểm chính là **R@1 tại tIoU ≥ 0,5** trên nhãn chính xác. `SeekHit@1/@8` đo mốc bắt đầu nằm trong vùng cho phép, kể cả kết quả là một frame. `OccurrenceRecall@8` đo số lần xuất hiện khác nhau tìm được trên truy vấn nhiều đoạn. `MTGS@8` so thời lượng hợp các đoạn top 8 với hợp các khoảng chuẩn.
-- Truy vấn rỗng kết quả vẫn có điểm 0. Lần chạy gặp lỗi hoặc chuyển sang khớp từ khóa giữ lại chẩn đoán trong JSONL và thoát mã khác 0. Sau khi sửa lỗi, chạy lại vào thư mục đầu ra mới.
-
-
-## Chuẩn so sánh các thử nghiệm seek & clip-cutting
-
-Các lệnh trên chạy pipeline production. Chuẩn thử nghiệm hiện tại dùng **EmbeddingGemma-2 (`15×3` windows) + Qwen3-VL-Reranker-2B** (với Kev-4B chọn từ nói và Qwen3-VL-Reranker-2B chọn khung hình kiêm cắt biên `[start, end]`); chấm lại cả mốc nhảy đầu tiên và độ khớp đoạn (`tIoU`) đã lưu bằng `python benchmark_results/verify_baseline.py` từ thư mục gốc. Xem [kết quả và cách chấm](../benchmark.md), tách biệt với runner production.
+- **`R@1, tIoU ≥ 0.5`** (chỉ số chính): Tỷ lệ câu truy vấn có đoạn hạng 1 đạt giao-trên-hợp thời gian (`tIoU`) từ `0.5` trở lên so với nhãn `exact`.
+- **`SeekHit@1/@8`**: Mốc bắt đầu đoạn nằm trong khoảng `allowed`.
+- **`OccurrenceRecall@8`**: Tỷ lệ số lần xuất hiện khác nhau tìm được trên các truy vấn nhiều phân đoạn.
+- **`MTGS@8`**: Độ phủ thời lượng hợp các đoạn top 8 trên hợp các khoảng chuẩn.
