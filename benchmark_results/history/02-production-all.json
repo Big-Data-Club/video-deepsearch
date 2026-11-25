@@ -1,0 +1,4001 @@
+{
+  "scored_video_ids": [
+    "vi_01",
+    "vi_02",
+    "vi_03",
+    "vi_04",
+    "vi_05",
+    "vi_06",
+    "vi_07",
+    "vi_08",
+    "en_01",
+    "en_02",
+    "en_03",
+    "en_04",
+    "en_05",
+    "en_06",
+    "en_07",
+    "en_08"
+  ],
+  "videos": [
+    {
+      "type": "video",
+      "video_id": "vi_01",
+      "status": "ok",
+      "mp4_sha256": "aca305147a89464c50e275ac7f94972a6d25fa064ad550a5b28315f951410218",
+      "metadata": {
+        "visual": {
+          "manifest_version": 4,
+          "source": {
+            "name": "vi_01.mp4",
+            "sha256": "aca305147a89464c50e275ac7f94972a6d25fa064ad550a5b28315f951410218"
+          },
+          "sampler": {
+            "interval_seconds": 5.0,
+            "max_dimension": 960,
+            "method": "ffmpeg_ssim",
+            "mse_threshold": 500,
+            "ssim_threshold": 0.08,
+            "max_frame_gap": 15,
+            "comparison_width": 640
+          },
+          "model": {
+            "id": "google/siglip2-base-patch16-224",
+            "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+            "input_size": 224
+          },
+          "vector_backend": "faiss",
+          "ocr": {
+            "enabled": true,
+            "backend": "ppocr_gpu",
+            "min_confidence": 0.5,
+            "settings": {
+              "backend": "ppocr_gpu",
+              "min_confidence": 0.5,
+              "regex_enabled": true,
+              "dedup_enabled": false,
+              "similarity_threshold": 0.85,
+              "model_path": "models/paddle-vl/PaddleOCR-VL-1.6-Q4_K_M.gguf",
+              "mmproj_path": "models/paddle-vl/PaddleOCR-VL-1.6-mmproj.gguf",
+              "n_gpu_layers": -1,
+              "n_ctx": 2048,
+              "prompt": "OCR:"
+            },
+            "model_files": {}
+          },
+          "text_model": {
+            "id": "Qwen/Qwen3-Embedding-0.6B",
+            "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+            "dimension": 1024,
+            "max_length": 2048,
+            "dtype": "torch.float32",
+            "vector_backend": "faiss"
+          },
+          "video_id": "local_vi_01",
+          "complete": true,
+          "frame_count": 77,
+          "ocr_count": 77,
+          "embedding_dim": 768,
+          "encoder_dtype": "torch.float16",
+          "encoder_device": "cuda"
+        },
+        "asr_device": "cuda",
+        "asr_segments": 25,
+        "chunk_size": 20,
+        "chunk_overlap": 10,
+        "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+        "embedding_precision": "torch.float16",
+        "embedding_device": "cuda:0",
+        "reranker_backend": "minilm",
+        "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2"
+      }
+    },
+    {
+      "type": "video",
+      "video_id": "vi_02",
+      "status": "ok",
+      "mp4_sha256": "4be2592dcab8ca9993e838ec1fe4ad6b8ac8107598b0ef0ed4cbba6bf50a730e",
+      "metadata": {
+        "visual": {
+          "manifest_version": 4,
+          "source": {
+            "name": "vi_02.mp4",
+            "sha256": "4be2592dcab8ca9993e838ec1fe4ad6b8ac8107598b0ef0ed4cbba6bf50a730e"
+          },
+          "sampler": {
+            "interval_seconds": 5.0,
+            "max_dimension": 960,
+            "method": "ffmpeg_ssim",
+            "mse_threshold": 500,
+            "ssim_threshold": 0.08,
+            "max_frame_gap": 15,
+            "comparison_width": 640
+          },
+          "model": {
+            "id": "google/siglip2-base-patch16-224",
+            "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+            "input_size": 224
+          },
+          "vector_backend": "faiss",
+          "ocr": {
+            "enabled": true,
+            "backend": "ppocr_gpu",
+            "min_confidence": 0.5,
+            "settings": {
+              "backend": "ppocr_gpu",
+              "min_confidence": 0.5,
+              "regex_enabled": true,
+              "dedup_enabled": false,
+              "similarity_threshold": 0.85,
+              "model_path": "models/paddle-vl/PaddleOCR-VL-1.6-Q4_K_M.gguf",
+              "mmproj_path": "models/paddle-vl/PaddleOCR-VL-1.6-mmproj.gguf",
+              "n_gpu_layers": -1,
+              "n_ctx": 2048,
+              "prompt": "OCR:"
+            },
+            "model_files": {}
+          },
+          "text_model": {
+            "id": "Qwen/Qwen3-Embedding-0.6B",
+            "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+            "dimension": 1024,
+            "max_length": 2048,
+            "dtype": "torch.float32",
+            "vector_backend": "faiss"
+          },
+          "video_id": "local_vi_02",
+          "complete": true,
+          "frame_count": 103,
+          "ocr_count": 90,
+          "embedding_dim": 768,
+          "encoder_dtype": "torch.float16",
+          "encoder_device": "cuda"
+        },
+        "asr_device": "cuda",
+        "asr_segments": 83,
+        "chunk_size": 20,
+        "chunk_overlap": 10,
+        "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+        "embedding_precision": "torch.float16",
+        "embedding_device": "cuda:0",
+        "reranker_backend": "minilm",
+        "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2"
+      }
+    },
+    {
+      "type": "video",
+      "video_id": "vi_03",
+      "status": "ok",
+      "mp4_sha256": "2435a66e461334a8c9da7f38e86a744cd884217a5a1575abce4642fe098769ff",
+      "metadata": {
+        "visual": {
+          "manifest_version": 4,
+          "source": {
+            "name": "vi_03.mp4",
+            "sha256": "2435a66e461334a8c9da7f38e86a744cd884217a5a1575abce4642fe098769ff"
+          },
+          "sampler": {
+            "interval_seconds": 5.0,
+            "max_dimension": 960,
+            "method": "ffmpeg_ssim",
+            "mse_threshold": 500,
+            "ssim_threshold": 0.08,
+            "max_frame_gap": 15,
+            "comparison_width": 640
+          },
+          "model": {
+            "id": "google/siglip2-base-patch16-224",
+            "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+            "input_size": 224
+          },
+          "vector_backend": "faiss",
+          "ocr": {
+            "enabled": true,
+            "backend": "ppocr_gpu",
+            "min_confidence": 0.5,
+            "settings": {
+              "backend": "ppocr_gpu",
+              "min_confidence": 0.5,
+              "regex_enabled": true,
+              "dedup_enabled": false,
+              "similarity_threshold": 0.85,
+              "model_path": "models/paddle-vl/PaddleOCR-VL-1.6-Q4_K_M.gguf",
+              "mmproj_path": "models/paddle-vl/PaddleOCR-VL-1.6-mmproj.gguf",
+              "n_gpu_layers": -1,
+              "n_ctx": 2048,
+              "prompt": "OCR:"
+            },
+            "model_files": {}
+          },
+          "text_model": {
+            "id": "Qwen/Qwen3-Embedding-0.6B",
+            "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+            "dimension": 1024,
+            "max_length": 2048,
+            "dtype": "torch.float32",
+            "vector_backend": "faiss"
+          },
+          "video_id": "local_vi_03",
+          "complete": true,
+          "frame_count": 227,
+          "ocr_count": 226,
+          "embedding_dim": 768,
+          "encoder_dtype": "torch.float16",
+          "encoder_device": "cuda"
+        },
+        "asr_device": "cuda",
+        "asr_segments": 21,
+        "chunk_size": 20,
+        "chunk_overlap": 10,
+        "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+        "embedding_precision": "torch.float16",
+        "embedding_device": "cuda:0",
+        "reranker_backend": "minilm",
+        "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2"
+      }
+    },
+    {
+      "type": "video",
+      "video_id": "vi_04",
+      "status": "ok",
+      "mp4_sha256": "65d1cb46e7f5e832a366b346eeb4c84eb150dd26f185ebf7238cefca3e530a69",
+      "metadata": {
+        "visual": {
+          "manifest_version": 4,
+          "source": {
+            "name": "vi_04.mp4",
+            "sha256": "65d1cb46e7f5e832a366b346eeb4c84eb150dd26f185ebf7238cefca3e530a69"
+          },
+          "sampler": {
+            "interval_seconds": 5.0,
+            "max_dimension": 960,
+            "method": "ffmpeg_ssim",
+            "mse_threshold": 500,
+            "ssim_threshold": 0.08,
+            "max_frame_gap": 15,
+            "comparison_width": 640
+          },
+          "model": {
+            "id": "google/siglip2-base-patch16-224",
+            "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+            "input_size": 224
+          },
+          "vector_backend": "faiss",
+          "ocr": {
+            "enabled": true,
+            "backend": "ppocr_gpu",
+            "min_confidence": 0.5,
+            "settings": {
+              "backend": "ppocr_gpu",
+              "min_confidence": 0.5,
+              "regex_enabled": true,
+              "dedup_enabled": false,
+              "similarity_threshold": 0.85,
+              "model_path": "models/paddle-vl/PaddleOCR-VL-1.6-Q4_K_M.gguf",
+              "mmproj_path": "models/paddle-vl/PaddleOCR-VL-1.6-mmproj.gguf",
+              "n_gpu_layers": -1,
+              "n_ctx": 2048,
+              "prompt": "OCR:"
+            },
+            "model_files": {}
+          },
+          "text_model": {
+            "id": "Qwen/Qwen3-Embedding-0.6B",
+            "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+            "dimension": 1024,
+            "max_length": 2048,
+            "dtype": "torch.float32",
+            "vector_backend": "faiss"
+          },
+          "video_id": "local_vi_04",
+          "complete": true,
+          "frame_count": 84,
+          "ocr_count": 84,
+          "embedding_dim": 768,
+          "encoder_dtype": "torch.float16",
+          "encoder_device": "cuda"
+        },
+        "asr_device": "cuda",
+        "asr_segments": 32,
+        "chunk_size": 20,
+        "chunk_overlap": 10,
+        "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+        "embedding_precision": "torch.float16",
+        "embedding_device": "cuda:0",
+        "reranker_backend": "minilm",
+        "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2"
+      }
+    },
+    {
+      "type": "video",
+      "video_id": "vi_05",
+      "status": "ok",
+      "mp4_sha256": "f8ce5cd047c274efa2b0d144331f724f521ef8ca875e8252b60d6a0d3f022698",
+      "metadata": {
+        "visual": {
+          "manifest_version": 4,
+          "source": {
+            "name": "vi_05.mp4",
+            "sha256": "f8ce5cd047c274efa2b0d144331f724f521ef8ca875e8252b60d6a0d3f022698"
+          },
+          "sampler": {
+            "interval_seconds": 5.0,
+            "max_dimension": 960,
+            "method": "ffmpeg_ssim",
+            "mse_threshold": 500,
+            "ssim_threshold": 0.08,
+            "max_frame_gap": 15,
+            "comparison_width": 640
+          },
+          "model": {
+            "id": "google/siglip2-base-patch16-224",
+            "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+            "input_size": 224
+          },
+          "vector_backend": "faiss",
+          "ocr": {
+            "enabled": true,
+            "backend": "ppocr_gpu",
+            "min_confidence": 0.5,
+            "settings": {
+              "backend": "ppocr_gpu",
+              "min_confidence": 0.5,
+              "regex_enabled": true,
+              "dedup_enabled": false,
+              "similarity_threshold": 0.85,
+              "model_path": "models/paddle-vl/PaddleOCR-VL-1.6-Q4_K_M.gguf",
+              "mmproj_path": "models/paddle-vl/PaddleOCR-VL-1.6-mmproj.gguf",
+              "n_gpu_layers": -1,
+              "n_ctx": 2048,
+              "prompt": "OCR:"
+            },
+            "model_files": {}
+          },
+          "text_model": {
+            "id": "Qwen/Qwen3-Embedding-0.6B",
+            "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+            "dimension": 1024,
+            "max_length": 2048,
+            "dtype": "torch.float32",
+            "vector_backend": "faiss"
+          },
+          "video_id": "local_vi_05",
+          "complete": true,
+          "frame_count": 135,
+          "ocr_count": 130,
+          "embedding_dim": 768,
+          "encoder_dtype": "torch.float16",
+          "encoder_device": "cuda"
+        },
+        "asr_device": "cuda",
+        "asr_segments": 30,
+        "chunk_size": 20,
+        "chunk_overlap": 10,
+        "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+        "embedding_precision": "torch.float16",
+        "embedding_device": "cuda:0",
+        "reranker_backend": "minilm",
+        "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2"
+      }
+    },
+    {
+      "type": "video",
+      "video_id": "vi_06",
+      "status": "ok",
+      "mp4_sha256": "668c05a3cbdbd2b0df848f660778e79b2a593e4dce3e696188550b7a2d6f36c5",
+      "metadata": {
+        "visual": {
+          "manifest_version": 4,
+          "source": {
+            "name": "vi_06.mp4",
+            "sha256": "668c05a3cbdbd2b0df848f660778e79b2a593e4dce3e696188550b7a2d6f36c5"
+          },
+          "sampler": {
+            "interval_seconds": 5.0,
+            "max_dimension": 960,
+            "method": "ffmpeg_ssim",
+            "mse_threshold": 500,
+            "ssim_threshold": 0.08,
+            "max_frame_gap": 15,
+            "comparison_width": 640
+          },
+          "model": {
+            "id": "google/siglip2-base-patch16-224",
+            "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+            "input_size": 224
+          },
+          "vector_backend": "faiss",
+          "ocr": {
+            "enabled": true,
+            "backend": "ppocr_gpu",
+            "min_confidence": 0.5,
+            "settings": {
+              "backend": "ppocr_gpu",
+              "min_confidence": 0.5,
+              "regex_enabled": true,
+              "dedup_enabled": false,
+              "similarity_threshold": 0.85,
+              "model_path": "models/paddle-vl/PaddleOCR-VL-1.6-Q4_K_M.gguf",
+              "mmproj_path": "models/paddle-vl/PaddleOCR-VL-1.6-mmproj.gguf",
+              "n_gpu_layers": -1,
+              "n_ctx": 2048,
+              "prompt": "OCR:"
+            },
+            "model_files": {}
+          },
+          "text_model": {
+            "id": "Qwen/Qwen3-Embedding-0.6B",
+            "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+            "dimension": 1024,
+            "max_length": 2048,
+            "dtype": "torch.float32",
+            "vector_backend": "faiss"
+          },
+          "video_id": "local_vi_06",
+          "complete": true,
+          "frame_count": 75,
+          "ocr_count": 57,
+          "embedding_dim": 768,
+          "encoder_dtype": "torch.float16",
+          "encoder_device": "cuda"
+        },
+        "asr_device": "cuda",
+        "asr_segments": 59,
+        "chunk_size": 20,
+        "chunk_overlap": 10,
+        "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+        "embedding_precision": "torch.float16",
+        "embedding_device": "cuda:0",
+        "reranker_backend": "minilm",
+        "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2"
+      }
+    },
+    {
+      "type": "video",
+      "video_id": "vi_07",
+      "status": "ok",
+      "mp4_sha256": "b21638beea88a3a8338733b65adae09f387161ca68fe1d48035473a795985a72",
+      "metadata": {
+        "visual": {
+          "manifest_version": 4,
+          "source": {
+            "name": "vi_07.mp4",
+            "sha256": "b21638beea88a3a8338733b65adae09f387161ca68fe1d48035473a795985a72"
+          },
+          "sampler": {
+            "interval_seconds": 5.0,
+            "max_dimension": 960,
+            "method": "ffmpeg_ssim",
+            "mse_threshold": 500,
+            "ssim_threshold": 0.08,
+            "max_frame_gap": 15,
+            "comparison_width": 640
+          },
+          "model": {
+            "id": "google/siglip2-base-patch16-224",
+            "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+            "input_size": 224
+          },
+          "vector_backend": "faiss",
+          "ocr": {
+            "enabled": true,
+            "backend": "ppocr_gpu",
+            "min_confidence": 0.5,
+            "settings": {
+              "backend": "ppocr_gpu",
+              "min_confidence": 0.5,
+              "regex_enabled": true,
+              "dedup_enabled": false,
+              "similarity_threshold": 0.85,
+              "model_path": "models/paddle-vl/PaddleOCR-VL-1.6-Q4_K_M.gguf",
+              "mmproj_path": "models/paddle-vl/PaddleOCR-VL-1.6-mmproj.gguf",
+              "n_gpu_layers": -1,
+              "n_ctx": 2048,
+              "prompt": "OCR:"
+            },
+            "model_files": {}
+          },
+          "text_model": {
+            "id": "Qwen/Qwen3-Embedding-0.6B",
+            "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+            "dimension": 1024,
+            "max_length": 2048,
+            "dtype": "torch.float32",
+            "vector_backend": "faiss"
+          },
+          "video_id": "local_vi_07",
+          "complete": true,
+          "frame_count": 110,
+          "ocr_count": 110,
+          "embedding_dim": 768,
+          "encoder_dtype": "torch.float16",
+          "encoder_device": "cuda"
+        },
+        "asr_device": "cuda",
+        "asr_segments": 31,
+        "chunk_size": 20,
+        "chunk_overlap": 10,
+        "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+        "embedding_precision": "torch.float16",
+        "embedding_device": "cuda:0",
+        "reranker_backend": "minilm",
+        "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2"
+      }
+    },
+    {
+      "type": "video",
+      "video_id": "vi_08",
+      "status": "ok",
+      "mp4_sha256": "5986a08926ea29e94aa6df234a6ea190ca762fc209c4847f4324e85e33569362",
+      "metadata": {
+        "visual": {
+          "manifest_version": 4,
+          "source": {
+            "name": "vi_08.mp4",
+            "sha256": "5986a08926ea29e94aa6df234a6ea190ca762fc209c4847f4324e85e33569362"
+          },
+          "sampler": {
+            "interval_seconds": 5.0,
+            "max_dimension": 960,
+            "method": "ffmpeg_ssim",
+            "mse_threshold": 500,
+            "ssim_threshold": 0.08,
+            "max_frame_gap": 15,
+            "comparison_width": 640
+          },
+          "model": {
+            "id": "google/siglip2-base-patch16-224",
+            "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+            "input_size": 224
+          },
+          "vector_backend": "faiss",
+          "ocr": {
+            "enabled": true,
+            "backend": "ppocr_gpu",
+            "min_confidence": 0.5,
+            "settings": {
+              "backend": "ppocr_gpu",
+              "min_confidence": 0.5,
+              "regex_enabled": true,
+              "dedup_enabled": false,
+              "similarity_threshold": 0.85,
+              "model_path": "models/paddle-vl/PaddleOCR-VL-1.6-Q4_K_M.gguf",
+              "mmproj_path": "models/paddle-vl/PaddleOCR-VL-1.6-mmproj.gguf",
+              "n_gpu_layers": -1,
+              "n_ctx": 2048,
+              "prompt": "OCR:"
+            },
+            "model_files": {}
+          },
+          "text_model": {
+            "id": "Qwen/Qwen3-Embedding-0.6B",
+            "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+            "dimension": 1024,
+            "max_length": 2048,
+            "dtype": "torch.float32",
+            "vector_backend": "faiss"
+          },
+          "video_id": "local_vi_08",
+          "complete": true,
+          "frame_count": 78,
+          "ocr_count": 78,
+          "embedding_dim": 768,
+          "encoder_dtype": "torch.float16",
+          "encoder_device": "cuda"
+        },
+        "asr_device": "cuda",
+        "asr_segments": 22,
+        "chunk_size": 20,
+        "chunk_overlap": 10,
+        "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+        "embedding_precision": "torch.float16",
+        "embedding_device": "cuda:0",
+        "reranker_backend": "minilm",
+        "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2"
+      }
+    },
+    {
+      "type": "video",
+      "video_id": "en_01",
+      "status": "ok",
+      "mp4_sha256": "4721f3d202c6d740874a2f4ec9bb88d7f818675702b66acdfa6e3dd934d15d28",
+      "metadata": {
+        "visual": {
+          "manifest_version": 4,
+          "source": {
+            "name": "en_01.mp4",
+            "sha256": "4721f3d202c6d740874a2f4ec9bb88d7f818675702b66acdfa6e3dd934d15d28"
+          },
+          "sampler": {
+            "interval_seconds": 5.0,
+            "max_dimension": 960,
+            "method": "ffmpeg_ssim",
+            "mse_threshold": 500,
+            "ssim_threshold": 0.08,
+            "max_frame_gap": 15,
+            "comparison_width": 640
+          },
+          "model": {
+            "id": "google/siglip2-base-patch16-224",
+            "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+            "input_size": 224
+          },
+          "vector_backend": "faiss",
+          "ocr": {
+            "enabled": true,
+            "backend": "ppocr_gpu",
+            "min_confidence": 0.5,
+            "settings": {
+              "backend": "ppocr_gpu",
+              "min_confidence": 0.5,
+              "regex_enabled": true,
+              "dedup_enabled": false,
+              "similarity_threshold": 0.85,
+              "model_path": "models/paddle-vl/PaddleOCR-VL-1.6-Q4_K_M.gguf",
+              "mmproj_path": "models/paddle-vl/PaddleOCR-VL-1.6-mmproj.gguf",
+              "n_gpu_layers": -1,
+              "n_ctx": 2048,
+              "prompt": "OCR:"
+            },
+            "model_files": {}
+          },
+          "text_model": {
+            "id": "Qwen/Qwen3-Embedding-0.6B",
+            "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+            "dimension": 1024,
+            "max_length": 2048,
+            "dtype": "torch.float32",
+            "vector_backend": "faiss"
+          },
+          "video_id": "local_en_01",
+          "complete": true,
+          "frame_count": 138,
+          "ocr_count": 138,
+          "embedding_dim": 768,
+          "encoder_dtype": "torch.float16",
+          "encoder_device": "cuda"
+        },
+        "asr_device": "cuda",
+        "asr_segments": 124,
+        "chunk_size": 20,
+        "chunk_overlap": 10,
+        "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+        "embedding_precision": "torch.float16",
+        "embedding_device": "cuda:0",
+        "reranker_backend": "minilm",
+        "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2"
+      }
+    },
+    {
+      "type": "video",
+      "video_id": "en_02",
+      "status": "ok",
+      "mp4_sha256": "12e327f72a292d55a2cefe8ec6c688f01b8590e83c3c23315cb4ec5d315a7dab",
+      "metadata": {
+        "visual": {
+          "manifest_version": 4,
+          "source": {
+            "name": "en_02.mp4",
+            "sha256": "12e327f72a292d55a2cefe8ec6c688f01b8590e83c3c23315cb4ec5d315a7dab"
+          },
+          "sampler": {
+            "interval_seconds": 5.0,
+            "max_dimension": 960,
+            "method": "ffmpeg_ssim",
+            "mse_threshold": 500,
+            "ssim_threshold": 0.08,
+            "max_frame_gap": 15,
+            "comparison_width": 640
+          },
+          "model": {
+            "id": "google/siglip2-base-patch16-224",
+            "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+            "input_size": 224
+          },
+          "vector_backend": "faiss",
+          "ocr": {
+            "enabled": true,
+            "backend": "ppocr_gpu",
+            "min_confidence": 0.5,
+            "settings": {
+              "backend": "ppocr_gpu",
+              "min_confidence": 0.5,
+              "regex_enabled": true,
+              "dedup_enabled": false,
+              "similarity_threshold": 0.85,
+              "model_path": "models/paddle-vl/PaddleOCR-VL-1.6-Q4_K_M.gguf",
+              "mmproj_path": "models/paddle-vl/PaddleOCR-VL-1.6-mmproj.gguf",
+              "n_gpu_layers": -1,
+              "n_ctx": 2048,
+              "prompt": "OCR:"
+            },
+            "model_files": {}
+          },
+          "text_model": {
+            "id": "Qwen/Qwen3-Embedding-0.6B",
+            "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+            "dimension": 1024,
+            "max_length": 2048,
+            "dtype": "torch.float32",
+            "vector_backend": "faiss"
+          },
+          "video_id": "local_en_02",
+          "complete": true,
+          "frame_count": 63,
+          "ocr_count": 50,
+          "embedding_dim": 768,
+          "encoder_dtype": "torch.float16",
+          "encoder_device": "cuda"
+        },
+        "asr_device": "cuda",
+        "asr_segments": 86,
+        "chunk_size": 20,
+        "chunk_overlap": 10,
+        "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+        "embedding_precision": "torch.float16",
+        "embedding_device": "cuda:0",
+        "reranker_backend": "minilm",
+        "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2"
+      }
+    },
+    {
+      "type": "video",
+      "video_id": "en_03",
+      "status": "ok",
+      "mp4_sha256": "4806d263b8f65ea3b8c4044171b22cd357b5fcee8575b0e8eb142bd4af999aa9",
+      "metadata": {
+        "visual": {
+          "manifest_version": 4,
+          "source": {
+            "name": "en_03.mp4",
+            "sha256": "4806d263b8f65ea3b8c4044171b22cd357b5fcee8575b0e8eb142bd4af999aa9"
+          },
+          "sampler": {
+            "interval_seconds": 5.0,
+            "max_dimension": 960,
+            "method": "ffmpeg_ssim",
+            "mse_threshold": 500,
+            "ssim_threshold": 0.08,
+            "max_frame_gap": 15,
+            "comparison_width": 640
+          },
+          "model": {
+            "id": "google/siglip2-base-patch16-224",
+            "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+            "input_size": 224
+          },
+          "vector_backend": "faiss",
+          "ocr": {
+            "enabled": true,
+            "backend": "ppocr_gpu",
+            "min_confidence": 0.5,
+            "settings": {
+              "backend": "ppocr_gpu",
+              "min_confidence": 0.5,
+              "regex_enabled": true,
+              "dedup_enabled": false,
+              "similarity_threshold": 0.85,
+              "model_path": "models/paddle-vl/PaddleOCR-VL-1.6-Q4_K_M.gguf",
+              "mmproj_path": "models/paddle-vl/PaddleOCR-VL-1.6-mmproj.gguf",
+              "n_gpu_layers": -1,
+              "n_ctx": 2048,
+              "prompt": "OCR:"
+            },
+            "model_files": {}
+          },
+          "text_model": {
+            "id": "Qwen/Qwen3-Embedding-0.6B",
+            "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+            "dimension": 1024,
+            "max_length": 2048,
+            "dtype": "torch.float32",
+            "vector_backend": "faiss"
+          },
+          "video_id": "local_en_03",
+          "complete": true,
+          "frame_count": 76,
+          "ocr_count": 76,
+          "embedding_dim": 768,
+          "encoder_dtype": "torch.float16",
+          "encoder_device": "cuda"
+        },
+        "asr_device": "cuda",
+        "asr_segments": 217,
+        "chunk_size": 20,
+        "chunk_overlap": 10,
+        "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+        "embedding_precision": "torch.float16",
+        "embedding_device": "cuda:0",
+        "reranker_backend": "minilm",
+        "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2"
+      }
+    },
+    {
+      "type": "video",
+      "video_id": "en_04",
+      "status": "ok",
+      "mp4_sha256": "1753f74d4d6ea6da7e82e9be1bdc50b22b9066687d5e23ddd703aa536ac54c3d",
+      "metadata": {
+        "visual": {
+          "manifest_version": 4,
+          "source": {
+            "name": "en_04.mp4",
+            "sha256": "1753f74d4d6ea6da7e82e9be1bdc50b22b9066687d5e23ddd703aa536ac54c3d"
+          },
+          "sampler": {
+            "interval_seconds": 5.0,
+            "max_dimension": 960,
+            "method": "ffmpeg_ssim",
+            "mse_threshold": 500,
+            "ssim_threshold": 0.08,
+            "max_frame_gap": 15,
+            "comparison_width": 640
+          },
+          "model": {
+            "id": "google/siglip2-base-patch16-224",
+            "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+            "input_size": 224
+          },
+          "vector_backend": "faiss",
+          "ocr": {
+            "enabled": true,
+            "backend": "ppocr_gpu",
+            "min_confidence": 0.5,
+            "settings": {
+              "backend": "ppocr_gpu",
+              "min_confidence": 0.5,
+              "regex_enabled": true,
+              "dedup_enabled": false,
+              "similarity_threshold": 0.85,
+              "model_path": "models/paddle-vl/PaddleOCR-VL-1.6-Q4_K_M.gguf",
+              "mmproj_path": "models/paddle-vl/PaddleOCR-VL-1.6-mmproj.gguf",
+              "n_gpu_layers": -1,
+              "n_ctx": 2048,
+              "prompt": "OCR:"
+            },
+            "model_files": {}
+          },
+          "text_model": {
+            "id": "Qwen/Qwen3-Embedding-0.6B",
+            "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+            "dimension": 1024,
+            "max_length": 2048,
+            "dtype": "torch.float32",
+            "vector_backend": "faiss"
+          },
+          "video_id": "local_en_04",
+          "complete": true,
+          "frame_count": 132,
+          "ocr_count": 73,
+          "embedding_dim": 768,
+          "encoder_dtype": "torch.float16",
+          "encoder_device": "cuda"
+        },
+        "asr_device": "cuda",
+        "asr_segments": 134,
+        "chunk_size": 20,
+        "chunk_overlap": 10,
+        "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+        "embedding_precision": "torch.float16",
+        "embedding_device": "cuda:0",
+        "reranker_backend": "minilm",
+        "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2"
+      }
+    },
+    {
+      "type": "video",
+      "video_id": "en_05",
+      "status": "ok",
+      "mp4_sha256": "37a3c289b001c803377cae5bd7ef1ecf72e7bd78cdc10158a90c4c48af850f56",
+      "metadata": {
+        "visual": {
+          "manifest_version": 4,
+          "source": {
+            "name": "en_05.mp4",
+            "sha256": "37a3c289b001c803377cae5bd7ef1ecf72e7bd78cdc10158a90c4c48af850f56"
+          },
+          "sampler": {
+            "interval_seconds": 5.0,
+            "max_dimension": 960,
+            "method": "ffmpeg_ssim",
+            "mse_threshold": 500,
+            "ssim_threshold": 0.08,
+            "max_frame_gap": 15,
+            "comparison_width": 640
+          },
+          "model": {
+            "id": "google/siglip2-base-patch16-224",
+            "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+            "input_size": 224
+          },
+          "vector_backend": "faiss",
+          "ocr": {
+            "enabled": true,
+            "backend": "ppocr_gpu",
+            "min_confidence": 0.5,
+            "settings": {
+              "backend": "ppocr_gpu",
+              "min_confidence": 0.5,
+              "regex_enabled": true,
+              "dedup_enabled": false,
+              "similarity_threshold": 0.85,
+              "model_path": "models/paddle-vl/PaddleOCR-VL-1.6-Q4_K_M.gguf",
+              "mmproj_path": "models/paddle-vl/PaddleOCR-VL-1.6-mmproj.gguf",
+              "n_gpu_layers": -1,
+              "n_ctx": 2048,
+              "prompt": "OCR:"
+            },
+            "model_files": {}
+          },
+          "text_model": {
+            "id": "Qwen/Qwen3-Embedding-0.6B",
+            "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+            "dimension": 1024,
+            "max_length": 2048,
+            "dtype": "torch.float32",
+            "vector_backend": "faiss"
+          },
+          "video_id": "local_en_05",
+          "complete": true,
+          "frame_count": 238,
+          "ocr_count": 237,
+          "embedding_dim": 768,
+          "encoder_dtype": "torch.float16",
+          "encoder_device": "cuda"
+        },
+        "asr_device": "cuda",
+        "asr_segments": 431,
+        "chunk_size": 20,
+        "chunk_overlap": 10,
+        "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+        "embedding_precision": "torch.float16",
+        "embedding_device": "cuda:0",
+        "reranker_backend": "minilm",
+        "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2"
+      }
+    },
+    {
+      "type": "video",
+      "video_id": "en_06",
+      "status": "ok",
+      "mp4_sha256": "82e92c4f2075843adac1b6100e8f892b728b4fe6525ed234dad9b366aae56f6c",
+      "metadata": {
+        "visual": {
+          "manifest_version": 4,
+          "source": {
+            "name": "en_06.mp4",
+            "sha256": "82e92c4f2075843adac1b6100e8f892b728b4fe6525ed234dad9b366aae56f6c"
+          },
+          "sampler": {
+            "interval_seconds": 5.0,
+            "max_dimension": 960,
+            "method": "ffmpeg_ssim",
+            "mse_threshold": 500,
+            "ssim_threshold": 0.08,
+            "max_frame_gap": 15,
+            "comparison_width": 640
+          },
+          "model": {
+            "id": "google/siglip2-base-patch16-224",
+            "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+            "input_size": 224
+          },
+          "vector_backend": "faiss",
+          "ocr": {
+            "enabled": true,
+            "backend": "ppocr_gpu",
+            "min_confidence": 0.5,
+            "settings": {
+              "backend": "ppocr_gpu",
+              "min_confidence": 0.5,
+              "regex_enabled": true,
+              "dedup_enabled": false,
+              "similarity_threshold": 0.85,
+              "model_path": "models/paddle-vl/PaddleOCR-VL-1.6-Q4_K_M.gguf",
+              "mmproj_path": "models/paddle-vl/PaddleOCR-VL-1.6-mmproj.gguf",
+              "n_gpu_layers": -1,
+              "n_ctx": 2048,
+              "prompt": "OCR:"
+            },
+            "model_files": {}
+          },
+          "text_model": {
+            "id": "Qwen/Qwen3-Embedding-0.6B",
+            "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+            "dimension": 1024,
+            "max_length": 2048,
+            "dtype": "torch.float32",
+            "vector_backend": "faiss"
+          },
+          "video_id": "local_en_06",
+          "complete": true,
+          "frame_count": 51,
+          "ocr_count": 51,
+          "embedding_dim": 768,
+          "encoder_dtype": "torch.float16",
+          "encoder_device": "cuda"
+        },
+        "asr_device": "cuda",
+        "asr_segments": 112,
+        "chunk_size": 20,
+        "chunk_overlap": 10,
+        "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+        "embedding_precision": "torch.float16",
+        "embedding_device": "cuda:0",
+        "reranker_backend": "minilm",
+        "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2"
+      }
+    },
+    {
+      "type": "video",
+      "video_id": "en_07",
+      "status": "ok",
+      "mp4_sha256": "55094c92f5e93fbc9466ee94e144611972c3e29d5d8c4dcbcd8dbcf26b393fb7",
+      "metadata": {
+        "visual": {
+          "manifest_version": 4,
+          "source": {
+            "name": "en_07.mp4",
+            "sha256": "55094c92f5e93fbc9466ee94e144611972c3e29d5d8c4dcbcd8dbcf26b393fb7"
+          },
+          "sampler": {
+            "interval_seconds": 5.0,
+            "max_dimension": 960,
+            "method": "ffmpeg_ssim",
+            "mse_threshold": 500,
+            "ssim_threshold": 0.08,
+            "max_frame_gap": 15,
+            "comparison_width": 640
+          },
+          "model": {
+            "id": "google/siglip2-base-patch16-224",
+            "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+            "input_size": 224
+          },
+          "vector_backend": "faiss",
+          "ocr": {
+            "enabled": true,
+            "backend": "ppocr_gpu",
+            "min_confidence": 0.5,
+            "settings": {
+              "backend": "ppocr_gpu",
+              "min_confidence": 0.5,
+              "regex_enabled": true,
+              "dedup_enabled": false,
+              "similarity_threshold": 0.85,
+              "model_path": "models/paddle-vl/PaddleOCR-VL-1.6-Q4_K_M.gguf",
+              "mmproj_path": "models/paddle-vl/PaddleOCR-VL-1.6-mmproj.gguf",
+              "n_gpu_layers": -1,
+              "n_ctx": 2048,
+              "prompt": "OCR:"
+            },
+            "model_files": {}
+          },
+          "text_model": {
+            "id": "Qwen/Qwen3-Embedding-0.6B",
+            "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+            "dimension": 1024,
+            "max_length": 2048,
+            "dtype": "torch.float32",
+            "vector_backend": "faiss"
+          },
+          "video_id": "local_en_07",
+          "complete": true,
+          "frame_count": 149,
+          "ocr_count": 37,
+          "embedding_dim": 768,
+          "encoder_dtype": "torch.float16",
+          "encoder_device": "cuda"
+        },
+        "asr_device": "cuda",
+        "asr_segments": 118,
+        "chunk_size": 20,
+        "chunk_overlap": 10,
+        "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+        "embedding_precision": "torch.float16",
+        "embedding_device": "cuda:0",
+        "reranker_backend": "minilm",
+        "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2"
+      }
+    },
+    {
+      "type": "video",
+      "video_id": "en_08",
+      "status": "ok",
+      "mp4_sha256": "cc9e5f3dff5bd33493c768abec8958dbb3f0c73c4d3b0429c53b84b172321e4c",
+      "metadata": {
+        "visual": {
+          "manifest_version": 4,
+          "source": {
+            "name": "en_08.mp4",
+            "sha256": "cc9e5f3dff5bd33493c768abec8958dbb3f0c73c4d3b0429c53b84b172321e4c"
+          },
+          "sampler": {
+            "interval_seconds": 5.0,
+            "max_dimension": 960,
+            "method": "ffmpeg_ssim",
+            "mse_threshold": 500,
+            "ssim_threshold": 0.08,
+            "max_frame_gap": 15,
+            "comparison_width": 640
+          },
+          "model": {
+            "id": "google/siglip2-base-patch16-224",
+            "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+            "input_size": 224
+          },
+          "vector_backend": "faiss",
+          "ocr": {
+            "enabled": true,
+            "backend": "ppocr_gpu",
+            "min_confidence": 0.5,
+            "settings": {
+              "backend": "ppocr_gpu",
+              "min_confidence": 0.5,
+              "regex_enabled": true,
+              "dedup_enabled": false,
+              "similarity_threshold": 0.85,
+              "model_path": "models/paddle-vl/PaddleOCR-VL-1.6-Q4_K_M.gguf",
+              "mmproj_path": "models/paddle-vl/PaddleOCR-VL-1.6-mmproj.gguf",
+              "n_gpu_layers": -1,
+              "n_ctx": 2048,
+              "prompt": "OCR:"
+            },
+            "model_files": {}
+          },
+          "text_model": {
+            "id": "Qwen/Qwen3-Embedding-0.6B",
+            "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+            "dimension": 1024,
+            "max_length": 2048,
+            "dtype": "torch.float32",
+            "vector_backend": "faiss"
+          },
+          "video_id": "local_en_08",
+          "complete": true,
+          "frame_count": 146,
+          "ocr_count": 131,
+          "embedding_dim": 768,
+          "encoder_dtype": "torch.float16",
+          "encoder_device": "cuda"
+        },
+        "asr_device": "cuda",
+        "asr_segments": 171,
+        "chunk_size": 20,
+        "chunk_overlap": 10,
+        "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+        "embedding_precision": "torch.float16",
+        "embedding_device": "cuda:0",
+        "reranker_backend": "minilm",
+        "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2"
+      }
+    }
+  ],
+  "groups": [
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "all",
+      "group": "all",
+      "n": 127,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 127,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 127,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 127,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 127,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 127,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 127,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 127,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 127,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 127,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 127,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 127,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 127,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 127,
+          "mean": 0.4330708661417323
+        },
+        "SeekHit@8": {
+          "n": 127,
+          "mean": 0.8031496062992126
+        },
+        "MTGS@8": {
+          "n": 127,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 14,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "annotation",
+      "group": "ai_annotated",
+      "n": 127,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 127,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 127,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 127,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 127,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 127,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 127,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 127,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 127,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 127,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 127,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 127,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 127,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 127,
+          "mean": 0.4330708661417323
+        },
+        "SeekHit@8": {
+          "n": 127,
+          "mean": 0.8031496062992126
+        },
+        "MTGS@8": {
+          "n": 127,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 14,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "difficulty",
+      "group": "easy",
+      "n": 55,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 55,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 55,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 55,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 55,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 55,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 55,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 55,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 55,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 55,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 55,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 55,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 55,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 55,
+          "mean": 0.5272727272727272
+        },
+        "SeekHit@8": {
+          "n": 55,
+          "mean": 0.8545454545454545
+        },
+        "MTGS@8": {
+          "n": 55,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 9,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "difficulty",
+      "group": "hard",
+      "n": 17,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 17,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 17,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 17,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 17,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 17,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 17,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 17,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 17,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 17,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 17,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 17,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 17,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 17,
+          "mean": 0.4117647058823529
+        },
+        "SeekHit@8": {
+          "n": 17,
+          "mean": 0.7058823529411765
+        },
+        "MTGS@8": {
+          "n": 17,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "difficulty",
+      "group": "medium",
+      "n": 55,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 55,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 55,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 55,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 55,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 55,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 55,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 55,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 55,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 55,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 55,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 55,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 55,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 55,
+          "mean": 0.34545454545454546
+        },
+        "SeekHit@8": {
+          "n": 55,
+          "mean": 0.7818181818181819
+        },
+        "MTGS@8": {
+          "n": 55,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 4,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "modality_set",
+      "group": "ocr",
+      "n": 2,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 2,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 2,
+          "mean": 0.5
+        },
+        "SeekHit@8": {
+          "n": 2,
+          "mean": 1
+        },
+        "MTGS@8": {
+          "n": 2,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "modality_set",
+      "group": "ocr+speech",
+      "n": 51,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 51,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 51,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 51,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 51,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 51,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 51,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 51,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 51,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 51,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 51,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 51,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 51,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 51,
+          "mean": 0.5294117647058824
+        },
+        "SeekHit@8": {
+          "n": 51,
+          "mean": 0.8235294117647058
+        },
+        "MTGS@8": {
+          "n": 51,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 9,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "modality_set",
+      "group": "ocr+speech+visual",
+      "n": 15,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 15,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 15,
+          "mean": 0.5333333333333333
+        },
+        "SeekHit@8": {
+          "n": 15,
+          "mean": 0.9333333333333333
+        },
+        "MTGS@8": {
+          "n": 15,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 3,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "modality_set",
+      "group": "ocr+visual",
+      "n": 2,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 2,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 2,
+          "mean": 0.5
+        },
+        "SeekHit@8": {
+          "n": 2,
+          "mean": 1
+        },
+        "MTGS@8": {
+          "n": 2,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "modality_set",
+      "group": "speech",
+      "n": 29,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 29,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 29,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 29,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 29,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 29,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 29,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 29,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 29,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 29,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 29,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 29,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 29,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 29,
+          "mean": 0.27586206896551724
+        },
+        "SeekHit@8": {
+          "n": 29,
+          "mean": 0.6551724137931034
+        },
+        "MTGS@8": {
+          "n": 29,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "modality_set",
+      "group": "speech+visual",
+      "n": 9,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 9,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 9,
+          "mean": 0.2222222222222222
+        },
+        "SeekHit@8": {
+          "n": 9,
+          "mean": 0.8888888888888888
+        },
+        "MTGS@8": {
+          "n": 9,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "modality_set",
+      "group": "visual",
+      "n": 19,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 19,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 19,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 19,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 19,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 19,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 19,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 19,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 19,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 19,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 19,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 19,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 19,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 19,
+          "mean": 0.42105263157894735
+        },
+        "SeekHit@8": {
+          "n": 19,
+          "mean": 0.7894736842105263
+        },
+        "MTGS@8": {
+          "n": 19,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "style",
+      "group": "keyword",
+      "n": 27,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 27,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 27,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 27,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 27,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 27,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 27,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 27,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 27,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 27,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 27,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 27,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 27,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 27,
+          "mean": 0.4074074074074074
+        },
+        "SeekHit@8": {
+          "n": 27,
+          "mean": 0.7777777777777778
+        },
+        "MTGS@8": {
+          "n": 27,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "style",
+      "group": "paraphrase",
+      "n": 22,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 22,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 22,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 22,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 22,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 22,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 22,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 22,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 22,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 22,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 22,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 22,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 22,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 22,
+          "mean": 0.22727272727272727
+        },
+        "SeekHit@8": {
+          "n": 22,
+          "mean": 0.5909090909090909
+        },
+        "MTGS@8": {
+          "n": 22,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "style",
+      "group": "question",
+      "n": 25,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 25,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 25,
+          "mean": 0.28
+        },
+        "SeekHit@8": {
+          "n": 25,
+          "mean": 0.76
+        },
+        "MTGS@8": {
+          "n": 25,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "style",
+      "group": "short_keyword",
+      "n": 32,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 32,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 32,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 32,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 32,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 32,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 32,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 32,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 32,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 32,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 32,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 32,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 32,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 32,
+          "mean": 0.71875
+        },
+        "SeekHit@8": {
+          "n": 32,
+          "mean": 1
+        },
+        "MTGS@8": {
+          "n": 32,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 14,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "style",
+      "group": "visual_desc",
+      "n": 21,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 21,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 21,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 21,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 21,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 21,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 21,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 21,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 21,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 21,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 21,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 21,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 21,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 21,
+          "mean": 0.42857142857142855
+        },
+        "SeekHit@8": {
+          "n": 21,
+          "mean": 0.8095238095238095
+        },
+        "MTGS@8": {
+          "n": 21,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "all",
+      "group": "all",
+      "n": 167,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 167,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 167,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 167,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 167,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 167,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 167,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 167,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 167,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 167,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 167,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 167,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 167,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 167,
+          "mean": 0.3652694610778443
+        },
+        "SeekHit@8": {
+          "n": 167,
+          "mean": 0.6826347305389222
+        },
+        "MTGS@8": {
+          "n": 167,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 27,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "annotation",
+      "group": "user_verified",
+      "n": 167,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 167,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 167,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 167,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 167,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 167,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 167,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 167,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 167,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 167,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 167,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 167,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 167,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 167,
+          "mean": 0.3652694610778443
+        },
+        "SeekHit@8": {
+          "n": 167,
+          "mean": 0.6826347305389222
+        },
+        "MTGS@8": {
+          "n": 167,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 27,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "difficulty",
+      "group": "easy",
+      "n": 70,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 70,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 70,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 70,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 70,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 70,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 70,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 70,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 70,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 70,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 70,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 70,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 70,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 70,
+          "mean": 0.5
+        },
+        "SeekHit@8": {
+          "n": 70,
+          "mean": 0.7857142857142857
+        },
+        "MTGS@8": {
+          "n": 70,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 16,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "difficulty",
+      "group": "hard",
+      "n": 33,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 33,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 33,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 33,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 33,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 33,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 33,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 33,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 33,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 33,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 33,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 33,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 33,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 33,
+          "mean": 0.18181818181818182
+        },
+        "SeekHit@8": {
+          "n": 33,
+          "mean": 0.5454545454545454
+        },
+        "MTGS@8": {
+          "n": 33,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 2,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "difficulty",
+      "group": "medium",
+      "n": 64,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 64,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 64,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 64,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 64,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 64,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 64,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 64,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 64,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 64,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 64,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 64,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 64,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 64,
+          "mean": 0.3125
+        },
+        "SeekHit@8": {
+          "n": 64,
+          "mean": 0.640625
+        },
+        "MTGS@8": {
+          "n": 64,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 9,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "modality_set",
+      "group": "ocr",
+      "n": 1,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 1,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 1,
+          "mean": 1
+        },
+        "SeekHit@8": {
+          "n": 1,
+          "mean": 1
+        },
+        "MTGS@8": {
+          "n": 1,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "modality_set",
+      "group": "ocr+speech",
+      "n": 104,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 104,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 104,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 104,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 104,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 104,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 104,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 104,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 104,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 104,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 104,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 104,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 104,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 104,
+          "mean": 0.41346153846153844
+        },
+        "SeekHit@8": {
+          "n": 104,
+          "mean": 0.6730769230769231
+        },
+        "MTGS@8": {
+          "n": 104,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 17,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "modality_set",
+      "group": "ocr+speech+visual",
+      "n": 9,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 9,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 9,
+          "mean": 0.5555555555555556
+        },
+        "SeekHit@8": {
+          "n": 9,
+          "mean": 0.8888888888888888
+        },
+        "MTGS@8": {
+          "n": 9,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 6,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "modality_set",
+      "group": "ocr+visual",
+      "n": 7,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 7,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 7,
+          "mean": 0
+        },
+        "SeekHit@8": {
+          "n": 7,
+          "mean": 0.5714285714285714
+        },
+        "MTGS@8": {
+          "n": 7,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "modality_set",
+      "group": "speech",
+      "n": 16,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 16,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 16,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 16,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 16,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 16,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 16,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 16,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 16,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 16,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 16,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 16,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 16,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 16,
+          "mean": 0.1875
+        },
+        "SeekHit@8": {
+          "n": 16,
+          "mean": 0.625
+        },
+        "MTGS@8": {
+          "n": 16,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "modality_set",
+      "group": "speech+visual",
+      "n": 11,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 11,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 11,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 11,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 11,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 11,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 11,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 11,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 11,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 11,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 11,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 11,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 11,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 11,
+          "mean": 0.36363636363636365
+        },
+        "SeekHit@8": {
+          "n": 11,
+          "mean": 0.5454545454545454
+        },
+        "MTGS@8": {
+          "n": 11,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 4,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "modality_set",
+      "group": "visual",
+      "n": 19,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 19,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 19,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 19,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 19,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 19,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 19,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 19,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 19,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 19,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 19,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 19,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 19,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 19,
+          "mean": 0.2631578947368421
+        },
+        "SeekHit@8": {
+          "n": 19,
+          "mean": 0.7894736842105263
+        },
+        "MTGS@8": {
+          "n": 19,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "style",
+      "group": "keyword",
+      "n": 39,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 39,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 39,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 39,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 39,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 39,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 39,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 39,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 39,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 39,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 39,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 39,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 39,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 39,
+          "mean": 0.4358974358974359
+        },
+        "SeekHit@8": {
+          "n": 39,
+          "mean": 0.7435897435897436
+        },
+        "MTGS@8": {
+          "n": 39,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "style",
+      "group": "paraphrase",
+      "n": 29,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 29,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 29,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 29,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 29,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 29,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 29,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 29,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 29,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 29,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 29,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 29,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 29,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 29,
+          "mean": 0.1724137931034483
+        },
+        "SeekHit@8": {
+          "n": 29,
+          "mean": 0.4482758620689655
+        },
+        "MTGS@8": {
+          "n": 29,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "style",
+      "group": "question",
+      "n": 38,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 38,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 38,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 38,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 38,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 38,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 38,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 38,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 38,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 38,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 38,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 38,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 38,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 38,
+          "mean": 0.34210526315789475
+        },
+        "SeekHit@8": {
+          "n": 38,
+          "mean": 0.5526315789473685
+        },
+        "MTGS@8": {
+          "n": 38,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "style",
+      "group": "short_keyword",
+      "n": 35,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 35,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 35,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 35,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 35,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 35,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 35,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 35,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 35,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 35,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 35,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 35,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 35,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 35,
+          "mean": 0.6
+        },
+        "SeekHit@8": {
+          "n": 35,
+          "mean": 0.9142857142857143
+        },
+        "MTGS@8": {
+          "n": 35,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 27,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "style",
+      "group": "visual_desc",
+      "n": 26,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 26,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 26,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 26,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 26,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 26,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 26,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 26,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 26,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 26,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 26,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 26,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 26,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 26,
+          "mean": 0.19230769230769232
+        },
+        "SeekHit@8": {
+          "n": 26,
+          "mean": 0.7307692307692307
+        },
+        "MTGS@8": {
+          "n": 26,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    }
+  ],
+  "variants": [
+    {
+      "mode": "combined",
+      "lang": "en",
+      "group": "en_01_g1",
+      "query_ids": [
+        "en_q003",
+        "en_q004"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "group": "en_01_g2",
+      "query_ids": [
+        "en_q006",
+        "en_q007"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "group": "en_02_g1",
+      "query_ids": [
+        "en_q016",
+        "en_q017"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "group": "en_02_g2",
+      "query_ids": [
+        "en_q021",
+        "en_q022"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "group": "en_03_g1",
+      "query_ids": [
+        "en_q031",
+        "en_q032"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "group": "en_03_g2",
+      "query_ids": [
+        "en_q036",
+        "en_q037"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "group": "en_04_g1",
+      "query_ids": [
+        "en_q050",
+        "en_q051"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "group": "en_04_g2",
+      "query_ids": [
+        "en_q052",
+        "en_q053"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "group": "en_05_g1",
+      "query_ids": [
+        "en_q063",
+        "en_q064"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "group": "en_05_g2",
+      "query_ids": [
+        "en_q067",
+        "en_q068"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "group": "en_06_g1",
+      "query_ids": [
+        "en_q082",
+        "en_q083"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "group": "en_06_g2",
+      "query_ids": [
+        "en_q087",
+        "en_q088"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "group": "en_07_g1",
+      "query_ids": [
+        "en_q098",
+        "en_q099"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "group": "en_07_g2",
+      "query_ids": [
+        "en_q101",
+        "en_q102"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "group": "en_08_g1",
+      "query_ids": [
+        "en_q112",
+        "en_q113"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "group": "en_08_g2",
+      "query_ids": [
+        "en_q115",
+        "en_q116"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "group": "vi_01_g1",
+      "query_ids": [
+        "vi_q001",
+        "vi_q002"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "group": "vi_01_g2",
+      "query_ids": [
+        "vi_q007",
+        "vi_q008"
+      ],
+      "status": "different_labels",
+      "both_hit": null
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "group": "vi_01_g3",
+      "query_ids": [
+        "vi_q014",
+        "vi_q015"
+      ],
+      "status": "different_labels",
+      "both_hit": null
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "group": "vi_01_g4",
+      "query_ids": [
+        "vi_q016",
+        "vi_q017"
+      ],
+      "status": "different_labels",
+      "both_hit": null
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "group": "vi_02_g1",
+      "query_ids": [
+        "vi_q032",
+        "vi_q033"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "group": "vi_02_g2",
+      "query_ids": [
+        "vi_q038",
+        "vi_q039"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "group": "vi_03_g3",
+      "query_ids": [
+        "vi_q068",
+        "vi_q069"
+      ],
+      "status": "different_labels",
+      "both_hit": null
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "group": "vi_04_g1",
+      "query_ids": [
+        "vi_q084",
+        "vi_q085"
+      ],
+      "status": "different_labels",
+      "both_hit": null
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "group": "vi_04_g3",
+      "query_ids": [
+        "vi_q095",
+        "vi_q096"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "group": "vi_05_g2",
+      "query_ids": [
+        "vi_q110",
+        "vi_q111"
+      ],
+      "status": "different_labels",
+      "both_hit": null
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "group": "vi_06_g1",
+      "query_ids": [
+        "vi_q120",
+        "vi_q121"
+      ],
+      "status": "different_labels",
+      "both_hit": null
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "group": "vi_06_g2",
+      "query_ids": [
+        "vi_q126",
+        "vi_q127"
+      ],
+      "status": "different_labels",
+      "both_hit": null
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "group": "vi_07_g1",
+      "query_ids": [
+        "vi_q136",
+        "vi_q137"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "group": "vi_07_g2",
+      "query_ids": [
+        "vi_q144",
+        "vi_q145"
+      ],
+      "status": "different_labels",
+      "both_hit": null
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "group": "vi_08_g1",
+      "query_ids": [
+        "vi_q156",
+        "vi_q157"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    }
+  ]
+}

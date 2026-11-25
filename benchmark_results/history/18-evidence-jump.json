@@ -1,0 +1,530 @@
+{
+  "holdout": {
+    "midpoint": {
+      "n": 252,
+      "inside": 206,
+      "inside_fixed": 0,
+      "inside_regressed": 0,
+      "accepted": 219,
+      "accepted_fixed": 0,
+      "accepted_regressed": 0,
+      "changed": 0,
+      "median_shift_seconds": 0
+    },
+    "kev_line": {
+      "n": 252,
+      "inside": 199,
+      "inside_fixed": 8,
+      "inside_regressed": 15,
+      "accepted": 223,
+      "accepted_fixed": 4,
+      "accepted_regressed": 0,
+      "changed": 169,
+      "median_shift_seconds": 5.5
+    },
+    "kev_word": {
+      "n": 252,
+      "inside": 209,
+      "inside_fixed": 6,
+      "inside_regressed": 3,
+      "accepted": 222,
+      "accepted_fixed": 3,
+      "accepted_regressed": 0,
+      "changed": 124,
+      "median_shift_seconds": 5.46
+    },
+    "qwen_frame": {
+      "n": 252,
+      "inside": 206,
+      "inside_fixed": 0,
+      "inside_regressed": 0,
+      "accepted": 221,
+      "accepted_fixed": 2,
+      "accepted_regressed": 0,
+      "changed": 34,
+      "median_shift_seconds": 2.24
+    },
+    "force_frame": {
+      "n": 252,
+      "inside": 206,
+      "inside_fixed": 0,
+      "inside_regressed": 0,
+      "accepted": 222,
+      "accepted_fixed": 3,
+      "accepted_regressed": 0,
+      "changed": 39,
+      "median_shift_seconds": 2.75
+    },
+    "word_and_frame": {
+      "n": 252,
+      "inside": 209,
+      "inside_fixed": 6,
+      "inside_regressed": 3,
+      "accepted": 224,
+      "accepted_fixed": 5,
+      "accepted_regressed": 0,
+      "changed": 158,
+      "median_shift_seconds": 4.75
+    },
+    "line_and_frame": {
+      "n": 252,
+      "inside": 199,
+      "inside_fixed": 8,
+      "inside_regressed": 15,
+      "accepted": 225,
+      "accepted_fixed": 6,
+      "accepted_regressed": 0,
+      "changed": 203,
+      "median_shift_seconds": 5.16
+    },
+    "diagnostic": {
+      "speech": 208,
+      "screen": 44,
+      "selected_line": 169,
+      "selected_word": 124,
+      "supported_frame": 34,
+      "route_option_coverage": 220,
+      "winning_clip_time_coverage": 221
+    }
+  },
+  "all": {
+    "midpoint": {
+      "n": 294,
+      "inside": 243,
+      "inside_fixed": 0,
+      "inside_regressed": 0,
+      "accepted": 260,
+      "accepted_fixed": 0,
+      "accepted_regressed": 0,
+      "changed": 0,
+      "median_shift_seconds": 0
+    },
+    "kev_line": {
+      "n": 294,
+      "inside": 237,
+      "inside_fixed": 10,
+      "inside_regressed": 16,
+      "accepted": 264,
+      "accepted_fixed": 4,
+      "accepted_regressed": 0,
+      "changed": 195,
+      "median_shift_seconds": 5.31
+    },
+    "kev_word": {
+      "n": 294,
+      "inside": 247,
+      "inside_fixed": 7,
+      "inside_regressed": 3,
+      "accepted": 263,
+      "accepted_fixed": 3,
+      "accepted_regressed": 0,
+      "changed": 139,
+      "median_shift_seconds": 5.33
+    },
+    "qwen_frame": {
+      "n": 294,
+      "inside": 243,
+      "inside_fixed": 0,
+      "inside_regressed": 0,
+      "accepted": 262,
+      "accepted_fixed": 2,
+      "accepted_regressed": 0,
+      "changed": 41,
+      "median_shift_seconds": 2.52
+    },
+    "force_frame": {
+      "n": 294,
+      "inside": 244,
+      "inside_fixed": 1,
+      "inside_regressed": 0,
+      "accepted": 263,
+      "accepted_fixed": 3,
+      "accepted_regressed": 0,
+      "changed": 47,
+      "median_shift_seconds": 2.83
+    },
+    "word_and_frame": {
+      "n": 294,
+      "inside": 247,
+      "inside_fixed": 7,
+      "inside_regressed": 3,
+      "accepted": 265,
+      "accepted_fixed": 5,
+      "accepted_regressed": 0,
+      "changed": 180,
+      "median_shift_seconds": 4.49
+    },
+    "line_and_frame": {
+      "n": 294,
+      "inside": 237,
+      "inside_fixed": 10,
+      "inside_regressed": 16,
+      "accepted": 266,
+      "accepted_fixed": 6,
+      "accepted_regressed": 0,
+      "changed": 236,
+      "median_shift_seconds": 4.72
+    },
+    "diagnostic": {
+      "speech": 241,
+      "screen": 53,
+      "selected_line": 195,
+      "selected_word": 139,
+      "supported_frame": 41,
+      "route_option_coverage": 261,
+      "winning_clip_time_coverage": 262
+    }
+  },
+  "screen_route": {
+    "midpoint": {
+      "n": 44,
+      "inside": 34,
+      "inside_fixed": 0,
+      "inside_regressed": 0,
+      "accepted": 34,
+      "accepted_fixed": 0,
+      "accepted_regressed": 0,
+      "changed": 0,
+      "median_shift_seconds": 0
+    },
+    "kev_line": {
+      "n": 44,
+      "inside": 34,
+      "inside_fixed": 0,
+      "inside_regressed": 0,
+      "accepted": 34,
+      "accepted_fixed": 0,
+      "accepted_regressed": 0,
+      "changed": 0,
+      "median_shift_seconds": 0
+    },
+    "kev_word": {
+      "n": 44,
+      "inside": 34,
+      "inside_fixed": 0,
+      "inside_regressed": 0,
+      "accepted": 34,
+      "accepted_fixed": 0,
+      "accepted_regressed": 0,
+      "changed": 0,
+      "median_shift_seconds": 0
+    },
+    "qwen_frame": {
+      "n": 44,
+      "inside": 34,
+      "inside_fixed": 0,
+      "inside_regressed": 0,
+      "accepted": 36,
+      "accepted_fixed": 2,
+      "accepted_regressed": 0,
+      "changed": 34,
+      "median_shift_seconds": 2.24
+    },
+    "force_frame": {
+      "n": 44,
+      "inside": 34,
+      "inside_fixed": 0,
+      "inside_regressed": 0,
+      "accepted": 37,
+      "accepted_fixed": 3,
+      "accepted_regressed": 0,
+      "changed": 39,
+      "median_shift_seconds": 2.75
+    },
+    "word_and_frame": {
+      "n": 44,
+      "inside": 34,
+      "inside_fixed": 0,
+      "inside_regressed": 0,
+      "accepted": 36,
+      "accepted_fixed": 2,
+      "accepted_regressed": 0,
+      "changed": 34,
+      "median_shift_seconds": 2.24
+    },
+    "line_and_frame": {
+      "n": 44,
+      "inside": 34,
+      "inside_fixed": 0,
+      "inside_regressed": 0,
+      "accepted": 36,
+      "accepted_fixed": 2,
+      "accepted_regressed": 0,
+      "changed": 34,
+      "median_shift_seconds": 2.24
+    },
+    "diagnostic": {
+      "speech": 0,
+      "screen": 44,
+      "selected_line": 0,
+      "selected_word": 0,
+      "supported_frame": 34,
+      "route_option_coverage": 34,
+      "winning_clip_time_coverage": 35
+    }
+  },
+  "speech_route": {
+    "midpoint": {
+      "n": 208,
+      "inside": 172,
+      "inside_fixed": 0,
+      "inside_regressed": 0,
+      "accepted": 185,
+      "accepted_fixed": 0,
+      "accepted_regressed": 0,
+      "changed": 0,
+      "median_shift_seconds": 0
+    },
+    "kev_line": {
+      "n": 208,
+      "inside": 165,
+      "inside_fixed": 8,
+      "inside_regressed": 15,
+      "accepted": 189,
+      "accepted_fixed": 4,
+      "accepted_regressed": 0,
+      "changed": 169,
+      "median_shift_seconds": 5.5
+    },
+    "kev_word": {
+      "n": 208,
+      "inside": 175,
+      "inside_fixed": 6,
+      "inside_regressed": 3,
+      "accepted": 188,
+      "accepted_fixed": 3,
+      "accepted_regressed": 0,
+      "changed": 124,
+      "median_shift_seconds": 5.46
+    },
+    "qwen_frame": {
+      "n": 208,
+      "inside": 172,
+      "inside_fixed": 0,
+      "inside_regressed": 0,
+      "accepted": 185,
+      "accepted_fixed": 0,
+      "accepted_regressed": 0,
+      "changed": 0,
+      "median_shift_seconds": 0
+    },
+    "force_frame": {
+      "n": 208,
+      "inside": 172,
+      "inside_fixed": 0,
+      "inside_regressed": 0,
+      "accepted": 185,
+      "accepted_fixed": 0,
+      "accepted_regressed": 0,
+      "changed": 0,
+      "median_shift_seconds": 0
+    },
+    "word_and_frame": {
+      "n": 208,
+      "inside": 175,
+      "inside_fixed": 6,
+      "inside_regressed": 3,
+      "accepted": 188,
+      "accepted_fixed": 3,
+      "accepted_regressed": 0,
+      "changed": 124,
+      "median_shift_seconds": 5.46
+    },
+    "line_and_frame": {
+      "n": 208,
+      "inside": 165,
+      "inside_fixed": 8,
+      "inside_regressed": 15,
+      "accepted": 189,
+      "accepted_fixed": 4,
+      "accepted_regressed": 0,
+      "changed": 169,
+      "median_shift_seconds": 5.5
+    },
+    "diagnostic": {
+      "speech": 208,
+      "screen": 0,
+      "selected_line": 169,
+      "selected_word": 124,
+      "supported_frame": 0,
+      "route_option_coverage": 186,
+      "winning_clip_time_coverage": 186
+    }
+  },
+  "speech_only": {
+    "midpoint": {
+      "n": 41,
+      "inside": 34,
+      "inside_fixed": 0,
+      "inside_regressed": 0,
+      "accepted": 38,
+      "accepted_fixed": 0,
+      "accepted_regressed": 0,
+      "changed": 0,
+      "median_shift_seconds": 0
+    },
+    "kev_line": {
+      "n": 41,
+      "inside": 35,
+      "inside_fixed": 3,
+      "inside_regressed": 2,
+      "accepted": 39,
+      "accepted_fixed": 1,
+      "accepted_regressed": 0,
+      "changed": 37,
+      "median_shift_seconds": 6.11
+    },
+    "kev_word": {
+      "n": 41,
+      "inside": 35,
+      "inside_fixed": 2,
+      "inside_regressed": 1,
+      "accepted": 39,
+      "accepted_fixed": 1,
+      "accepted_regressed": 0,
+      "changed": 31,
+      "median_shift_seconds": 6.82
+    },
+    "qwen_frame": {
+      "n": 41,
+      "inside": 34,
+      "inside_fixed": 0,
+      "inside_regressed": 0,
+      "accepted": 38,
+      "accepted_fixed": 0,
+      "accepted_regressed": 0,
+      "changed": 0,
+      "median_shift_seconds": 0
+    },
+    "force_frame": {
+      "n": 41,
+      "inside": 34,
+      "inside_fixed": 0,
+      "inside_regressed": 0,
+      "accepted": 38,
+      "accepted_fixed": 0,
+      "accepted_regressed": 0,
+      "changed": 0,
+      "median_shift_seconds": 0
+    },
+    "word_and_frame": {
+      "n": 41,
+      "inside": 35,
+      "inside_fixed": 2,
+      "inside_regressed": 1,
+      "accepted": 39,
+      "accepted_fixed": 1,
+      "accepted_regressed": 0,
+      "changed": 31,
+      "median_shift_seconds": 6.82
+    },
+    "line_and_frame": {
+      "n": 41,
+      "inside": 35,
+      "inside_fixed": 3,
+      "inside_regressed": 2,
+      "accepted": 39,
+      "accepted_fixed": 1,
+      "accepted_regressed": 0,
+      "changed": 37,
+      "median_shift_seconds": 6.11
+    },
+    "diagnostic": {
+      "speech": 41,
+      "screen": 0,
+      "selected_line": 37,
+      "selected_word": 31,
+      "supported_frame": 0,
+      "route_option_coverage": 38,
+      "winning_clip_time_coverage": 38
+    }
+  },
+  "visual_tagged": {
+    "midpoint": {
+      "n": 75,
+      "inside": 61,
+      "inside_fixed": 0,
+      "inside_regressed": 0,
+      "accepted": 63,
+      "accepted_fixed": 0,
+      "accepted_regressed": 0,
+      "changed": 0,
+      "median_shift_seconds": 0
+    },
+    "kev_line": {
+      "n": 75,
+      "inside": 58,
+      "inside_fixed": 1,
+      "inside_regressed": 4,
+      "accepted": 63,
+      "accepted_fixed": 0,
+      "accepted_regressed": 0,
+      "changed": 26,
+      "median_shift_seconds": 4.71
+    },
+    "kev_word": {
+      "n": 75,
+      "inside": 62,
+      "inside_fixed": 1,
+      "inside_regressed": 0,
+      "accepted": 63,
+      "accepted_fixed": 0,
+      "accepted_regressed": 0,
+      "changed": 17,
+      "median_shift_seconds": 3.97
+    },
+    "qwen_frame": {
+      "n": 75,
+      "inside": 61,
+      "inside_fixed": 0,
+      "inside_regressed": 0,
+      "accepted": 64,
+      "accepted_fixed": 1,
+      "accepted_regressed": 0,
+      "changed": 31,
+      "median_shift_seconds": 1.96
+    },
+    "force_frame": {
+      "n": 75,
+      "inside": 61,
+      "inside_fixed": 0,
+      "inside_regressed": 0,
+      "accepted": 65,
+      "accepted_fixed": 2,
+      "accepted_regressed": 0,
+      "changed": 35,
+      "median_shift_seconds": 2.52
+    },
+    "word_and_frame": {
+      "n": 75,
+      "inside": 62,
+      "inside_fixed": 1,
+      "inside_regressed": 0,
+      "accepted": 64,
+      "accepted_fixed": 1,
+      "accepted_regressed": 0,
+      "changed": 48,
+      "median_shift_seconds": 2.89
+    },
+    "line_and_frame": {
+      "n": 75,
+      "inside": 58,
+      "inside_fixed": 1,
+      "inside_regressed": 4,
+      "accepted": 64,
+      "accepted_fixed": 1,
+      "accepted_regressed": 0,
+      "changed": 57,
+      "median_shift_seconds": 3.02
+    },
+    "diagnostic": {
+      "speech": 35,
+      "screen": 40,
+      "selected_line": 26,
+      "selected_word": 17,
+      "supported_frame": 31,
+      "route_option_coverage": 63,
+      "winning_clip_time_coverage": 64
+    }
+  }
+}

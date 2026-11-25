@@ -1,0 +1,97 @@
+[
+  {
+    "artifact": "01-production-pilot.json",
+    "method": "Original production CLI, initial pilot",
+    "original_local_path": "data/benchmark/pilot-combined/summary.json"
+  },
+  {
+    "artifact": "02-production-all.json",
+    "method": "Original production CLI, all videos and languages",
+    "original_local_path": "data/benchmark/full-combined/summary.json"
+  },
+  {
+    "artifact": "03-asr-judge-pilot.json",
+    "method": "Parakeet and Qwen3-ASR-0.6B pilot, scene judge and timestamp refinement",
+    "original_local_path": "data/benchmark/judge-asr-01/result.json"
+  },
+  {
+    "artifact": "04-kev-sentences-pilot.json",
+    "method": "Kev subtitle options, abstention, forced choice and selection ceiling",
+    "original_local_path": "data/benchmark/kev-sentences/scores.json"
+  },
+  {
+    "artifact": "05-kev-weighted-qwen-asr-pilot.json",
+    "method": "Equal vs Kev-calibrated speech/OCR/visual with Qwen ASR",
+    "original_local_path": "data/benchmark/kev-qwen-weighted/scores.json"
+  },
+  {
+    "artifact": "06-whisper-kev-two-pass-pilot.json",
+    "method": "Whisper Large v3, matched ASR control and two-pass Kev",
+    "original_local_path": "data/benchmark/whisper-kev-two-pass/scores.json"
+  },
+  {
+    "artifact": "07-chunk-fusion.json",
+    "method": "Fixed and adaptive contexts, indexing and modality-fusion ablations",
+    "original_local_path": "data/benchmark/chunk-fusion-ablation/scores.json"
+  },
+  {
+    "artifact": "08-rank-fusion.json",
+    "method": "Retrieval and Kev rank blending, equal vs weighted",
+    "original_local_path": "data/benchmark/chunk-fusion-ablation/rank-blend.json"
+  },
+  {
+    "artifact": "09-typed-timestamps.json",
+    "method": "Modality-aware timestamp policy replays",
+    "original_local_path": "data/benchmark/chunk-fusion-ablation/timestamp-gates.json"
+  },
+  {
+    "artifact": "10-overlap-retrieval.json",
+    "method": "Retrieval-only overlapping-window merge comparison",
+    "original_local_path": "data/benchmark/chunk-fusion-ablation/overlap-merge-retrieval.json"
+  },
+  {
+    "artifact": "11-raw-visual-verifier.json",
+    "method": "Raw-frame verifier on a targeted visual subset",
+    "original_local_path": "data/benchmark/chunk-fusion-ablation/combined-visual-results.json"
+  },
+  {
+    "artifact": "12-frame-vs-subtitle-first.json",
+    "method": "Screenshot-first and subtitle-first windows with matched scoring",
+    "original_local_path": "data/benchmark/chunk-fusion-ablation/slide-compare/comparison.json"
+  },
+  {
+    "artifact": "13-nested-10x3.json",
+    "method": "10/5 coarse and 3/2 fine subtitle windows, raw top three",
+    "original_local_path": "data/benchmark/chunk-fusion-ablation/nested-10x3/comparison.json"
+  },
+  {
+    "artifact": "14-merged-passages-reranker.json",
+    "method": "Merged vs raw top three; Qwen, Kev and embedding fusion",
+    "original_local_path": "data/benchmark/chunk-fusion-ablation/nested-10x3/merged-passages/comparison.json"
+  },
+  {
+    "artifact": "15-ocr-small-vs-medium.json",
+    "method": "PP-OCRv6 Small and Medium on identical screenshots",
+    "original_local_path": "data/benchmark/chunk-fusion-ablation/ocr-medium/comparison.json"
+  },
+  {
+    "artifact": "16-no-ocr.json",
+    "method": "No OCR, Qwen-only, Kev hard route and frame jump control",
+    "original_local_path": "data/benchmark/chunk-fusion-ablation/no-ocr/comparison.json"
+  },
+  {
+    "artifact": "17-kev-soft-weights.json",
+    "method": "Five distinct passages, bounded merging and equal vs Kev search weights",
+    "original_local_path": "data/benchmark/chunk-fusion-ablation/kev-soft-weights/comparison.json"
+  },
+  {
+    "artifact": "18-evidence-jump.json",
+    "method": "Fixed winning clips, Kev word versus Qwen screenshot seek endpoints",
+    "original_local_path": "data/benchmark/chunk-fusion-ablation/evidence-jump/comparison.json"
+  },
+  {
+    "artifact": "19-no-ocr-miss-and-budget-audit.json",
+    "method": "No-OCR failure breakdown and saved-rank passage-budget replay (coverage only)",
+    "original_local_path": "data/benchmark/chunk-fusion-ablation/no-ocr/"
+  }
+]

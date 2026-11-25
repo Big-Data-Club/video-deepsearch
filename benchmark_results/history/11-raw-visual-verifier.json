@@ -1,0 +1,38 @@
+{
+  "all": {
+    "n": 294,
+    "verified_n": 15,
+    "typed": 234,
+    "typed_plus_raw": 234,
+    "raw_fixed": 2,
+    "raw_regressed": 2,
+    "typed_strict": 198,
+    "typed_plus_raw_strict": 199,
+    "raw_fixed_strict": 1,
+    "raw_regressed_strict": 0
+  },
+  "holdout": {
+    "n": 252,
+    "verified_n": 15,
+    "typed": 199,
+    "typed_plus_raw": 199,
+    "raw_fixed": 2,
+    "raw_regressed": 2,
+    "typed_strict": 173,
+    "typed_plus_raw_strict": 174,
+    "raw_fixed_strict": 1,
+    "raw_regressed_strict": 0
+  },
+  "pilot": {
+    "n": 42,
+    "verified_n": 0,
+    "typed": 35,
+    "typed_plus_raw": 35,
+    "raw_fixed": 0,
+    "raw_regressed": 0,
+    "typed_strict": 25,
+    "typed_plus_raw_strict": 25,
+    "raw_fixed_strict": 0,
+    "raw_regressed_strict": 0
+  }
+}

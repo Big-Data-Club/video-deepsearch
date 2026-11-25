@@ -1,0 +1,88 @@
+{
+  "n": 252,
+  "method": "Replay saved joint no-OCR big and small rankings with merged 3/5/8 passages and different short-clip caps. This measures candidate timestamp coverage, not new reranker accuracy.",
+  "prior_qwen_50_exact_misses": {
+    "accepted_only": 10,
+    "over_60_seconds": 28,
+    "other_shortlisted_clip": 11,
+    "outside_shortlist": 24,
+    "winning_clip_alternate_time": 15
+  },
+  "exact_candidate_coverage": [
+    {
+      "passages": 3,
+      "short_clip_cap": 15,
+      "inside": 228
+    },
+    {
+      "passages": 3,
+      "short_clip_cap": 20,
+      "inside": 228
+    },
+    {
+      "passages": 3,
+      "short_clip_cap": 25,
+      "inside": 228
+    },
+    {
+      "passages": 3,
+      "short_clip_cap": 35,
+      "inside": 228
+    },
+    {
+      "passages": 3,
+      "short_clip_cap": null,
+      "inside": 228
+    },
+    {
+      "passages": 5,
+      "short_clip_cap": 15,
+      "inside": 239
+    },
+    {
+      "passages": 5,
+      "short_clip_cap": 20,
+      "inside": 240
+    },
+    {
+      "passages": 5,
+      "short_clip_cap": 25,
+      "inside": 243
+    },
+    {
+      "passages": 5,
+      "short_clip_cap": 35,
+      "inside": 246
+    },
+    {
+      "passages": 5,
+      "short_clip_cap": null,
+      "inside": 248
+    },
+    {
+      "passages": 8,
+      "short_clip_cap": 15,
+      "inside": 243
+    },
+    {
+      "passages": 8,
+      "short_clip_cap": 20,
+      "inside": 243
+    },
+    {
+      "passages": 8,
+      "short_clip_cap": 25,
+      "inside": 245
+    },
+    {
+      "passages": 8,
+      "short_clip_cap": 35,
+      "inside": 247
+    },
+    {
+      "passages": 8,
+      "short_clip_cap": null,
+      "inside": 250
+    }
+  ]
+}

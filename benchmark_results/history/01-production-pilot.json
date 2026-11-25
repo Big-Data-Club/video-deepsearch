@@ -1,0 +1,2339 @@
+{
+  "scored_video_ids": [
+    "vi_01",
+    "en_01"
+  ],
+  "videos": [
+    {
+      "type": "video",
+      "video_id": "vi_01",
+      "status": "ok",
+      "mp4_sha256": "aca305147a89464c50e275ac7f94972a6d25fa064ad550a5b28315f951410218",
+      "metadata": {
+        "visual": {
+          "manifest_version": 4,
+          "source": {
+            "name": "vi_01.mp4",
+            "sha256": "aca305147a89464c50e275ac7f94972a6d25fa064ad550a5b28315f951410218"
+          },
+          "sampler": {
+            "interval_seconds": 5.0,
+            "max_dimension": 960,
+            "method": "ffmpeg_ssim",
+            "mse_threshold": 500,
+            "ssim_threshold": 0.08,
+            "max_frame_gap": 15,
+            "comparison_width": 640
+          },
+          "model": {
+            "id": "google/siglip2-base-patch16-224",
+            "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+            "input_size": 224
+          },
+          "vector_backend": "faiss",
+          "ocr": {
+            "enabled": true,
+            "backend": "ppocr_gpu",
+            "min_confidence": 0.5,
+            "settings": {
+              "backend": "ppocr_gpu",
+              "min_confidence": 0.5,
+              "regex_enabled": true,
+              "dedup_enabled": false,
+              "similarity_threshold": 0.85,
+              "model_path": "models/paddle-vl/PaddleOCR-VL-1.6-Q4_K_M.gguf",
+              "mmproj_path": "models/paddle-vl/PaddleOCR-VL-1.6-mmproj.gguf",
+              "n_gpu_layers": -1,
+              "n_ctx": 2048,
+              "prompt": "OCR:"
+            },
+            "model_files": {}
+          },
+          "text_model": {
+            "id": "Qwen/Qwen3-Embedding-0.6B",
+            "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+            "dimension": 1024,
+            "max_length": 2048,
+            "dtype": "torch.float32",
+            "vector_backend": "faiss"
+          },
+          "video_id": "local_vi_01",
+          "complete": true,
+          "frame_count": 77,
+          "ocr_count": 77,
+          "embedding_dim": 768,
+          "encoder_dtype": "torch.float16",
+          "encoder_device": "cuda"
+        },
+        "asr_device": "cuda",
+        "asr_segments": 25,
+        "chunk_size": 20,
+        "chunk_overlap": 10,
+        "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+        "embedding_precision": "torch.float16",
+        "embedding_device": "cuda:0",
+        "reranker_backend": "minilm",
+        "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2"
+      }
+    },
+    {
+      "type": "video",
+      "video_id": "en_01",
+      "status": "ok",
+      "mp4_sha256": "4721f3d202c6d740874a2f4ec9bb88d7f818675702b66acdfa6e3dd934d15d28",
+      "metadata": {
+        "visual": {
+          "manifest_version": 4,
+          "source": {
+            "name": "en_01.mp4",
+            "sha256": "4721f3d202c6d740874a2f4ec9bb88d7f818675702b66acdfa6e3dd934d15d28"
+          },
+          "sampler": {
+            "interval_seconds": 5.0,
+            "max_dimension": 960,
+            "method": "ffmpeg_ssim",
+            "mse_threshold": 500,
+            "ssim_threshold": 0.08,
+            "max_frame_gap": 15,
+            "comparison_width": 640
+          },
+          "model": {
+            "id": "google/siglip2-base-patch16-224",
+            "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+            "input_size": 224
+          },
+          "vector_backend": "faiss",
+          "ocr": {
+            "enabled": true,
+            "backend": "ppocr_gpu",
+            "min_confidence": 0.5,
+            "settings": {
+              "backend": "ppocr_gpu",
+              "min_confidence": 0.5,
+              "regex_enabled": true,
+              "dedup_enabled": false,
+              "similarity_threshold": 0.85,
+              "model_path": "models/paddle-vl/PaddleOCR-VL-1.6-Q4_K_M.gguf",
+              "mmproj_path": "models/paddle-vl/PaddleOCR-VL-1.6-mmproj.gguf",
+              "n_gpu_layers": -1,
+              "n_ctx": 2048,
+              "prompt": "OCR:"
+            },
+            "model_files": {}
+          },
+          "text_model": {
+            "id": "Qwen/Qwen3-Embedding-0.6B",
+            "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+            "dimension": 1024,
+            "max_length": 2048,
+            "dtype": "torch.float32",
+            "vector_backend": "faiss"
+          },
+          "video_id": "local_en_01",
+          "complete": true,
+          "frame_count": 138,
+          "ocr_count": 138,
+          "embedding_dim": 768,
+          "encoder_dtype": "torch.float16",
+          "encoder_device": "cuda"
+        },
+        "asr_device": "cuda",
+        "asr_segments": 124,
+        "chunk_size": 20,
+        "chunk_overlap": 10,
+        "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+        "embedding_precision": "torch.float16",
+        "embedding_device": "cuda:0",
+        "reranker_backend": "minilm",
+        "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2"
+      }
+    }
+  ],
+  "groups": [
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "all",
+      "group": "all",
+      "n": 15,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 15,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 15,
+          "mean": 0.26666666666666666
+        },
+        "SeekHit@8": {
+          "n": 15,
+          "mean": 0.6666666666666666
+        },
+        "MTGS@8": {
+          "n": 15,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "annotation",
+      "group": "ai_annotated",
+      "n": 15,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 15,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 15,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 15,
+          "mean": 0.26666666666666666
+        },
+        "SeekHit@8": {
+          "n": 15,
+          "mean": 0.6666666666666666
+        },
+        "MTGS@8": {
+          "n": 15,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "difficulty",
+      "group": "easy",
+      "n": 5,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 5,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 5,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 5,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 5,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 5,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 5,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 5,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 5,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 5,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 5,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 5,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 5,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 5,
+          "mean": 0.4
+        },
+        "SeekHit@8": {
+          "n": 5,
+          "mean": 0.6
+        },
+        "MTGS@8": {
+          "n": 5,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "difficulty",
+      "group": "hard",
+      "n": 2,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 2,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 2,
+          "mean": 0
+        },
+        "SeekHit@8": {
+          "n": 2,
+          "mean": 0.5
+        },
+        "MTGS@8": {
+          "n": 2,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "difficulty",
+      "group": "medium",
+      "n": 8,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 8,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 8,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 8,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 8,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 8,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 8,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 8,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 8,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 8,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 8,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 8,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 8,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 8,
+          "mean": 0.25
+        },
+        "SeekHit@8": {
+          "n": 8,
+          "mean": 0.75
+        },
+        "MTGS@8": {
+          "n": 8,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "modality_set",
+      "group": "ocr+speech",
+      "n": 7,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 7,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 7,
+          "mean": 0.42857142857142855
+        },
+        "SeekHit@8": {
+          "n": 7,
+          "mean": 0.7142857142857143
+        },
+        "MTGS@8": {
+          "n": 7,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "modality_set",
+      "group": "ocr+visual",
+      "n": 1,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 1,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 1,
+          "mean": 0
+        },
+        "SeekHit@8": {
+          "n": 1,
+          "mean": 1
+        },
+        "MTGS@8": {
+          "n": 1,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "modality_set",
+      "group": "speech",
+      "n": 6,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 6,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 6,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 6,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 6,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 6,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 6,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 6,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 6,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 6,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 6,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 6,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 6,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 6,
+          "mean": 0.16666666666666666
+        },
+        "SeekHit@8": {
+          "n": 6,
+          "mean": 0.5
+        },
+        "MTGS@8": {
+          "n": 6,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "modality_set",
+      "group": "visual",
+      "n": 1,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 1,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 1,
+          "mean": 0
+        },
+        "SeekHit@8": {
+          "n": 1,
+          "mean": 1
+        },
+        "MTGS@8": {
+          "n": 1,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "style",
+      "group": "keyword",
+      "n": 3,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 3,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 3,
+          "mean": 0.3333333333333333
+        },
+        "SeekHit@8": {
+          "n": 3,
+          "mean": 0.6666666666666666
+        },
+        "MTGS@8": {
+          "n": 3,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "style",
+      "group": "paraphrase",
+      "n": 3,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 3,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 3,
+          "mean": 0
+        },
+        "SeekHit@8": {
+          "n": 3,
+          "mean": 0
+        },
+        "MTGS@8": {
+          "n": 3,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "style",
+      "group": "question",
+      "n": 3,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 3,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 3,
+          "mean": 0
+        },
+        "SeekHit@8": {
+          "n": 3,
+          "mean": 0.6666666666666666
+        },
+        "MTGS@8": {
+          "n": 3,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "style",
+      "group": "short_keyword",
+      "n": 4,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 4,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 4,
+          "mean": 0.75
+        },
+        "SeekHit@8": {
+          "n": 4,
+          "mean": 1
+        },
+        "MTGS@8": {
+          "n": 4,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "dimension": "style",
+      "group": "visual_desc",
+      "n": 2,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 2,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 2,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 2,
+          "mean": 0
+        },
+        "SeekHit@8": {
+          "n": 2,
+          "mean": 1
+        },
+        "MTGS@8": {
+          "n": 2,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "all",
+      "group": "all",
+      "n": 25,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 25,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 25,
+          "mean": 0.24
+        },
+        "SeekHit@8": {
+          "n": 25,
+          "mean": 0.6
+        },
+        "MTGS@8": {
+          "n": 25,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "annotation",
+      "group": "user_verified",
+      "n": 25,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 25,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 25,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 25,
+          "mean": 0.24
+        },
+        "SeekHit@8": {
+          "n": 25,
+          "mean": 0.6
+        },
+        "MTGS@8": {
+          "n": 25,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "difficulty",
+      "group": "easy",
+      "n": 5,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 5,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 5,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 5,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 5,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 5,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 5,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 5,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 5,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 5,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 5,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 5,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 5,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 5,
+          "mean": 0.4
+        },
+        "SeekHit@8": {
+          "n": 5,
+          "mean": 0.8
+        },
+        "MTGS@8": {
+          "n": 5,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "difficulty",
+      "group": "hard",
+      "n": 9,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 9,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 9,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 9,
+          "mean": 0.1111111111111111
+        },
+        "SeekHit@8": {
+          "n": 9,
+          "mean": 0.4444444444444444
+        },
+        "MTGS@8": {
+          "n": 9,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "difficulty",
+      "group": "medium",
+      "n": 11,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 11,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 11,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 11,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 11,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 11,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 11,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 11,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 11,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 11,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 11,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 11,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 11,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 11,
+          "mean": 0.2727272727272727
+        },
+        "SeekHit@8": {
+          "n": 11,
+          "mean": 0.6363636363636364
+        },
+        "MTGS@8": {
+          "n": 11,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "modality_set",
+      "group": "ocr+speech",
+      "n": 17,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 17,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 17,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 17,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 17,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 17,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 17,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 17,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 17,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 17,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 17,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 17,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 17,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 17,
+          "mean": 0.29411764705882354
+        },
+        "SeekHit@8": {
+          "n": 17,
+          "mean": 0.5882352941176471
+        },
+        "MTGS@8": {
+          "n": 17,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "modality_set",
+      "group": "ocr+visual",
+      "n": 3,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 3,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 3,
+          "mean": 0
+        },
+        "SeekHit@8": {
+          "n": 3,
+          "mean": 0.3333333333333333
+        },
+        "MTGS@8": {
+          "n": 3,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "modality_set",
+      "group": "speech",
+      "n": 3,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 3,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 3,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 3,
+          "mean": 0
+        },
+        "SeekHit@8": {
+          "n": 3,
+          "mean": 1
+        },
+        "MTGS@8": {
+          "n": 3,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "modality_set",
+      "group": "speech+visual",
+      "n": 1,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 1,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 1,
+          "mean": 0
+        },
+        "SeekHit@8": {
+          "n": 1,
+          "mean": 0
+        },
+        "MTGS@8": {
+          "n": 1,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "modality_set",
+      "group": "visual",
+      "n": 1,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 1,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 1,
+          "mean": 1
+        },
+        "SeekHit@8": {
+          "n": 1,
+          "mean": 1
+        },
+        "MTGS@8": {
+          "n": 1,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "style",
+      "group": "keyword",
+      "n": 7,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 7,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 7,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 7,
+          "mean": 0.42857142857142855
+        },
+        "SeekHit@8": {
+          "n": 7,
+          "mean": 0.7142857142857143
+        },
+        "MTGS@8": {
+          "n": 7,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "style",
+      "group": "paraphrase",
+      "n": 4,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 4,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 4,
+          "mean": 0
+        },
+        "SeekHit@8": {
+          "n": 4,
+          "mean": 0.5
+        },
+        "MTGS@8": {
+          "n": 4,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "style",
+      "group": "question",
+      "n": 6,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 6,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 6,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 6,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 6,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 6,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 6,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 6,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 6,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 6,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 6,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 6,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 6,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 6,
+          "mean": 0
+        },
+        "SeekHit@8": {
+          "n": 6,
+          "mean": 0.3333333333333333
+        },
+        "MTGS@8": {
+          "n": 6,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "style",
+      "group": "short_keyword",
+      "n": 4,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 4,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 4,
+          "mean": 0.5
+        },
+        "SeekHit@8": {
+          "n": 4,
+          "mean": 1
+        },
+        "MTGS@8": {
+          "n": 4,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 1,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "dimension": "style",
+      "group": "visual_desc",
+      "n": 4,
+      "metrics": {
+        "R@1, tIoU>=0.3": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.5": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@1, tIoU>=0.7": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.3": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.5": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@3, tIoU>=0.7": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.3": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.5": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@5, tIoU>=0.7": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.3": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.5": {
+          "n": 4,
+          "mean": 0
+        },
+        "R@8, tIoU>=0.7": {
+          "n": 4,
+          "mean": 0
+        },
+        "SeekHit@1": {
+          "n": 4,
+          "mean": 0.25
+        },
+        "SeekHit@8": {
+          "n": 4,
+          "mean": 0.5
+        },
+        "MTGS@8": {
+          "n": 4,
+          "mean": 0.0
+        },
+        "OccurrenceRecall@8, tIoU>=0.5": {
+          "n": 0,
+          "mean": null
+        }
+      }
+    }
+  ],
+  "variants": [
+    {
+      "mode": "combined",
+      "lang": "en",
+      "group": "en_01_g1",
+      "query_ids": [
+        "en_q003",
+        "en_q004"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "en",
+      "group": "en_01_g2",
+      "query_ids": [
+        "en_q006",
+        "en_q007"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "group": "vi_01_g1",
+      "query_ids": [
+        "vi_q001",
+        "vi_q002"
+      ],
+      "status": "comparable",
+      "both_hit": false
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "group": "vi_01_g2",
+      "query_ids": [
+        "vi_q007",
+        "vi_q008"
+      ],
+      "status": "different_labels",
+      "both_hit": null
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "group": "vi_01_g3",
+      "query_ids": [
+        "vi_q014",
+        "vi_q015"
+      ],
+      "status": "different_labels",
+      "both_hit": null
+    },
+    {
+      "mode": "combined",
+      "lang": "vi",
+      "group": "vi_01_g4",
+      "query_ids": [
+        "vi_q016",
+        "vi_q017"
+      ],
+      "status": "different_labels",
+      "both_hit": null
+    }
+  ]
+}

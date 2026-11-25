@@ -1,0 +1,32 @@
+{
+  "en": {
+    "n": 15,
+    "old": 9,
+    "kev": 9,
+    "abstain": 5,
+    "forced": 13,
+    "oracle": 15,
+    "fix": 3,
+    "breaks": 3
+  },
+  "vi": {
+    "n": 27,
+    "old": 11,
+    "kev": 12,
+    "abstain": 13,
+    "forced": 15,
+    "oracle": 24,
+    "fix": 5,
+    "breaks": 4
+  },
+  "all": {
+    "n": 42,
+    "old": 20,
+    "kev": 21,
+    "abstain": 18,
+    "forced": 28,
+    "oracle": 39,
+    "fix": 8,
+    "breaks": 7
+  }
+}

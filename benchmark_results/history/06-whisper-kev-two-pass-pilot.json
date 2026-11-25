@@ -1,0 +1,252 @@
+{
+  "summary": {
+    "all": {
+      "n": 42,
+      "original": 20,
+      "original_exact": 19,
+      "qwen_previous": 34,
+      "qwen_previous_exact": 30,
+      "whisper_same_method": 36,
+      "whisper_same_method_exact": 30,
+      "weighted_frame": 33,
+      "weighted_frame_exact": 29,
+      "kev_first_pass": 38,
+      "kev_first_pass_exact": 34,
+      "whisper_final": 37,
+      "whisper_final_exact": 32,
+      "shortlist_has_frame": 42,
+      "screen_preserved": 8,
+      "no_spoken_line": 9,
+      "no_scene": 4,
+      "vs_qwen_fixed": 5,
+      "vs_qwen_broke": 2,
+      "second_pass_fixed": 0,
+      "second_pass_broke": 1
+    },
+    "en": {
+      "n": 15,
+      "original": 9,
+      "original_exact": 9,
+      "qwen_previous": 13,
+      "qwen_previous_exact": 11,
+      "whisper_same_method": 11,
+      "whisper_same_method_exact": 11,
+      "weighted_frame": 14,
+      "weighted_frame_exact": 12,
+      "kev_first_pass": 15,
+      "kev_first_pass_exact": 13,
+      "whisper_final": 15,
+      "whisper_final_exact": 13,
+      "shortlist_has_frame": 15,
+      "screen_preserved": 3,
+      "no_spoken_line": 2,
+      "no_scene": 1,
+      "vs_qwen_fixed": 2,
+      "vs_qwen_broke": 0,
+      "second_pass_fixed": 0,
+      "second_pass_broke": 0
+    },
+    "vi": {
+      "n": 27,
+      "original": 11,
+      "original_exact": 10,
+      "qwen_previous": 21,
+      "qwen_previous_exact": 19,
+      "whisper_same_method": 25,
+      "whisper_same_method_exact": 19,
+      "weighted_frame": 19,
+      "weighted_frame_exact": 17,
+      "kev_first_pass": 23,
+      "kev_first_pass_exact": 21,
+      "whisper_final": 22,
+      "whisper_final_exact": 19,
+      "shortlist_has_frame": 27,
+      "screen_preserved": 5,
+      "no_spoken_line": 7,
+      "no_scene": 3,
+      "vs_qwen_fixed": 3,
+      "vs_qwen_broke": 2,
+      "second_pass_fixed": 0,
+      "second_pass_broke": 1
+    }
+  },
+  "previous_eight_misses": [
+    {
+      "id": "en_q018",
+      "question": "mathematician perspective ignore him for now",
+      "old": 20.32,
+      "frame": 95.0,
+      "new": 99.2,
+      "pass1_hits": true,
+      "new_hits": true,
+      "allowed": [
+        [
+          80,
+          135
+        ]
+      ],
+      "screen": false,
+      "line": {
+        "id": 14,
+        "start": 99.2,
+        "end": 108.16,
+        "text": "The details of this view are rather abstract, and I actually think it's healthy to ignore it until the last video of this series, favoring a more concrete setting in the interim."
+      },
+      "caption": "The image features a black background with several mathematical elements. On the left, there are two arrows labeled \"2\" pointing to a diagonal line, with a yellow arrowhead on the top and a green arrowhead on the bottom. The center shows a stylized pi symbol (π) with eyes, labeled \"Mathematician.\" Above the π, there's a vector sum expression: $\\vec{v} + \\",
+      "any_scene": true
+    },
+    {
+      "id": "en_q026",
+      "question": "Five lines of colored source code on the left side of a black screen beside a yellow-bordered curved grid containing a pink character",
+      "old": 20.32,
+      "frame": 555.0,
+      "new": 555.0,
+      "pass1_hits": true,
+      "new_hits": true,
+      "allowed": [
+        [
+          538,
+          578
+        ]
+      ],
+      "screen": true,
+      "line": null,
+      "caption": "The image displays a computer-generated scene with a grid background on a black screen. On the left side, there is Python code written in purple text that defines a plane and a creature object using the Pygame library. The right side shows a yellow-bordered grid with a pink, stylized character resembling the Greek letter pi (π) positioned near the center. The grid lines are light blue, and the overall layout suggests a",
+      "any_scene": true
+    },
+    {
+      "id": "vi_q034",
+      "question": "Đoạn nào rút gọn phân thức thành x + 5 và minh họa đường thẳng bị khoét một lỗ nhỏ tại điểm (5, 10)?",
+      "old": 345.92,
+      "frame": 395.0,
+      "new": 408.61072,
+      "pass1_hits": true,
+      "new_hits": true,
+      "allowed": [
+        [
+          395,
+          448
+        ]
+      ],
+      "screen": false,
+      "line": {
+        "id": 59,
+        "start": 408.61072,
+        "end": 416.9107,
+        "text": "chúng ta được phép rút gọn x chữ 5 ở tử và mẫu, còn lại x cộng 5 Biểu thức ban đầu và biểu thức x cộng 5 bằng nhau với mọi x khác 5"
+      },
+      "caption": "The image displays a mathematical expression on a black background. The function f(x) is defined as (x^2 - 25)/(x - 5). Below the function, the symbol \"lim\" is shown, indicating a limit calculation. The text is white, with no other graphics or symbols.",
+      "any_scene": true
+    },
+    {
+      "id": "vi_q035",
+      "question": "Video nhắc đến hai nhà toán học Cauchy và Weierstrass ở thế kỷ 19 để chuẩn hóa giới hạn ở phút nào?",
+      "old": 325.04,
+      "frame": 440.0,
+      "new": 433.8707,
+      "pass1_hits": true,
+      "new_hits": true,
+      "allowed": [
+        [
+          432,
+          472
+        ]
+      ],
+      "screen": false,
+      "line": {
+        "id": 62,
+        "start": 433.8707,
+        "end": 442.0907,
+        "text": "Mọi điểm lân cận đều chỉ về con số 10 Nên con số 10 là thứ mà cái lỗ lẽ ra phải có Về sau, vào thế kỷ 19,"
+      },
+      "caption": "The image displays a Cartesian coordinate system with a grid background. The vertical axis (y-axis) has labeled tick marks at 10 and 5, while the horizontal axis (x-axis) is partially visible. A diagonal line extends from the origin to the upper right corner, representing a linear function. There are green arrows pointing downward along the y-axis, indicating values near 10. A dotted line extends vertically",
+      "any_scene": true
+    },
+    {
+      "id": "vi_q036",
+      "question": "định nghĩa đạo hàm f'(x) giới hạn khi delta x dần tới 0",
+      "old": 436.32,
+      "frame": 520.0,
+      "new": 520.0,
+      "pass1_hits": false,
+      "new_hits": false,
+      "allowed": [
+        [
+          465,
+          513
+        ]
+      ],
+      "screen": false,
+      "line": null,
+      "caption": "The image displays a mathematical derivation on a black background with white text. The primary object is a series of equations showing the limit definition of the derivative of the function f(x) = x². The equations are written in a clear, structured format, using standard mathematical notation including limits, fractions, and algebraic simplification steps. There are no other visual elements or characters present.",
+      "any_scene": true
+    },
+    {
+      "id": "vi_q037",
+      "question": "Các bước khai triển để tính ra đạo hàm của hàm x bình phương bằng 2x nằm ở đoạn nào?",
+      "old": 436.32,
+      "frame": 505.0,
+      "new": 507.0814,
+      "pass1_hits": true,
+      "new_hits": true,
+      "allowed": [
+        [
+          500,
+          560
+        ]
+      ],
+      "screen": false,
+      "line": {
+        "id": 74,
+        "start": 507.0814,
+        "end": 518.40137,
+        "text": "Tử số là x cộng delta x tất cả bình phương trừ đi x bình phương Khai triển ra, chúng ta được 2 x x delta x cộng delta x bình phương Chia cho delta x,"
+      },
+      "caption": "The image displays a mathematical formula on a black background. The formula defines the derivative of a function f(x) as the limit of the difference quotient: f'(x) = lim(Δx→0) [f(x+Δx) - f(x)] / Δx. The text is white with a slight blue tint, centered on the screen. There are no other objects or characters visible.",
+      "any_scene": true
+    },
+    {
+      "id": "vi_q041",
+      "question": "chia nhỏ vùng cong thành hàng chục đến hàng nghìn dải mỏng hơn để tổng diện tích bám sát một phần ba",
+      "old": 707.92,
+      "frame": 695.0,
+      "new": 708.7121,
+      "pass1_hits": true,
+      "new_hits": false,
+      "allowed": [
+        [
+          675,
+          705
+        ]
+      ],
+      "screen": false,
+      "line": {
+        "id": 99,
+        "start": 708.7121,
+        "end": 717.0521,
+        "text": "chúng ta cắt một vùng thành vô số giải rất mỏng rồi cộng tất cả lại Giới hạn của tổng ấy khi độ rộng mỗi giải dần tới 0 được gọi là tích phân"
+      },
+      "caption": "The image displays a mathematical graph with a green shaded area under the curve y = x² from 0 to 1. A small inset shows a staircase-like approximation of the area, with pink steps. To the right, there's a table showing values of n (number of rectangles) and their corresponding approximations of the area S, which are increasing towards 0.338 as n increases. The background",
+      "any_scene": true
+    },
+    {
+      "id": "vi_q043",
+      "question": "hình tam giác vuông lớn tô màu xanh lá nằm dưới đường thẳng xiên trên hệ trục tọa độ nền đen",
+      "old": 868.0,
+      "frame": 870.0,
+      "new": 870.0,
+      "pass1_hits": false,
+      "new_hits": false,
+      "allowed": [
+        [
+          755,
+          783
+        ]
+      ],
+      "screen": true,
+      "line": null,
+      "caption": "The image displays a mathematical graph on a black background. The graph shows a green area under a curve that starts at the origin (0,0) and increases rapidly to the point (1,1). The text above the graph reads \"định lý cơ bản của giải tích\" which translates to \"Fundamental Theorem of Calculus.\" The x-axis ranges from 0 to 1, and the y-axis",
+      "any_scene": true
+    }
+  ]
+}

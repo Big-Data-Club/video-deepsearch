@@ -1,0 +1,246 @@
+{
+  "holdout": {
+    "with_ocr": {
+      "shortlist": {
+        "n": 252,
+        "inside": 226,
+        "accepted": 227
+      },
+      "embedding": {
+        "n": 252,
+        "inside": 176,
+        "accepted": 190
+      },
+      "qwen": {
+        "n": 252,
+        "inside": 192,
+        "accepted": 207
+      },
+      "equal_fusion": {
+        "n": 252,
+        "inside": 196,
+        "accepted": 207
+      },
+      "routes": {}
+    },
+    "no_ocr": {
+      "shortlist": {
+        "n": 252,
+        "inside": 228,
+        "accepted": 231
+      },
+      "embedding": {
+        "n": 252,
+        "inside": 165,
+        "accepted": 180
+      },
+      "qwen": {
+        "n": 252,
+        "inside": 202,
+        "accepted": 212
+      },
+      "equal_fusion": {
+        "n": 252,
+        "inside": 198,
+        "accepted": 208
+      },
+      "kev_route": {
+        "n": 252,
+        "inside": 202,
+        "accepted": 209
+      },
+      "kev_route_frame": {
+        "n": 252,
+        "inside": 197,
+        "accepted": 206
+      },
+      "routes": {
+        "speech": 208,
+        "screen": 44
+      }
+    }
+  },
+  "all": {
+    "with_ocr": {
+      "shortlist": {
+        "n": 294,
+        "inside": 267,
+        "accepted": 268
+      },
+      "embedding": {
+        "n": 294,
+        "inside": 208,
+        "accepted": 225
+      },
+      "qwen": {
+        "n": 294,
+        "inside": 227,
+        "accepted": 247
+      },
+      "equal_fusion": {
+        "n": 294,
+        "inside": 231,
+        "accepted": 245
+      },
+      "routes": {}
+    },
+    "no_ocr": {
+      "shortlist": {
+        "n": 294,
+        "inside": 269,
+        "accepted": 272
+      },
+      "embedding": {
+        "n": 294,
+        "inside": 199,
+        "accepted": 218
+      },
+      "qwen": {
+        "n": 294,
+        "inside": 238,
+        "accepted": 253
+      },
+      "equal_fusion": {
+        "n": 294,
+        "inside": 235,
+        "accepted": 248
+      },
+      "kev_route": {
+        "n": 294,
+        "inside": 239,
+        "accepted": 250
+      },
+      "kev_route_frame": {
+        "n": 294,
+        "inside": 234,
+        "accepted": 246
+      },
+      "routes": {
+        "speech": 241,
+        "screen": 53
+      }
+    }
+  },
+  "screen_text_tagged": {
+    "with_ocr": {
+      "shortlist": {
+        "n": 162,
+        "inside": 148,
+        "accepted": 149
+      },
+      "embedding": {
+        "n": 162,
+        "inside": 116,
+        "accepted": 125
+      },
+      "qwen": {
+        "n": 162,
+        "inside": 126,
+        "accepted": 135
+      },
+      "equal_fusion": {
+        "n": 162,
+        "inside": 126,
+        "accepted": 133
+      },
+      "routes": {}
+    },
+    "no_ocr": {
+      "shortlist": {
+        "n": 162,
+        "inside": 148,
+        "accepted": 151
+      },
+      "embedding": {
+        "n": 162,
+        "inside": 105,
+        "accepted": 114
+      },
+      "qwen": {
+        "n": 162,
+        "inside": 131,
+        "accepted": 138
+      },
+      "equal_fusion": {
+        "n": 162,
+        "inside": 127,
+        "accepted": 133
+      },
+      "kev_route": {
+        "n": 162,
+        "inside": 130,
+        "accepted": 135
+      },
+      "kev_route_frame": {
+        "n": 162,
+        "inside": 127,
+        "accepted": 133
+      },
+      "routes": {
+        "speech": 152,
+        "screen": 10
+      }
+    }
+  },
+  "screen_text_without_speech": {
+    "with_ocr": {
+      "shortlist": {
+        "n": 9,
+        "inside": 8,
+        "accepted": 8
+      },
+      "embedding": {
+        "n": 9,
+        "inside": 6,
+        "accepted": 6
+      },
+      "qwen": {
+        "n": 9,
+        "inside": 7,
+        "accepted": 7
+      },
+      "equal_fusion": {
+        "n": 9,
+        "inside": 7,
+        "accepted": 7
+      },
+      "routes": {}
+    },
+    "no_ocr": {
+      "shortlist": {
+        "n": 9,
+        "inside": 8,
+        "accepted": 9
+      },
+      "embedding": {
+        "n": 9,
+        "inside": 5,
+        "accepted": 5
+      },
+      "qwen": {
+        "n": 9,
+        "inside": 6,
+        "accepted": 6
+      },
+      "equal_fusion": {
+        "n": 9,
+        "inside": 4,
+        "accepted": 4
+      },
+      "kev_route": {
+        "n": 9,
+        "inside": 6,
+        "accepted": 6
+      },
+      "kev_route_frame": {
+        "n": 9,
+        "inside": 4,
+        "accepted": 5
+      },
+      "routes": {
+        "screen": 7,
+        "speech": 2
+      }
+    }
+  }
+}

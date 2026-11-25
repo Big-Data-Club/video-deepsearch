@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "kev-speech-qwen-screenshots",
+  "purpose": "recorded benchmark baseline; not the production app default",
+  "source_git_commit": "a85e610",
+  "predictions": "baseline-predictions.jsonl",
+  "labels_sha256": {
+    "vi/videos_vi.json": "df2a76902e939e14420c429a482aac97c088048b20a5a87778d36c6b7bc80b96",
+    "vi/queries_vi.json": "9ae09c559a6c640a92a294aaa54e59ee2eb20d10866a2469dc04cb5e63568d84",
+    "en/videos_en.json": "a2eeb9680acd0982e3bfb20e879bcfe9ac545c92160f2eb5f2d03386d6db559c",
+    "en/queries_en.json": "ea1ce8a8af51aba0cadf9731cea634311c021ff044bdd92d6327428401fd26b9"
+  },
+  "comparison_excluded_videos": [
+    "en_02",
+    "vi_02"
+  ],
+  "metrics": "One first-seek timestamp per query; inclusive exact and allowed label intervals.",
+  "results": {
+    "holdout": {
+      "n": 252,
+      "inside": 209,
+      "accepted": 224,
+      "midpoint_control": {
+        "inside": 206,
+        "accepted": 219
+      }
+    },
+    "all": {
+      "n": 294,
+      "inside": 247,
+      "accepted": 265,
+      "midpoint_control": {
+        "inside": 243,
+        "accepted": 260
+      }
+    }
+  },
+  "pipeline": {
+    "asr": "Groq Whisper Large v3; keep original per-word timings",
+    "ocr": false,
+    "coarse_subtitle_window_lines": 10,
+    "coarse_subtitle_stride_lines": 5,
+    "independent_speech_search": "Qwen/Qwen3-Embedding-0.6B; saved top 20 subtitle lines",
+    "independent_visual_search": "google/embeddinggemma-2; saved top 20 frame matches",
+    "visual_embedding_revision": "f9972ac22e696a105c482202646979e33e4b5a1e",
+    "retrieval_fusion": {
+      "kev": "jaredpalmer/kev-4b@v1.0",
+      "weight_formula": "0.20 + 0.60 * probability per modality",
+      "rank_reciprocal_k": 5,
+      "uncovered_hit": "map to nearest subtitle window",
+      "joint_rank": "no-OCR joint embedding order as a tie-breaker"
+    },
+    "passage_limit": 5,
+    "overlapping_windows_per_merged_passage_max": 3,
+    "fine_subtitle_window_lines": 3,
+    "fine_subtitle_stride_lines": 2,
+    "shortlist_limit": 15,
+    "minimum_per_passage": 1,
+    "clip_reranker": "Qwen/Qwen3-VL-Reranker-2B",
+    "clip_reranker_revision": "4bd860ac4f15ad1897a214615cccc700f8f71818",
+    "seek_route": "Higher Kev weight wins; speech on ties. Keep the Qwen winning clip fixed.",
+    "speech_seek": "Kev chooses a subtitle line, then the first word of the answer phrase from timestamped options.",
+    "screen_seek": "Qwen scores saved frames inside the winning clip using the actual screenshots. Use the best frame when its yes-minus-no score is positive.",
+    "fallback_seek": "Midpoint timestamp of the middle subtitle in the winning short clip."
+  },
+  "raw_results": [
+    "history/17-kev-soft-weights.json",
+    "history/18-evidence-jump.json"
+  ]
+}

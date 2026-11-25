@@ -1,0 +1,231 @@
+{
+  "holdout": {
+    "prior_qwen": {
+      "n": 252,
+      "inside": 202,
+      "accepted": 212,
+      "shortlist": 228
+    },
+    "equal": {
+      "n": 252,
+      "inside": 202,
+      "accepted": 216,
+      "shortlist": 234,
+      "shortlist_accepted": 238,
+      "unmerged_shortlist": 226,
+      "merged": 251,
+      "passages": 5.0,
+      "windows": 10.0,
+      "reranked": 15.0,
+      "depth": 12.0,
+      "merge_wins": 12,
+      "merge_losses": 4
+    },
+    "kev_soft": {
+      "n": 252,
+      "inside": 206,
+      "accepted": 219,
+      "shortlist": 238,
+      "shortlist_accepted": 242,
+      "unmerged_shortlist": 228,
+      "merged": 252,
+      "passages": 5.0,
+      "windows": 10.0,
+      "reranked": 15.0,
+      "depth": 12.0,
+      "merge_wins": 13,
+      "merge_losses": 3
+    },
+    "weighted_vs_equal": {
+      "inside": {
+        "gains": 6,
+        "losses": 2
+      },
+      "accepted": {
+        "gains": 5,
+        "losses": 2
+      },
+      "shortlist": {
+        "gains": 5,
+        "losses": 1
+      },
+      "different_shortlists": 141
+    },
+    "kev_weights": {
+      "mean_speech": 0.5862172406166792,
+      "screen_favored": 44
+    }
+  },
+  "all": {
+    "prior_qwen": {
+      "n": 294,
+      "inside": 238,
+      "accepted": 253,
+      "shortlist": 269
+    },
+    "equal": {
+      "n": 294,
+      "inside": 239,
+      "accepted": 257,
+      "shortlist": 276,
+      "shortlist_accepted": 280,
+      "unmerged_shortlist": 267,
+      "merged": 293,
+      "passages": 5.0,
+      "windows": 10.0,
+      "reranked": 15.0,
+      "depth": 12.0,
+      "merge_wins": 13,
+      "merge_losses": 4
+    },
+    "kev_soft": {
+      "n": 294,
+      "inside": 243,
+      "accepted": 260,
+      "shortlist": 280,
+      "shortlist_accepted": 284,
+      "unmerged_shortlist": 269,
+      "merged": 294,
+      "passages": 5.0,
+      "windows": 10.0,
+      "reranked": 15.0,
+      "depth": 12.0,
+      "merge_wins": 14,
+      "merge_losses": 3
+    },
+    "weighted_vs_equal": {
+      "inside": {
+        "gains": 6,
+        "losses": 2
+      },
+      "accepted": {
+        "gains": 5,
+        "losses": 2
+      },
+      "shortlist": {
+        "gains": 5,
+        "losses": 1
+      },
+      "different_shortlists": 164
+    },
+    "kev_weights": {
+      "mean_speech": 0.5871828624940648,
+      "screen_favored": 53
+    }
+  },
+  "visual_tagged": {
+    "prior_qwen": {
+      "n": 75,
+      "inside": 57,
+      "accepted": 58,
+      "shortlist": 64
+    },
+    "equal": {
+      "n": 75,
+      "inside": 59,
+      "accepted": 62,
+      "shortlist": 67,
+      "shortlist_accepted": 67,
+      "unmerged_shortlist": 66,
+      "merged": 75,
+      "passages": 5,
+      "windows": 10,
+      "reranked": 15,
+      "depth": 11,
+      "merge_wins": 3,
+      "merge_losses": 2
+    },
+    "kev_soft": {
+      "n": 75,
+      "inside": 61,
+      "accepted": 63,
+      "shortlist": 68,
+      "shortlist_accepted": 69,
+      "unmerged_shortlist": 68,
+      "merged": 75,
+      "passages": 5,
+      "windows": 10,
+      "reranked": 15,
+      "depth": 12,
+      "merge_wins": 2,
+      "merge_losses": 2
+    },
+    "weighted_vs_equal": {
+      "inside": {
+        "gains": 2,
+        "losses": 0
+      },
+      "accepted": {
+        "gains": 1,
+        "losses": 0
+      },
+      "shortlist": {
+        "gains": 2,
+        "losses": 1
+      },
+      "different_shortlists": 43
+    },
+    "kev_weights": {
+      "mean_speech": 0.4699460341334343,
+      "screen_favored": 40
+    }
+  },
+  "speech_only": {
+    "prior_qwen": {
+      "n": 41,
+      "inside": 35,
+      "accepted": 37,
+      "shortlist": 38
+    },
+    "equal": {
+      "n": 41,
+      "inside": 34,
+      "accepted": 38,
+      "shortlist": 38,
+      "shortlist_accepted": 39,
+      "unmerged_shortlist": 39,
+      "merged": 41,
+      "passages": 5,
+      "windows": 10,
+      "reranked": 15,
+      "depth": 12,
+      "merge_wins": 1,
+      "merge_losses": 2
+    },
+    "kev_soft": {
+      "n": 41,
+      "inside": 34,
+      "accepted": 38,
+      "shortlist": 39,
+      "shortlist_accepted": 40,
+      "unmerged_shortlist": 38,
+      "merged": 41,
+      "passages": 5,
+      "windows": 10,
+      "reranked": 15,
+      "depth": 11,
+      "merge_wins": 2,
+      "merge_losses": 1
+    },
+    "weighted_vs_equal": {
+      "inside": {
+        "gains": 1,
+        "losses": 1
+      },
+      "accepted": {
+        "gains": 1,
+        "losses": 1
+      },
+      "shortlist": {
+        "gains": 1,
+        "losses": 0
+      },
+      "different_shortlists": 30
+    },
+    "kev_weights": {
+      "mean_speech": 0.6808011624871231,
+      "screen_favored": 0
+    }
+  },
+  "new_qwen_pairs": 2424
+}

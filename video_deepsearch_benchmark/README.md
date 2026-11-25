@@ -88,7 +88,7 @@ Mỗi phần tử hỗ trợ đầy đủ cả **1 mốc** lẫn **nhiều mốc
    * `question`: Câu hỏi tự nhiên đầy đủ.
    * `paraphrase`: Diễn đạt đồng nghĩa, **tránh dùng từ khóa gốc** trong video (test sức mạnh Dense Embedding).
    * `visual_desc`: Mô tả thuần hình ảnh/màu sắc/hình khối, không chép nguyên văn chữ slide (ép nhánh Visual / SigLIP 2 tự hoạt động).
-3. **`variant_group` (72 cặp kiểm tra độ ổn định — Query Robustness):**
+3. **`variant_group` (31 cặp kiểm tra độ ổn định — Query Robustness):**
    * 2 câu cùng mã `variant_group` (vd `vi_01_g1`) là 2 cách gõ khác kiểu nhau cùng trỏ về 1 mốc thời gian.
 
 ---
@@ -103,3 +103,8 @@ Mỗi phần tử hỗ trợ đầy đủ cả **1 mốc** lẫn **nhiều mốc
   ```bash
   python3 scripts/download_videos.py --lang all
   ```
+
+
+## Kết quả và phân tập so sánh
+
+Xem [lịch sử và baseline hiện tại](../benchmark.md). Bảng so sánh dùng 252 câu trên 14 video (bỏ `en_02` và `vi_02` đã dùng cho pilot); tập đầy đủ vẫn có 294 câu và 16 video. Kết quả seek đo mốc nhảy đầu tiên trong một khoảng được gán nhãn, không đòi trùng đúng một giây cụ thể.

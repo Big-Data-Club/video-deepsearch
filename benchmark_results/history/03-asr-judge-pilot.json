@@ -1,0 +1,80 @@
+{
+  "parakeet": {
+    "vi": {
+      "n": 27,
+      "hits": {
+        "old": 11,
+        "choice": 5,
+        "refined": 3
+      },
+      "fixed": 1,
+      "broken": 9,
+      "median_judge_seconds": 14.34
+    },
+    "en": {
+      "n": 15,
+      "hits": {
+        "old": 9,
+        "choice": 6,
+        "refined": 6
+      },
+      "fixed": 2,
+      "broken": 5,
+      "median_judge_seconds": 13.63
+    },
+    "all": {
+      "n": 42,
+      "hits": {
+        "old": 20,
+        "choice": 11,
+        "refined": 9
+      },
+      "fixed": 3,
+      "broken": 14,
+      "median_judge_seconds": 13.895
+    }
+  },
+  "qwen": {
+    "vi": {
+      "n": 27,
+      "hits": {
+        "old": 11,
+        "choice": 11,
+        "refined": 11
+      },
+      "fixed": 6,
+      "broken": 6,
+      "median_judge_seconds": 22.13
+    },
+    "en": {
+      "n": 15,
+      "hits": {
+        "old": 9,
+        "choice": 8,
+        "refined": 8
+      },
+      "fixed": 4,
+      "broken": 5,
+      "median_judge_seconds": 21.66
+    },
+    "all": {
+      "n": 42,
+      "hits": {
+        "old": 20,
+        "choice": 19,
+        "refined": 19
+      },
+      "fixed": 10,
+      "broken": 11,
+      "median_judge_seconds": 21.78
+    }
+  },
+  "asr_vi": {
+    "chunks": 47,
+    "inference_seconds": 73.5
+  },
+  "asr_en": {
+    "chunks": 30,
+    "inference_seconds": 23.9
+  }
+}

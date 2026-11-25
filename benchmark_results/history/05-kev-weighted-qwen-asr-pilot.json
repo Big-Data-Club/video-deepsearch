@@ -1,0 +1,44 @@
+{
+  "en": {
+    "n": 15,
+    "old": 9,
+    "equal_anchor": 11,
+    "equal_first": 12,
+    "equal_forced": 12,
+    "equal_abstain": 0,
+    "equal_ceiling": 15,
+    "kev_anchor": 14,
+    "kev_first": 13,
+    "kev_forced": 13,
+    "kev_abstain": 0,
+    "kev_ceiling": 15
+  },
+  "vi": {
+    "n": 27,
+    "old": 11,
+    "equal_anchor": 17,
+    "equal_first": 18,
+    "equal_forced": 18,
+    "equal_abstain": 1,
+    "equal_ceiling": 24,
+    "kev_anchor": 18,
+    "kev_first": 21,
+    "kev_forced": 21,
+    "kev_abstain": 1,
+    "kev_ceiling": 24
+  },
+  "all": {
+    "n": 42,
+    "old": 20,
+    "equal_anchor": 28,
+    "equal_first": 30,
+    "equal_forced": 30,
+    "equal_abstain": 1,
+    "equal_ceiling": 39,
+    "kev_anchor": 32,
+    "kev_first": 34,
+    "kev_forced": 34,
+    "kev_abstain": 1,
+    "kev_ceiling": 39
+  }
+}

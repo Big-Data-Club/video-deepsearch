@@ -1,0 +1,26 @@
+{
+  "adaptive": {
+    "strict_weighted": 138,
+    "strict_anchors": 221,
+    "strict_proof": 231,
+    "near_weighted": 173,
+    "near_anchors": 233,
+    "near_proof": 234
+  },
+  "gemma_visual": {
+    "strict_weighted": 137,
+    "strict_anchors": 228,
+    "strict_proof": 235,
+    "near_weighted": 171,
+    "near_anchors": 237,
+    "near_proof": 240
+  },
+  "gemma_hybrid": {
+    "strict_weighted": 156,
+    "strict_anchors": 230,
+    "strict_proof": 239,
+    "near_weighted": 189,
+    "near_anchors": 242,
+    "near_proof": 243
+  }
+}
